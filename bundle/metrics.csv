@@ -1,0 +1,2 @@
+trial_id,detector,tp,fp,fn,duration_s,recall,fp_per_s
+0,fixed,10,0,0,0.5,1.0,0.0

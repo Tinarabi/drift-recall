@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spikes under drift</title>
+<style>
+body{font:1rem/1.5 system-ui;max-width:760px;margin:2vh auto;color:#263341;padding:0 12px}
+h1{font:normal clamp(1.7rem,5vw,2.3rem) Georgia}select,button{font:inherit;padding:.25em;background:#eef3f6;color:#204863;border:1px solid #779}
+input,canvas{width:100%;accent-color:#bb481c}canvas{height:92px}section{position:relative}img{width:100%;display:block}
+i{position:absolute;height:77%;top:11%;border-left:2px solid #9a1364}output{font-variant-numeric:tabular-nums}
+</style>
+<h1>Are fewer spikes reaching the detector?</h1>
+<label>Scenario <select><option value="up">Rising resistance</option><option value="static">Static</option><option value="down">Falling resistance</option><option value="step">True rate doubles</option></select></label>
+<button>Reset</button>
+<section><img src="up.png" alt="Rising resistance leads to fewer detected spikes despite a constant train until silence at four seconds"><i></i></section>
+<label>Scrub time (s)<input min="0" max="4999" value="2750" type="range"></label>
+<output></output>
+<canvas aria-label="Observed voltage, 120 ms around cursor"></canvas>
+<small>Seed 860 · Minimum per 0.2 ms bin · ±60 ms from cursor. Raster shows this trial. Rates show 12 trials ± one standard error. All trials end in silence.</small>
+<script>
+const data=DATA,el=s=>document.querySelector(s),t=el('input'),s=el('select'),c=el('canvas');
+function draw(){
+ const m=+t.value,k=s.value,d=data[k],j=Math.floor(m/1000)*2;
+ el('img').src=k+'.png';el('img').alt=s.selectedOptions[0].text+' with truth and two detection rasters and rates';
+ el('i').style.left=(14+82*m/5000)+'%';t.setAttribute('aria-valuetext',m+' ms');
+ el('output').value=(m/1000).toFixed(3)+' s · '+d.r[m]+' kΩ · Fixed '+d.rates[j].toFixed(2)+' Hz · Adaptive '+d.rates[j+1].toFixed(2)+' Hz';
+ const w=c.clientWidth;c.width=w*2;c.height=184;const g=c.getContext('2d');g.scale(2,2);
+ g.fillStyle='#9a1364';g.fillRect(w/2,0,1,92);g.fillText('0 µV',0,17);
+ g.strokeStyle='#145e8d';g.beginPath();for(let i=-300;i<=300;i++){let b=m*5+i;if(b>=0&&b<d.signal.length)g.lineTo(w/2+i*(w-62)/600,17-.84*d.signal[b])}g.stroke()
+}
+t.oninput=draw;s.onchange=draw;window.onresize=draw;el('button').onclick=()=>{t.value=2750;s.value='up';draw()};draw()
+</script></html>

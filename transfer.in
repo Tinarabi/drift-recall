@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>A noise step in the silence, tested again</title>
+<style>
+:root{--bg:#fff;--ink:#17283f;--soft:#5b6775;--line:#d5dce3;--a:#145e8d;--b:#b04318;--wave:#a9b3bd;--quiet:#f6eeda}
+@media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#e6ebf1;--soft:#a3afbc;--line:#33404e;--a:#7fb8e6;--b:#f09a76;--wave:#54616e;--quiet:#2b2719}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui;color:var(--ink);background:var(--bg);margin:0 auto;max-width:1080px;padding:20px 16px 40px}
+h1{line-height:1.2;margin:.3em 0}h2{font-size:1.15rem;margin:1.6em 0 .3em}p{max-width:72ch}.soft{color:var(--soft);font-size:.92rem}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}label{font-size:.92rem;max-width:100%}
+select,button,input{display:block;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;padding:.35em .5em;max-width:100%}
+input[type=range]{width:min(360px,100%);padding:0;border:0}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--soft);font-size:13px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:.25em .3em;text-align:right;border-bottom:1px solid var(--line);font-size:.95rem}td:first-child,th:first-child{text-align:left;padding-left:0}caption{text-align:left;font-weight:600}
+.a{color:var(--a);font-weight:600}.b{color:var(--b);font-weight:600}a{color:var(--a)}td .soft{white-space:nowrap}
+@media(max-width:420px){td,th{font-size:.82rem;padding:.25em .15em}td .soft{font-size:.74rem;white-space:normal}}
+</style></head><body>
+<h1>A noise step in the silence, tested again</h1>
+<p>The background noise changes while a simulated neuron is silent. After a rise, a threshold that adapts every 0.1 s is one block late, and reports spikes that are not there. Does the average over five seconds show it? In c1, the one condition with a rise inside the silence, two predictions failed: the 5 s average did not stay within one per second, and not every recording recovered within 0.2 s. Its step, 2.3 times, was larger than the 1.667 of the earlier study. <strong>Simulated data throughout.</strong> The conditions were chosen before their results were seen.</p>
+<form id="form">
+<label>Condition<select id="cell"></select></label>
+<label>Control<select id="variant"><option value="given">as chosen</option><option value="no step">same, without the step</option><option value="silent later">same, silence after the step</option></select></label>
+<label>Recording<select id="rec"></select></label>
+<label>Time shown<select id="view"></select></label>
+<button type="reset">Reset</button><button type="button" id="save">Save values</button>
+</form>
+<p id="what" class="soft"></p>
+<div id="wave"></div>
+<p class="soft">Time in seconds, voltage in µV. Three rows of marks: true spikes, then detections of the <span class="a">fixed</span> and the <span class="b">adaptive</span> detector. ● true detection · ▲ false alarm · × missed spike. Lines show the thresholds, <span class="a">fixed solid</span> and <span class="b">adaptive dashed</span>. The shaded second is silent. The dotted line is the noise step or the change of rate.</p>
+<p id="say" aria-live="polite"></p>
+<table><caption id="cap"></caption><thead><tr><th></th><th class="a">Fixed</th><th class="b">Adaptive</th></tr></thead><tbody id="body"></tbody></table>
+<p class="soft">Counts are summed over all recordings. Brackets are 95% intervals for noise and spike timing only. The recovery time is from the step to the first 0.1 s block whose noise scale is within 10% of the value it would have had if the new background had always been there. The fixed threshold never changes.</p>
+<h2>Condition c1 at other step sizes</h2>
+<p class="soft">Added after the result was known. Eleven step sizes were computed. Nothing is interpolated.</p>
+<label for="size">Step size: <output id="sizeout"></output></label><input type="range" id="size" min="0" max="10" step="1">
+<p id="sizesay" aria-live="polite"></p>
+<div id="sweep"></div>
+<p class="soft">Adaptive false alarms per second on a logarithmic axis: <span class="b">silent second, circles</span> · average over 5 s, squares. Dotted line: one per second.</p>
+<p class="soft"><a href="../article.md">Article</a> · <a href="../transfer-design.md">Design</a> · <a href="summary.csv">All counts</a> · <a href="sweep.csv">Step sizes</a> · <a href="../silence/index.html">The earlier silence experiment</a></p>
+<noscript><img src="../figures/timecourse.png" alt="False alarms in time for condition c1, simulated" style="max-width:100%"></noscript>
+<script>
+const D=/*DATA*/null,$=i=>document.getElementById(i),FS=25000,RULE=['fixed','adaptive'],COL={fixed:'var(--a)',adaptive:'var(--b)'};
+const f=(v,d=2)=>v.toFixed(d),ids=[...new Set(Object.keys(D.cells).map(k=>k.split('|')[0]))];
+const about=c=>[c.silence_start_s===null?'no silence':`silent ${f(c.silence_start_s)}–${f(c.silence_start_s+1)} s`,c.noise_step_s===null?'steady background':`background × ${c.noise_multiplier} at ${f(c.noise_step_s)} s`,c.change_time_s===undefined?`${c.rate_hz} spikes/s`:`${c.rate_before_hz} then ${c.rate_after_hz} spikes/s from ${f(c.change_time_s)} s`,c.resistance==='fall'?'electrode resistance falls 600 to 40 kΩ':'40 kΩ'].join(', ');
+let state;
+function match(pred,truth){const hit=new Set(),good=new Set();let j=0;pred.forEach((p,i)=>{while(j<truth.length&&p-truth[j]>25)j++;if(j<truth.length&&truth[j]-p<=25){good.add(i);hit.add(j);j++}});return{good,hit}}
+function choose(){const id=$('cell').value;for(const o of $('variant').options)o.disabled=!D.cells[id+'|'+o.value];if(!D.cells[id+'|'+$('variant').value])$('variant').value='given';
+ const c=D.cells[id+'|'+$('variant').value].setting,old=$('view').value,views=[['all','whole recording']];
+ if(c.silence_start_s!==null)views.push(['silent','the silent second']);if(c.noise_step_s!==null)views.push(['step','around the step']);if(c.change_time_s!==undefined)views.push(['change','around the rate change']);
+ $('view').innerHTML=views.map(v=>`<option value="${v[0]}">${v[1]}</option>`).join('');$('view').value=views.some(v=>v[0]===old)?old:'all';update()}
+function update(){const id=$('cell').value,variant=$('variant').value,cell=D.cells[id+'|'+variant],c=cell.setting,n=+$('rec').value,rec=cell.shown[n],view=$('view').value;
+ const [lo,hi]=view==='silent'?[c.silence_start_s,c.silence_start_s+1]:view==='step'?[Math.max(0,c.noise_step_s-.25),Math.min(5,c.noise_step_s+.45)]:view==='change'?[c.change_time_s-.5,c.change_time_s+.5]:[0,5];
+ $('what').textContent=`${id}: ${about(c)}. Seed ${D.seeds[n]}.`;
+ const own={};for(const r of RULE){const m=match(rec[r].picks,rec.truth),inside=s=>s>=lo*FS-.5&&s<hi*FS-.5;
+  own[r]={m,true_detections:rec.truth.filter((s,j)=>m.hit.has(j)&&inside(s)).length,misses:rec.truth.filter((s,j)=>!m.hit.has(j)&&inside(s)).length,false_alarms:rec[r].picks.filter((s,i)=>!m.good.has(i)&&inside(s)).length}}
+ $('say').textContent=`This recording, ${f(lo)}–${f(hi)} s: `+RULE.map(r=>`${r} ${own[r].true_detections} true detections, ${own[r].misses} missed, ${own[r].false_alarms} false alarms`).join('; ')+'.';
+ const pool={};for(const r of RULE){const q=cell.rules[r];pool[r]={recovery:q.recovery};for(const w of['recording','silent'])if(q.counts[w]){const t=q.counts[w].reduce((a,v)=>a.map((x,i)=>x+v[i]),[0,0,0]),secs=D.recordings*(w==='silent'?1:5);
+   pool[r][w]={true_detections:t[0],false_alarms:t[1],misses:t[2],false_alarms_per_s:t[1]/secs,interval:q.interval[w],recall:t[0]+t[2]?t[0]/(t[0]+t[2]):null}}}
+ const line=(name,g)=>`<tr><td>${name}</td>${RULE.map(r=>`<td>${g(pool[r],r)}</td>`).join('')}</tr>`,fa=w=>p=>p[w]?`${f(p[w].false_alarms_per_s)}<br><span class="soft">[${f(p[w].interval[0])}, ${f(p[w].interval[1])}]</span>`:'no silence';
+ const rv=(p,r)=>r==='fixed'?'never adapts':!p.recovery?'no step':p.recovery.median_s===null?'not reached':`${f(p.recovery.median_s)} median<br><span class="soft">longest ${f(p.recovery.longest_s)}, ${p.recovery.within_limit} of ${p.recovery.recordings} within 0.2 s</span>`;
+ $('cap').textContent=`All ${D.recordings} recordings`;
+ $('body').innerHTML=line('False alarms per s, silent second',fa('silent'))+line('False alarms per s, whole 5 s',fa('recording'))+line('Recall, whole 5 s',p=>f(p.recording.recall,3))+line('Recall, silent second',p=>p.silent?'undefined':'no silence')+line('Missed, whole 5 s',p=>p.recording.misses)+line('False alarms, whole 5 s',p=>p.recording.false_alarms)+line('Recovery time, s',rv);
+ state={input_class:'simulated',condition:id,control:variant,setting:c,seed:D.seeds[n],shown_window_s:[lo,hi],shown_recording:Object.fromEntries(RULE.map(r=>[r,{true_detections:own[r].true_detections,misses:own[r].misses,false_alarms:own[r].false_alarms}])),all_recordings:pool,truth_samples:rec.truth,detection_samples:Object.fromEntries(RULE.map(r=>[r,rec[r].picks])),sampling_hz:FS};
+ draw(c,rec,own,lo,hi)}
+const open=(w,h,l)=>`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${l}">`;
+const mark=(x,y,k,c)=>k===0?`<circle cx="${x}" cy="${y}" r="3.4" fill="${c}"/>`:k===1?`<path d="M${x} ${y-6}l5 10h-10z" fill="${c}" stroke="var(--ink)"/>`:`<path d="M${x-4} ${y-4}l8 8m0-8l-8 8" stroke="var(--ink)" stroke-width="2"/>`;
+function draw(c,rec,own,lo,hi){const n=Math.max(280,$('wave').clientWidth),h=360,L=66,R=10,base=250,X=t=>L+(t-lo)/(hi-lo)*(n-L-R),Y=v=>20+(70-v)/190*(base-20);
+ const y=v=>Y(Math.max(-120,Math.min(70,v))).toFixed(1);
+ let s=open(n,h,'Voltage range, thresholds, true spikes and detections')+`<defs><clipPath id="clip"><rect x="${L}" y="14" width="${n-L-R}" height="${h-30}"/></clipPath></defs>`;
+ for(const v of[-100,-50,0,50])s+=`<path d="M${L} ${Y(v)}H${n-R}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v<0?'−'+-v:v}</text>`;
+ const step=hi-lo>2?1:hi-lo>.8?.2:.1;for(let k=Math.ceil(lo/step-1e-9);k*step<=hi+1e-9;k++){const t=k*step;s+=`<text x="${X(t)}" y="${h-4}" text-anchor="middle">${+t.toFixed(1)}</text>`}
+ s+=`<text x="0" y="12">voltage (µV)</text><g clip-path="url(#clip)">`;
+ if(c.silence_start_s!==null)s+=`<rect x="${X(c.silence_start_s)}" y="14" width="${X(c.silence_start_s+1)-X(c.silence_start_s)}" height="${h-30}" fill="var(--quiet)"/>`;
+ const at=i=>X((i+.5)/250).toFixed(1);
+ s+=`<path fill="var(--wave)" d="M${rec.low.map((v,i)=>at(i)+' '+y(v)).join('L')}L${rec.high.map((v,i)=>at(i)+' '+y(v)).reverse().join('L')}Z"/>`;
+ for(const r of RULE)s+=`<path fill="none" stroke="${COL[r]}" stroke-width="2.2" ${r==='adaptive'?'stroke-dasharray="8 4"':''} d="M${rec[r].level.map((v,i)=>X(i/10).toFixed(1)+' '+y(-v)+'H'+X((i+1)/10).toFixed(1)).join('L')}"/>`;
+ const mk=c.noise_step_s!==null?c.noise_step_s:c.change_time_s;if(mk!==undefined)s+=`<path d="M${X(mk)} 14V${h-16}" stroke="var(--ink)" stroke-dasharray="2 3"/>`;
+ rec.truth.forEach(q=>s+=`<path d="M${X(q/FS).toFixed(1)} ${base+14}v14" stroke="var(--ink)" stroke-width="1.5"/>`);
+ RULE.forEach((r,j)=>{const v=base+49+j*27,m=own[r].m;rec.truth.forEach((q,k)=>{if(!m.hit.has(k))s+=mark(X(q/FS).toFixed(1),v,2,COL[r])});rec[r].picks.forEach((q,i)=>s+=mark(X(q/FS).toFixed(1),v,m.good.has(i)?0:1,COL[r]))});
+ s+='</g>';[['truth','var(--ink)'],['fixed',COL.fixed],['adaptive',COL.adaptive]].forEach((q,j)=>s+=`<text x="${L-8}" y="${base+25+j*27}" text-anchor="end" style="fill:${q[1]}">${q[0]}</text>`);
+ $('wave').innerHTML=s+'</svg>'}
+function sweep(){const k=+$('size').value,q=D.sweep[k],n=Math.max(280,$('sweep').clientWidth),h=240,L=40,R=12,X=m=>L+(m-.95)/1.8*(n-L-R),Y=v=>12+(Math.log10(40)-Math.log10(v))/(Math.log10(40)-Math.log10(.1))*(h-48);
+ $('sizeout').textContent=`background × ${q[0]}`;
+ $('sizesay').textContent=`Silent second ${f(q[1])} false alarms per second [${f(q[2])}, ${f(q[3])}]; 5 s average ${f(q[4])} [${f(q[5])}, ${f(q[6])}]. `+(q[3]<=1?'The silent second stays within the budget.':q[2]>1?(q[6]<=1?'The silent second is over the budget and the average hides it.':q[5]>1?'Both are over the budget.':'The silent second is over the budget; the average is undecided.'):'The silent second is undecided against the budget.');
+ let s=open(n,h,'Adaptive false alarms against step size')+`<text x="${n-R}" y="${h-2}" text-anchor="end">step size (× 9 µV)</text>`;
+ for(const v of[.1,1,10])s+=`<path d="M${L} ${Y(v)}H${n-R}" stroke="var(--line)" ${v===1?'stroke-dasharray="2 3" style="stroke:var(--ink)"':''}/><text x="${L-5}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+ for(const m of[1,1.5,2,2.5])s+=`<text x="${X(m)}" y="${h-18}" text-anchor="middle">${m}</text>`;
+ s+=`<path d="M${X(q[0])} 12V${h-36}" stroke="var(--ink)" stroke-width="1.5"/>`;
+ for(const [i,col,round] of[[1,'var(--b)',true],[4,'var(--ink)',false]]){s+=`<path fill="none" stroke="${col}" stroke-width="2" d="M${D.sweep.map(r=>X(r[0])+' '+Y(r[i])).join('L')}"/>`;for(const r of D.sweep)s+=round?`<circle cx="${X(r[0])}" cy="${Y(r[i])}" r="4" fill="${col}"/>`:`<rect x="${X(r[0])-3.5}" y="${Y(r[i])-3.5}" width="7" height="7" fill="${col}"/>`}
+ $('sweep').innerHTML=s+'</svg>'}
+$('cell').innerHTML=ids.map(i=>`<option value="${i}">${i}: ${about(D.cells[i+'|given'].setting)}</option>`).join('');
+$('rec').innerHTML=D.seeds.map((q,i)=>`<option value="${i}">${i+1} of the first four</option>`).join('');
+const reset=()=>{$('cell').value=ids[0];$('variant').value='given';$('rec').value='0';$('size').value='9';choose();sweep()};
+$('form').addEventListener('input',e=>['cell','variant'].includes(e.target.id)?choose():update());
+$('form').addEventListener('submit',e=>e.preventDefault());$('form').addEventListener('reset',()=>setTimeout(reset));
+$('size').addEventListener('input',sweep);
+$('save').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(state)+'\n'],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download=`transfer-${state.condition}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(u),1e3)};
+let wide=0;new ResizeObserver(()=>{if(innerWidth!==wide){wide=innerWidth;if(state){update();sweep()}}}).observe(document.body);reset();
+</script></body></html>

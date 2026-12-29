@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "project": "P081",
+  "revision": "development",
+  "scenario_id": "sealed",
+  "input_class": "simulated",
+  "provenance": "HH cable, 6.3 C",
+  "seed": null,
+  "units": {
+    "time_s": "s",
+    "extracellular_v": "V"
+  },
+  "parameters": {
+    "sampling_rate_hz": 25000,
+    "distance_m": 2.5e-05,
+    "side_m": 1.6e-05,
+    "duration_s": 0.5,
+    "trial_id": "0",
+    "filter_delay_s": 0
+  },
+  "filter": "periodic brick wall through 10 kHz, zero phase",
+  "sha256": {
+    "waveform.csv": "b2c43c3fadd9327f377db817b230941407b8c349ecace7875edbbda47ae2f34d",
+    "events.csv": "a7484b7ebd8597624612bc83a04c39c96c370c55b5e966eb62ad1acf32a3626b"
+  }
+}

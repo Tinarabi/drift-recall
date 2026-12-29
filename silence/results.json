@@ -1,0 +1,8631 @@
+{
+ "input_class": "simulated",
+ "recordings": 96,
+ "seconds_each": 5,
+ "threshold": 4.25,
+ "noise_scale_uV": {
+  "low": 7.306899522095333,
+  "high": 4.30774356628174
+ },
+ "seeds": {
+  "calibration": [
+   31000,
+   31031
+  ],
+  "evaluation": [
+   32000,
+   32095
+  ],
+  "resampling": 34000
+ },
+ "budget_per_s": 1.0,
+ "margin_per_s": 1.0,
+ "settled_scale_uV": 10.931618196357087,
+ "silence_by_position": [
+  {
+   "scenario": "steady",
+   "detector": "fixed",
+   "first_per_s": 0.3125,
+   "middle_per_s": 0.16666666666666666,
+   "last_per_s": 0.2604166666666667,
+   "last_minus_first": -0.052083333333333336,
+   "interval": [
+    -0.19791666666666666,
+    0.09375
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "frozen",
+   "first_per_s": 0.3645833333333333,
+   "middle_per_s": 0.13541666666666666,
+   "last_per_s": 0.23958333333333334,
+   "last_minus_first": -0.125,
+   "interval": [
+    -0.27109374999999974,
+    0.020833333333333332
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "adaptive",
+   "first_per_s": 0.34375,
+   "middle_per_s": 0.16666666666666666,
+   "last_per_s": 0.3020833333333333,
+   "last_minus_first": -0.041666666666666664,
+   "interval": [
+    -0.20833333333333334,
+    0.125
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "fixed",
+   "first_per_s": 0.03125,
+   "middle_per_s": 0.0,
+   "last_per_s": 0.0,
+   "last_minus_first": -0.03125,
+   "interval": [
+    -0.07291666666666667,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "frozen",
+   "first_per_s": 0.03125,
+   "middle_per_s": 0.0,
+   "last_per_s": 0.0,
+   "last_minus_first": -0.03125,
+   "interval": [
+    -0.07291666666666667,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "adaptive",
+   "first_per_s": 0.1875,
+   "middle_per_s": 0.3645833333333333,
+   "last_per_s": 0.2604166666666667,
+   "last_minus_first": 0.07291666666666667,
+   "interval": [
+    -0.0625,
+    0.20833333333333334
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "fixed",
+   "first_per_s": 0.0,
+   "middle_per_s": 0.0,
+   "last_per_s": 0.010416666666666666,
+   "last_minus_first": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "frozen",
+   "first_per_s": 0.25,
+   "middle_per_s": 0.5416666666666666,
+   "last_per_s": 21.75,
+   "last_minus_first": 21.5,
+   "interval": [
+    20.322916666666668,
+    22.666666666666668
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "adaptive",
+   "first_per_s": 0.2708333333333333,
+   "middle_per_s": 0.34375,
+   "last_per_s": 0.6041666666666666,
+   "last_minus_first": 0.3333333333333333,
+   "interval": [
+    0.13541666666666666,
+    0.5416666666666666
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "fixed",
+   "first_per_s": 0.2916666666666667,
+   "middle_per_s": 0.0,
+   "last_per_s": 0.0,
+   "last_minus_first": -0.2916666666666667,
+   "interval": [
+    -0.40625,
+    -0.1875
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "frozen",
+   "first_per_s": 0.34375,
+   "middle_per_s": 0.0,
+   "last_per_s": 0.0,
+   "last_minus_first": -0.34375,
+   "interval": [
+    -0.4583333333333333,
+    -0.23958333333333334
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "adaptive",
+   "first_per_s": 0.34375,
+   "middle_per_s": 0.3125,
+   "last_per_s": 0.2708333333333333,
+   "last_minus_first": -0.07291666666666667,
+   "interval": [
+    -0.22916666666666666,
+    0.08333333333333333
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "fixed",
+   "first_per_s": 5.21875,
+   "middle_per_s": 5.4375,
+   "last_per_s": 4.96875,
+   "last_minus_first": -0.25,
+   "interval": [
+    -0.8854166666666666,
+    0.3645833333333333
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "frozen",
+   "first_per_s": 1.9583333333333333,
+   "middle_per_s": 1.15625,
+   "last_per_s": 1.2291666666666667,
+   "last_minus_first": -0.7291666666666666,
+   "interval": [
+    -1.0520833333333333,
+    -0.3854166666666667
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "adaptive",
+   "first_per_s": 1.7395833333333333,
+   "middle_per_s": 2.09375,
+   "last_per_s": 2.1666666666666665,
+   "last_minus_first": 0.4270833333333333,
+   "interval": [
+    0.03125,
+    0.84375
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "fixed",
+   "first_per_s": 0.3125,
+   "middle_per_s": 0.16666666666666666,
+   "last_per_s": 0.2604166666666667,
+   "last_minus_first": -0.052083333333333336,
+   "interval": [
+    -0.19791666666666666,
+    0.09375
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "frozen",
+   "first_per_s": 0.3645833333333333,
+   "middle_per_s": 0.13541666666666666,
+   "last_per_s": 0.23958333333333334,
+   "last_minus_first": -0.125,
+   "interval": [
+    -0.27109374999999974,
+    0.020833333333333332
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "adaptive",
+   "first_per_s": 0.34375,
+   "middle_per_s": 0.16666666666666666,
+   "last_per_s": 0.2916666666666667,
+   "last_minus_first": -0.052083333333333336,
+   "interval": [
+    -0.22916666666666666,
+    0.11458333333333333
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "fixed",
+   "first_per_s": 0.03125,
+   "middle_per_s": 0.0,
+   "last_per_s": 0.0,
+   "last_minus_first": -0.03125,
+   "interval": [
+    -0.07291666666666667,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "frozen",
+   "first_per_s": 0.03125,
+   "middle_per_s": 0.0,
+   "last_per_s": 0.0,
+   "last_minus_first": -0.03125,
+   "interval": [
+    -0.07291666666666667,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "adaptive",
+   "first_per_s": 0.1875,
+   "middle_per_s": 0.3645833333333333,
+   "last_per_s": 0.2604166666666667,
+   "last_minus_first": 0.07291666666666667,
+   "interval": [
+    -0.0625,
+    0.20833333333333334
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "fixed",
+   "first_per_s": 0.0,
+   "middle_per_s": 0.0,
+   "last_per_s": 0.010416666666666666,
+   "last_minus_first": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "frozen",
+   "first_per_s": 0.25,
+   "middle_per_s": 0.3333333333333333,
+   "last_per_s": 16.145833333333332,
+   "last_minus_first": 15.895833333333334,
+   "interval": [
+    14.94765625,
+    16.864583333333332
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "adaptive",
+   "first_per_s": 0.2708333333333333,
+   "middle_per_s": 0.34375,
+   "last_per_s": 0.6041666666666666,
+   "last_minus_first": 0.3333333333333333,
+   "interval": [
+    0.13541666666666666,
+    0.5416666666666666
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "fixed",
+   "first_per_s": 22.583333333333332,
+   "middle_per_s": 50.510416666666664,
+   "last_per_s": 50.010416666666664,
+   "last_minus_first": 27.427083333333332,
+   "interval": [
+    25.833333333333332,
+    29.010416666666668
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "frozen",
+   "first_per_s": 22.947916666666668,
+   "middle_per_s": 45.229166666666664,
+   "last_per_s": 44.875,
+   "last_minus_first": 21.927083333333332,
+   "interval": [
+    20.177083333333332,
+    23.666666666666668
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "adaptive",
+   "first_per_s": 3.71875,
+   "middle_per_s": 0.28125,
+   "last_per_s": 0.3020833333333333,
+   "last_minus_first": -3.4166666666666665,
+   "interval": [
+    -3.8229166666666665,
+    -3.0104166666666665
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "fixed",
+   "first_per_s": 0.3125,
+   "middle_per_s": 22.208333333333332,
+   "last_per_s": 50.010416666666664,
+   "last_minus_first": 49.697916666666664,
+   "interval": [
+    48.458072916666666,
+    50.947916666666664
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "frozen",
+   "first_per_s": 0.3645833333333333,
+   "middle_per_s": 20.0625,
+   "last_per_s": 44.875,
+   "last_minus_first": 44.510416666666664,
+   "interval": [
+    42.54140625,
+    46.458333333333336
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "adaptive",
+   "first_per_s": 0.34375,
+   "middle_per_s": 3.4895833333333335,
+   "last_per_s": 0.3020833333333333,
+   "last_minus_first": -0.041666666666666664,
+   "interval": [
+    -0.20833333333333334,
+    0.125
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "fixed",
+   "first_per_s": 0.3125,
+   "middle_per_s": 0.16666666666666666,
+   "last_per_s": 22.9375,
+   "last_minus_first": 22.625,
+   "interval": [
+    21.770833333333332,
+    23.489843749999995
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "frozen",
+   "first_per_s": 0.3645833333333333,
+   "middle_per_s": 0.13541666666666666,
+   "last_per_s": 20.604166666666668,
+   "last_minus_first": 20.239583333333332,
+   "interval": [
+    19.21875,
+    21.229166666666668
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "adaptive",
+   "first_per_s": 0.34375,
+   "middle_per_s": 0.16666666666666666,
+   "last_per_s": 3.8541666666666665,
+   "last_minus_first": 3.5104166666666665,
+   "interval": [
+    3.1145833333333335,
+    3.9270833333333335
+   ]
+  }
+ ],
+ "silent_against_active": [
+  {
+   "scenario": "steady",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 0.3125,
+   "active_per_s": 0.3020833333333333,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 0.16666666666666666,
+   "active_per_s": 0.16666666666666666,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 0.2604166666666667,
+   "active_per_s": 0.23958333333333334,
+   "difference": 0.020833333333333332,
+   "interval": [
+    0.0,
+    0.052083333333333336
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 0.3645833333333333,
+   "active_per_s": 0.22916666666666666,
+   "difference": 0.13541666666666666,
+   "interval": [
+    0.0625,
+    0.21875
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 0.13541666666666666,
+   "active_per_s": 0.16666666666666666,
+   "difference": -0.03125,
+   "interval": [
+    -0.057291666666666664,
+    -0.010416666666666666
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 0.23958333333333334,
+   "active_per_s": 0.2552083333333333,
+   "difference": -0.015625,
+   "interval": [
+    -0.052083333333333336,
+    0.026041666666666668
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 0.34375,
+   "active_per_s": 0.25,
+   "difference": 0.09375,
+   "interval": [
+    0.041666666666666664,
+    0.15625
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 0.16666666666666666,
+   "active_per_s": 0.11458333333333333,
+   "difference": 0.052083333333333336,
+   "interval": [
+    0.010416666666666666,
+    0.11458333333333333
+   ]
+  },
+  {
+   "scenario": "steady",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 0.3020833333333333,
+   "active_per_s": 0.21875,
+   "difference": 0.08333333333333333,
+   "interval": [
+    0.03125,
+    0.15625
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 0.03125,
+   "active_per_s": 0.020833333333333332,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 0.03125,
+   "active_per_s": 0.020833333333333332,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 0.1875,
+   "active_per_s": 0.125,
+   "difference": 0.0625,
+   "interval": [
+    0.020833333333333332,
+    0.11458333333333333
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 0.3645833333333333,
+   "active_per_s": 0.19791666666666666,
+   "difference": 0.16666666666666666,
+   "interval": [
+    0.09375,
+    0.23958333333333334
+   ]
+  },
+  {
+   "scenario": "rise",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 0.2604166666666667,
+   "active_per_s": 0.14583333333333334,
+   "difference": 0.11458333333333333,
+   "interval": [
+    0.052083333333333336,
+    0.1875
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 0.010416666666666666,
+   "active_per_s": 0.010416666666666666,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 0.25,
+   "active_per_s": 0.16666666666666666,
+   "difference": 0.08333333333333333,
+   "interval": [
+    0.020833333333333332,
+    0.15625
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 0.5416666666666666,
+   "active_per_s": 0.703125,
+   "difference": -0.16145833333333334,
+   "interval": [
+    -0.22916666666666666,
+    -0.09895833333333333
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 21.75,
+   "active_per_s": 24.234375,
+   "difference": -2.484375,
+   "interval": [
+    -2.8645833333333335,
+    -2.109375
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 0.2708333333333333,
+   "active_per_s": 0.17708333333333334,
+   "difference": 0.09375,
+   "interval": [
+    0.03125,
+    0.16666666666666666
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 0.34375,
+   "active_per_s": 0.21875,
+   "difference": 0.125,
+   "interval": [
+    0.0625,
+    0.19791666666666666
+   ]
+  },
+  {
+   "scenario": "fall",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 0.6041666666666666,
+   "active_per_s": 0.4895833333333333,
+   "difference": 0.11458333333333333,
+   "interval": [
+    0.052083333333333336,
+    0.17708333333333334
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 0.2916666666666667,
+   "active_per_s": 0.28125,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 0.34375,
+   "active_per_s": 0.22916666666666666,
+   "difference": 0.11458333333333333,
+   "interval": [
+    0.052083333333333336,
+    0.1875
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 0.34375,
+   "active_per_s": 0.25,
+   "difference": 0.09375,
+   "interval": [
+    0.041666666666666664,
+    0.15625
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 0.3125,
+   "active_per_s": 0.19791666666666666,
+   "difference": 0.11458333333333333,
+   "interval": [
+    0.052083333333333336,
+    0.1875
+   ]
+  },
+  {
+   "scenario": "curve",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 0.2708333333333333,
+   "active_per_s": 0.15625,
+   "difference": 0.11458333333333333,
+   "interval": [
+    0.052083333333333336,
+    0.1875
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 5.21875,
+   "active_per_s": 4.947916666666667,
+   "difference": 0.2708333333333333,
+   "interval": [
+    0.17708333333333334,
+    0.3854166666666667
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 5.4375,
+   "active_per_s": 5.177083333333333,
+   "difference": 0.2604166666666667,
+   "interval": [
+    0.16666666666666666,
+    0.3645833333333333
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 4.96875,
+   "active_per_s": 4.75,
+   "difference": 0.21875,
+   "interval": [
+    0.13541666666666666,
+    0.3020833333333333
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 1.9583333333333333,
+   "active_per_s": 1.5833333333333333,
+   "difference": 0.375,
+   "interval": [
+    0.2604166666666667,
+    0.4895833333333333
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 1.15625,
+   "active_per_s": 1.2239583333333333,
+   "difference": -0.06770833333333333,
+   "interval": [
+    -0.14583333333333334,
+    0.010416666666666666
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 1.2291666666666667,
+   "active_per_s": 1.28125,
+   "difference": -0.052083333333333336,
+   "interval": [
+    -0.13020833333333334,
+    0.026041666666666668
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 1.7395833333333333,
+   "active_per_s": 1.3854166666666667,
+   "difference": 0.3541666666666667,
+   "interval": [
+    0.25,
+    0.4583333333333333
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 2.09375,
+   "active_per_s": 1.7604166666666667,
+   "difference": 0.3333333333333333,
+   "interval": [
+    0.21875,
+    0.4583333333333333
+   ]
+  },
+  {
+   "scenario": "swell",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 2.1666666666666665,
+   "active_per_s": 1.84375,
+   "difference": 0.3229166666666667,
+   "interval": [
+    0.20833333333333334,
+    0.4479166666666667
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 0.3125,
+   "active_per_s": 0.3020833333333333,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 0.16666666666666666,
+   "active_per_s": 0.16145833333333334,
+   "difference": 0.005208333333333333,
+   "interval": [
+    0.0,
+    0.015625
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 0.2604166666666667,
+   "active_per_s": 0.25,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 0.3645833333333333,
+   "active_per_s": 0.22916666666666666,
+   "difference": 0.13541666666666666,
+   "interval": [
+    0.0625,
+    0.21875
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 0.13541666666666666,
+   "active_per_s": 0.16145833333333334,
+   "difference": -0.026041666666666668,
+   "interval": [
+    -0.052083333333333336,
+    0.0
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 0.23958333333333334,
+   "active_per_s": 0.2552083333333333,
+   "difference": -0.015625,
+   "interval": [
+    -0.046875,
+    0.015625
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 0.34375,
+   "active_per_s": 0.25,
+   "difference": 0.09375,
+   "interval": [
+    0.041666666666666664,
+    0.15625
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 0.16666666666666666,
+   "active_per_s": 0.10416666666666667,
+   "difference": 0.0625,
+   "interval": [
+    0.015625,
+    0.125
+   ]
+  },
+  {
+   "scenario": "double",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 0.2916666666666667,
+   "active_per_s": 0.17708333333333334,
+   "difference": 0.11458333333333333,
+   "interval": [
+    0.041666666666666664,
+    0.19791666666666666
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 0.03125,
+   "active_per_s": 0.020833333333333332,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 0.03125,
+   "active_per_s": 0.020833333333333332,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 0.1875,
+   "active_per_s": 0.125,
+   "difference": 0.0625,
+   "interval": [
+    0.020833333333333332,
+    0.11458333333333333
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 0.3645833333333333,
+   "active_per_s": 0.15625,
+   "difference": 0.20833333333333334,
+   "interval": [
+    0.13020833333333334,
+    0.2916666666666667
+   ]
+  },
+  {
+   "scenario": "rise and double",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 0.2604166666666667,
+   "active_per_s": 0.08333333333333333,
+   "difference": 0.17708333333333334,
+   "interval": [
+    0.10416666666666667,
+    0.2604166666666667
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 0.0,
+   "active_per_s": 0.0,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 0.010416666666666666,
+   "active_per_s": 0.010416666666666666,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 0.25,
+   "active_per_s": 0.0625,
+   "difference": 0.1875,
+   "interval": [
+    0.10416666666666667,
+    0.28125
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 0.3333333333333333,
+   "active_per_s": 0.5833333333333334,
+   "difference": -0.25,
+   "interval": [
+    -0.3333333333333333,
+    -0.17708333333333334
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 16.145833333333332,
+   "active_per_s": 21.552083333333332,
+   "difference": -5.40625,
+   "interval": [
+    -5.916666666666667,
+    -4.911328125000002
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 0.2708333333333333,
+   "active_per_s": 0.052083333333333336,
+   "difference": 0.21875,
+   "interval": [
+    0.13541666666666666,
+    0.3125
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 0.34375,
+   "active_per_s": 0.1875,
+   "difference": 0.15625,
+   "interval": [
+    0.08854166666666667,
+    0.234375
+   ]
+  },
+  {
+   "scenario": "fall and halve",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 0.6041666666666666,
+   "active_per_s": 0.4895833333333333,
+   "difference": 0.11458333333333333,
+   "interval": [
+    0.052083333333333336,
+    0.17708333333333334
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 22.583333333333332,
+   "active_per_s": 21.5625,
+   "difference": 1.0208333333333333,
+   "interval": [
+    0.8125,
+    1.2395833333333333
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 50.510416666666664,
+   "active_per_s": 47.979166666666664,
+   "difference": 2.53125,
+   "interval": [
+    2.2083333333333335,
+    2.84375
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 50.010416666666664,
+   "active_per_s": 47.635416666666664,
+   "difference": 2.375,
+   "interval": [
+    2.0833333333333335,
+    2.6666666666666665
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 22.947916666666668,
+   "active_per_s": 19.114583333333332,
+   "difference": 3.8333333333333335,
+   "interval": [
+    3.3645833333333335,
+    4.3125
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 45.229166666666664,
+   "active_per_s": 45.5625,
+   "difference": -0.3333333333333333,
+   "interval": [
+    -0.6979166666666666,
+    0.036458333333333336
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 44.875,
+   "active_per_s": 45.322916666666664,
+   "difference": -0.4479166666666667,
+   "interval": [
+    -0.9375,
+    0.01575520833333144
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 3.71875,
+   "active_per_s": 3.15625,
+   "difference": 0.5625,
+   "interval": [
+    0.40625,
+    0.71875
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 0.28125,
+   "active_per_s": 0.1875,
+   "difference": 0.09375,
+   "interval": [
+    0.03125,
+    0.16666666666666666
+   ]
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 0.3020833333333333,
+   "active_per_s": 0.22916666666666666,
+   "difference": 0.07291666666666667,
+   "interval": [
+    0.03125,
+    0.125
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 0.3125,
+   "active_per_s": 0.3020833333333333,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 22.208333333333332,
+   "active_per_s": 21.197916666666668,
+   "difference": 1.0104166666666667,
+   "interval": [
+    0.8229166666666666,
+    1.2083333333333333
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 50.010416666666664,
+   "active_per_s": 47.635416666666664,
+   "difference": 2.375,
+   "interval": [
+    2.0833333333333335,
+    2.6666666666666665
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 0.3645833333333333,
+   "active_per_s": 0.22916666666666666,
+   "difference": 0.13541666666666666,
+   "interval": [
+    0.0625,
+    0.21875
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 20.0625,
+   "active_per_s": 20.229166666666668,
+   "difference": -0.16666666666666666,
+   "interval": [
+    -0.390625,
+    0.06770833333333333
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 44.875,
+   "active_per_s": 45.322916666666664,
+   "difference": -0.4479166666666667,
+   "interval": [
+    -0.9375,
+    0.01575520833333144
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 0.34375,
+   "active_per_s": 0.25,
+   "difference": 0.09375,
+   "interval": [
+    0.041666666666666664,
+    0.15625
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 3.4895833333333335,
+   "active_per_s": 2.875,
+   "difference": 0.6145833333333334,
+   "interval": [
+    0.4583333333333333,
+    0.78125
+   ]
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 0.3020833333333333,
+   "active_per_s": 0.22916666666666666,
+   "difference": 0.07291666666666667,
+   "interval": [
+    0.03125,
+    0.125
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "fixed",
+   "second": 1,
+   "silent_per_s": 0.3125,
+   "active_per_s": 0.3020833333333333,
+   "difference": 0.010416666666666666,
+   "interval": [
+    0.0,
+    0.03125
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "fixed",
+   "second": 3,
+   "silent_per_s": 0.16666666666666666,
+   "active_per_s": 0.16666666666666666,
+   "difference": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "fixed",
+   "second": 5,
+   "silent_per_s": 22.9375,
+   "active_per_s": 21.947916666666668,
+   "difference": 0.9895833333333334,
+   "interval": [
+    0.8020833333333334,
+    1.1875
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "frozen",
+   "second": 1,
+   "silent_per_s": 0.3645833333333333,
+   "active_per_s": 0.22916666666666666,
+   "difference": 0.13541666666666666,
+   "interval": [
+    0.0625,
+    0.21875
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "frozen",
+   "second": 3,
+   "silent_per_s": 0.13541666666666666,
+   "active_per_s": 0.16666666666666666,
+   "difference": -0.03125,
+   "interval": [
+    -0.057291666666666664,
+    -0.010416666666666666
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "frozen",
+   "second": 5,
+   "silent_per_s": 20.604166666666668,
+   "active_per_s": 20.817708333333332,
+   "difference": -0.21354166666666666,
+   "interval": [
+    -0.4739583333333333,
+    0.036458333333333336
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "adaptive",
+   "second": 1,
+   "silent_per_s": 0.34375,
+   "active_per_s": 0.25,
+   "difference": 0.09375,
+   "interval": [
+    0.041666666666666664,
+    0.15625
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "adaptive",
+   "second": 3,
+   "silent_per_s": 0.16666666666666666,
+   "active_per_s": 0.11458333333333333,
+   "difference": 0.052083333333333336,
+   "interval": [
+    0.010416666666666666,
+    0.11458333333333333
+   ]
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "detector": "adaptive",
+   "second": 5,
+   "silent_per_s": 3.8541666666666665,
+   "active_per_s": 3.25,
+   "difference": 0.6041666666666666,
+   "interval": [
+    0.4791666666666667,
+    0.7395833333333334
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 0.225,
+   "false_alarm_interval": [
+    0.17916666666666667,
+    0.27291666666666664
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 0.225,
+   "false_alarm_interval": [
+    0.17916666666666667,
+    0.27291666666666664
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.033723958333333304,
+   "interval": [
+    0.029557291666666652,
+    0.038024088541666674
+   ],
+   "interval_all_cells": [
+    0.02676757812500003,
+    0.04120117187500013
+   ],
+   "false_alarms_per_s": 2.6729166666666666,
+   "false_alarm_interval": [
+    2.5286416058613073,
+    2.823278301560404
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 2.6729166666666666,
+   "false_alarm_interval": [
+    2.5286416058613073,
+    2.823278301560404
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 0.21666666666666665,
+   "false_alarm_interval": [
+    0.17083333333333334,
+    0.26458333333333334
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": -0.00013020833333332593,
+   "interval": [
+    -0.0003906249999999778,
+    0.0
+   ],
+   "interval_all_cells": [
+    -0.0006510416666667407,
+    0.0
+   ],
+   "false_alarms_per_s": 0.21666666666666665,
+   "false_alarm_interval": [
+    0.17083333333333334,
+    0.26458333333333334
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.03190104166666663,
+   "interval": [
+    0.027864583333333304,
+    0.03619791666666672
+   ],
+   "interval_all_cells": [
+    0.025205078124999947,
+    0.03859700520833345
+   ],
+   "false_alarms_per_s": 2.5458333333333334,
+   "false_alarm_interval": [
+    2.4050777627099578,
+    2.692676871766558
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": -0.00013020833333343695,
+   "interval": [
+    -0.0003906250000000888,
+    0.0
+   ],
+   "interval_all_cells": [
+    -0.0006510416666667407,
+    0.0
+   ],
+   "false_alarms_per_s": 2.5458333333333334,
+   "false_alarm_interval": [
+    2.4050777627099578,
+    2.692676871766558
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 0.22291666666666665,
+   "false_alarm_interval": [
+    0.17916666666666667,
+    0.2693719735018838
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 0.22291666666666665,
+   "false_alarm_interval": [
+    0.17916666666666667,
+    0.2693719735018838
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.033072916666666674,
+   "interval": [
+    0.029296875,
+    0.036979166666666674
+   ],
+   "interval_all_cells": [
+    0.02741861979166666,
+    0.03932291666666665
+   ],
+   "false_alarms_per_s": 2.552083333333333,
+   "false_alarm_interval": [
+    2.411152646387763,
+    2.6991019171275044
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 2.552083333333333,
+   "false_alarm_interval": [
+    2.411152646387763,
+    2.6991019171275044
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.1841145833333333,
+   "interval": [
+    0.177734375,
+    0.19062500000000004
+   ],
+   "interval_all_cells": [
+    0.1743684895833333,
+    0.19453125000000004
+   ],
+   "false_alarms_per_s": 0.175,
+   "false_alarm_interval": [
+    0.1395868536245478,
+    0.21666190785393272
+   ],
+   "silent_false_alarms_per_s": 0.1875,
+   "silent_interval": [
+    0.10416666666666667,
+    0.2963308361200832
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.12565104166666663,
+   "interval": [
+    0.11848958333333337,
+    0.1328125
+   ],
+   "interval_all_cells": [
+    0.11452799479166671,
+    0.13697916666666665
+   ],
+   "false_alarms_per_s": 0.175,
+   "false_alarm_interval": [
+    0.1395868536245478,
+    0.21666190785393272
+   ],
+   "silent_false_alarms_per_s": 0.1875,
+   "silent_interval": [
+    0.10416666666666667,
+    0.2963308361200832
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 2.11875,
+   "false_alarm_interval": [
+    1.990517434028003,
+    2.2530761008147127
+   ],
+   "silent_false_alarms_per_s": 9.90625,
+   "silent_interval": [
+    9.286570028809683,
+    10.556408464489337
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.12565104166666663,
+   "interval": [
+    0.11848958333333337,
+    0.1328125
+   ],
+   "interval_all_cells": [
+    0.11452799479166671,
+    0.13697916666666665
+   ],
+   "false_alarms_per_s": 2.11875,
+   "false_alarm_interval": [
+    1.990517434028003,
+    2.2530761008147127
+   ],
+   "silent_false_alarms_per_s": 9.90625,
+   "silent_interval": [
+    9.286570028809683,
+    10.556408464489337
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.18177083333333333,
+   "interval": [
+    0.17565104166666667,
+    0.1880208333333333
+   ],
+   "interval_all_cells": [
+    0.17213541666666665,
+    0.1914615885416668
+   ],
+   "false_alarms_per_s": 0.19375,
+   "false_alarm_interval": [
+    0.15638125567343414,
+    0.2373568396361094
+   ],
+   "silent_false_alarms_per_s": 0.3645833333333333,
+   "silent_interval": [
+    0.25,
+    0.507047160094615
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.1440104166666667,
+   "interval": [
+    0.13632812500000002,
+    0.1518229166666667
+   ],
+   "interval_all_cells": [
+    0.13145507812499996,
+    0.15667643229166706
+   ],
+   "false_alarms_per_s": 0.19375,
+   "false_alarm_interval": [
+    0.15638125567343414,
+    0.2373568396361094
+   ],
+   "silent_false_alarms_per_s": 0.3645833333333333,
+   "silent_interval": [
+    0.25,
+    0.507047160094615
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.0010416666666667185,
+   "interval": [
+    0.0003906249999999778,
+    0.001822916666666674
+   ],
+   "interval_all_cells": [
+    0.00013020833333332593,
+    0.0024739583333333037
+   ],
+   "false_alarms_per_s": 2.04375,
+   "false_alarm_interval": [
+    1.9178431217903504,
+    2.1757515663457605
+   ],
+   "silent_false_alarms_per_s": 0.3645833333333333,
+   "silent_interval": [
+    0.25,
+    0.507047160094615
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.1440104166666667,
+   "interval": [
+    0.13632812500000002,
+    0.1518229166666667
+   ],
+   "interval_all_cells": [
+    0.131455078125,
+    0.1566764322916671
+   ],
+   "false_alarms_per_s": 2.04375,
+   "false_alarm_interval": [
+    1.9178431217903504,
+    2.1757515663457605
+   ],
+   "silent_false_alarms_per_s": 0.3645833333333333,
+   "silent_interval": [
+    0.25,
+    0.507047160094615
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.04257812500000002,
+   "interval": [
+    0.038541666666666696,
+    0.046744791666666674
+   ],
+   "interval_all_cells": [
+    0.036328125000000044,
+    0.04921874999999998
+   ],
+   "false_alarms_per_s": 0.18125,
+   "false_alarm_interval": [
+    0.14517381986629058,
+    0.2235712053802579
+   ],
+   "silent_false_alarms_per_s": 0.2604166666666667,
+   "silent_interval": [
+    0.16666666666666666,
+    0.38442637184927464
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.02864583333333337,
+   "interval": [
+    0.025130208333333348,
+    0.03216145833333328
+   ],
+   "interval_all_cells": [
+    0.023196614583333348,
+    0.03430013020833352
+   ],
+   "false_alarms_per_s": 0.18125,
+   "false_alarm_interval": [
+    0.14517381986629058,
+    0.2235712053802579
+   ],
+   "silent_false_alarms_per_s": 0.2604166666666667,
+   "silent_interval": [
+    0.16666666666666666,
+    0.38442637184927464
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.0010416666666667185,
+   "interval": [
+    0.0003906249999999778,
+    0.001822916666666674
+   ],
+   "interval_all_cells": [
+    0.00013020833333332593,
+    0.0024739583333333037
+   ],
+   "false_alarms_per_s": 2.03125,
+   "false_alarm_interval": [
+    1.9057348610881004,
+    2.162860025428598
+   ],
+   "silent_false_alarms_per_s": 0.2604166666666667,
+   "silent_interval": [
+    0.16666666666666666,
+    0.38442637184927464
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.02864583333333337,
+   "interval": [
+    0.025130208333333348,
+    0.03216145833333339
+   ],
+   "interval_all_cells": [
+    0.023196614583333348,
+    0.03430013020833352
+   ],
+   "false_alarms_per_s": 2.03125,
+   "false_alarm_interval": [
+    1.9057348610881004,
+    2.162860025428598
+   ],
+   "silent_false_alarms_per_s": 0.2604166666666667,
+   "silent_interval": [
+    0.16666666666666666,
+    0.38442637184927464
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.039583333333333304,
+   "interval": [
+    0.03554687499999998,
+    0.04361979166666663
+   ],
+   "interval_all_cells": [
+    0.03294270833333335,
+    0.04596354166666672
+   ],
+   "false_alarms_per_s": 0.2791666666666667,
+   "false_alarm_interval": [
+    0.2339026102510165,
+    0.33063456808574976
+   ],
+   "silent_false_alarms_per_s": 0.2708333333333333,
+   "silent_interval": [
+    0.17691732516246325,
+    0.39683358419921894
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.001953125,
+   "interval": [
+    0.0010416666666667185,
+    0.0029947916666667185
+   ],
+   "interval_all_cells": [
+    0.0005208333333333037,
+    0.00390625
+   ],
+   "false_alarms_per_s": 0.2791666666666667,
+   "false_alarm_interval": [
+    0.2339026102510165,
+    0.33063456808574976
+   ],
+   "silent_false_alarms_per_s": 0.2708333333333333,
+   "silent_interval": [
+    0.17691732516246325,
+    0.39683358419921894
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.002083333333333326,
+   "interval": [
+    0.0010416666666667185,
+    0.0032552083333333703
+   ],
+   "interval_all_cells": [
+    0.0005208333333333676,
+    0.004036458333333326
+   ],
+   "false_alarms_per_s": 0.28125,
+   "false_alarm_interval": [
+    0.23580979507803138,
+    0.33289341350956847
+   ],
+   "silent_false_alarms_per_s": 0.28125,
+   "silent_interval": [
+    0.185345522205882,
+    0.4092039838037716
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.001953125,
+   "interval": [
+    0.0010416666666667185,
+    0.0029947916666667185
+   ],
+   "interval_all_cells": [
+    0.0005208333333333037,
+    0.00390625
+   ],
+   "false_alarms_per_s": 0.28125,
+   "false_alarm_interval": [
+    0.23580979507803138,
+    0.33289341350956847
+   ],
+   "silent_false_alarms_per_s": 0.28125,
+   "silent_interval": [
+    0.185345522205882,
+    0.4092039838037716
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.15859374999999998,
+   "interval": [
+    0.1518229166666667,
+    0.16549479166666659
+   ],
+   "interval_all_cells": [
+    0.1473404947916666,
+    0.17016276041666695
+   ],
+   "false_alarms_per_s": 0.2833333333333333,
+   "false_alarm_interval": [
+    0.23541666666666666,
+    0.33515161393903636
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.0013020833333333703,
+   "interval": [
+    0.0005175781249999763,
+    0.002213541666666763
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0029947916666666075
+   ],
+   "false_alarms_per_s": 0.2833333333333333,
+   "false_alarm_interval": [
+    0.23541666666666666,
+    0.33515161393903636
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.002083333333333326,
+   "interval": [
+    0.0010416666666667185,
+    0.0032552083333333703
+   ],
+   "interval_all_cells": [
+    0.0005208333333333676,
+    0.004036458333333326
+   ],
+   "false_alarms_per_s": 0.28541666666666665,
+   "false_alarm_interval": [
+    0.2375,
+    0.3374091764334857
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.0013020833333333703,
+   "interval": [
+    0.0005175781249999763,
+    0.002213541666666652
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0029947916666667185
+   ],
+   "false_alarms_per_s": 0.28541666666666665,
+   "false_alarm_interval": [
+    0.2375,
+    0.3374091764334857
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.16054687499999998,
+   "interval": [
+    0.1537760416666667,
+    0.16731770833333326
+   ],
+   "interval_all_cells": [
+    0.149443359375,
+    0.17174479166666667
+   ],
+   "false_alarms_per_s": 0.27708333333333335,
+   "false_alarm_interval": [
+    0.23125,
+    0.32837507047707926
+   ],
+   "silent_false_alarms_per_s": 0.6041666666666666,
+   "silent_interval": [
+    0.4479166666666667,
+    0.78125
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.00013020833333332593,
+   "interval": [
+    0.0,
+    0.0003906250000000888
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0007812499999999556
+   ],
+   "false_alarms_per_s": 0.27708333333333335,
+   "false_alarm_interval": [
+    0.23125,
+    0.32837507047707926
+   ],
+   "silent_false_alarms_per_s": 0.6041666666666666,
+   "silent_interval": [
+    0.4479166666666667,
+    0.78125
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.00013020833333332593,
+   "interval": [
+    0.0,
+    0.0003906249999999778
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0007812499999999556
+   ],
+   "false_alarms_per_s": 0.2791666666666667,
+   "false_alarm_interval": [
+    0.23333333333333334,
+    0.33063456808574976
+   ],
+   "silent_false_alarms_per_s": 0.6041666666666666,
+   "silent_interval": [
+    0.4479166666666667,
+    0.78125
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.00013020833333332593,
+   "interval": [
+    0.0,
+    0.0003906249999999778
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0007812499999999556
+   ],
+   "false_alarms_per_s": 0.2791666666666667,
+   "false_alarm_interval": [
+    0.23333333333333334,
+    0.33063456808574976
+   ],
+   "silent_false_alarms_per_s": 0.6041666666666666,
+   "silent_interval": [
+    0.4479166666666667,
+    0.78125
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.5083333333333333,
+   "interval": [
+    0.4994791666666667,
+    0.5171875
+   ],
+   "interval_all_cells": [
+    0.4936393229166667,
+    0.522265625
+   ],
+   "false_alarms_per_s": 0.2,
+   "false_alarm_interval": [
+    0.16041666666666668,
+    0.24423423124860077
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.5063802083333333,
+   "interval": [
+    0.49348958333333337,
+    0.5190104166666667
+   ],
+   "interval_all_cells": [
+    0.486201171875,
+    0.5257063802083335
+   ],
+   "false_alarms_per_s": 0.2,
+   "false_alarm_interval": [
+    0.16041666666666668,
+    0.24423423124860077
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.0048177083333332815,
+   "interval": [
+    0.003515625000000022,
+    0.006119791666666652
+   ],
+   "interval_all_cells": [
+    0.0028645833333332815,
+    0.007031250000000044
+   ],
+   "false_alarms_per_s": 2.6479166666666667,
+   "false_alarm_interval": [
+    2.5043272409184634,
+    2.7975929327527043
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.5063802083333333,
+   "interval": [
+    0.49348958333333337,
+    0.5190104166666667
+   ],
+   "interval_all_cells": [
+    0.486201171875,
+    0.5257063802083335
+   ],
+   "false_alarms_per_s": 2.6479166666666667,
+   "false_alarm_interval": [
+    2.5043272409184634,
+    2.7975929327527043
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.37421875000000004,
+   "interval": [
+    0.3673177083333333,
+    0.3809895833333333
+   ],
+   "interval_all_cells": [
+    0.36328125,
+    0.38521158854166676
+   ],
+   "false_alarms_per_s": 0.20416666666666666,
+   "false_alarm_interval": [
+    0.16458333333333333,
+    0.24881377144403186
+   ],
+   "silent_false_alarms_per_s": 0.3125,
+   "silent_interval": [
+    0.21084243772313568,
+    0.44611318119591314
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.3944010416666667,
+   "interval": [
+    0.3858072916666667,
+    0.4028645833333333
+   ],
+   "interval_all_cells": [
+    0.380859375,
+    0.40898437499999996
+   ],
+   "false_alarms_per_s": 0.20416666666666666,
+   "false_alarm_interval": [
+    0.16458333333333333,
+    0.24881377144403186
+   ],
+   "silent_false_alarms_per_s": 0.3125,
+   "silent_interval": [
+    0.21084243772313568,
+    0.44611318119591314
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.011848958333333326,
+   "interval": [
+    0.009895833333333326,
+    0.013932291666666652
+   ],
+   "interval_all_cells": [
+    0.008593750000000067,
+    0.015289713541666828
+   ],
+   "false_alarms_per_s": 2.533333333333333,
+   "false_alarm_interval": [
+    2.3929286415002524,
+    2.679826135684681
+   ],
+   "silent_false_alarms_per_s": 0.3125,
+   "silent_interval": [
+    0.21084243772313568,
+    0.44611318119591314
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.3944010416666667,
+   "interval": [
+    0.3858072916666667,
+    0.4028645833333333
+   ],
+   "interval_all_cells": [
+    0.380859375,
+    0.40898437500000007
+   ],
+   "false_alarms_per_s": 2.533333333333333,
+   "false_alarm_interval": [
+    2.3929286415002524,
+    2.679826135684681
+   ],
+   "silent_false_alarms_per_s": 0.3125,
+   "silent_interval": [
+    0.21084243772313568,
+    0.44611318119591314
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.3212239583333333,
+   "interval": [
+    0.3140625,
+    0.32838541666666665
+   ],
+   "interval_all_cells": [
+    0.3100260416666667,
+    0.33247721354166676
+   ],
+   "false_alarms_per_s": 0.20416666666666666,
+   "false_alarm_interval": [
+    0.16575236890488565,
+    0.24881377144403186
+   ],
+   "silent_false_alarms_per_s": 0.2708333333333333,
+   "silent_interval": [
+    0.17691732516246325,
+    0.39683358419921894
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.34401041666666665,
+   "interval": [
+    0.33476562499999996,
+    0.3529947916666667
+   ],
+   "interval_all_cells": [
+    0.3288509114583333,
+    0.3579785156250004
+   ],
+   "false_alarms_per_s": 0.20416666666666666,
+   "false_alarm_interval": [
+    0.16575236890488565,
+    0.24881377144403186
+   ],
+   "silent_false_alarms_per_s": 0.2708333333333333,
+   "silent_interval": [
+    0.17691732516246325,
+    0.39683358419921894
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.011848958333333326,
+   "interval": [
+    0.009895833333333326,
+    0.013932291666666652
+   ],
+   "interval_all_cells": [
+    0.008593750000000067,
+    0.015289713541666828
+   ],
+   "false_alarms_per_s": 2.533333333333333,
+   "false_alarm_interval": [
+    2.3929286415002524,
+    2.679826135684681
+   ],
+   "silent_false_alarms_per_s": 0.2708333333333333,
+   "silent_interval": [
+    0.17691732516246325,
+    0.39683358419921894
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.34401041666666665,
+   "interval": [
+    0.33476562500000007,
+    0.3529947916666667
+   ],
+   "interval_all_cells": [
+    0.3288509114583334,
+    0.35797851562500044
+   ],
+   "false_alarms_per_s": 2.533333333333333,
+   "false_alarm_interval": [
+    2.3929286415002524,
+    2.679826135684681
+   ],
+   "silent_false_alarms_per_s": 0.2708333333333333,
+   "silent_interval": [
+    0.17691732516246325,
+    0.39683358419921894
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0015625000000000222,
+   "interval": [
+    0.0003906249999999778,
+    0.0027343750000000666
+   ],
+   "interval_all_cells": [
+    -0.0003906249999999778,
+    0.0033854166666666963
+   ],
+   "false_alarms_per_s": 1.8104166666666668,
+   "false_alarm_interval": [
+    1.692032309672092,
+    1.9348997457035513
+   ],
+   "silent_false_alarms_per_s": 1.7395833333333333,
+   "silent_interval": [
+    1.4857470673496413,
+    2.024349293304382
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.0003906250000000888,
+   "interval": [
+    -0.0006510416666666297,
+    0.0013020833333333703
+   ],
+   "interval_all_cells": [
+    -0.0011718750000000444,
+    0.001953125
+   ],
+   "false_alarms_per_s": 1.8104166666666668,
+   "false_alarm_interval": [
+    1.692032309672092,
+    1.9348997457035513
+   ],
+   "silent_false_alarms_per_s": 1.7395833333333333,
+   "silent_interval": [
+    1.4857470673496413,
+    2.024349293304382
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.030859375000000022,
+   "interval": [
+    0.026953125000000022,
+    0.03489583333333335
+   ],
+   "interval_all_cells": [
+    0.02416341145833334,
+    0.0373697916666667
+   ],
+   "false_alarms_per_s": 5.783333333333333,
+   "false_alarm_interval": [
+    5.57017558528297,
+    6.0025595304170976
+   ],
+   "silent_false_alarms_per_s": 21.604166666666668,
+   "silent_interval": [
+    20.684289616635954,
+    22.554416186667165
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.0003906250000000888,
+   "interval": [
+    -0.0006510416666666297,
+    0.0013020833333333703
+   ],
+   "interval_all_cells": [
+    -0.0011718750000000444,
+    0.001953125
+   ],
+   "false_alarms_per_s": 5.783333333333333,
+   "false_alarm_interval": [
+    5.57017558528297,
+    6.0025595304170976
+   ],
+   "silent_false_alarms_per_s": 21.604166666666668,
+   "silent_interval": [
+    20.684289616635954,
+    22.554416186667165
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0015625000000000222,
+   "interval": [
+    0.0003906249999999778,
+    0.0028645833333333925
+   ],
+   "interval_all_cells": [
+    -0.0003906249999999778,
+    0.003776041666666674
+   ],
+   "false_alarms_per_s": 1.8145833333333332,
+   "false_alarm_interval": [
+    1.6960605273180145,
+    1.939204782623969
+   ],
+   "silent_false_alarms_per_s": 2.09375,
+   "silent_interval": [
+    1.8125,
+    2.404073439154849
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.00013020833333343695,
+   "interval": [
+    -0.0006510416666667407,
+    0.0010416666666666075
+   ],
+   "interval_all_cells": [
+    -0.0011718750000000444,
+    0.0015625000000000222
+   ],
+   "false_alarms_per_s": 1.8145833333333332,
+   "false_alarm_interval": [
+    1.6960605273180145,
+    1.939204782623969
+   ],
+   "silent_false_alarms_per_s": 2.09375,
+   "silent_interval": [
+    1.8125,
+    2.404073439154849
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.031380208333333326,
+   "interval": [
+    0.02734375,
+    0.03541666666666665
+   ],
+   "interval_all_cells": [
+    0.02488932291666663,
+    0.03807617187500015
+   ],
+   "false_alarms_per_s": 5.61875,
+   "false_alarm_interval": [
+    5.408675661738087,
+    5.834893347630626
+   ],
+   "silent_false_alarms_per_s": 2.09375,
+   "silent_interval": [
+    1.8125,
+    2.404073439154849
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.00013020833333332593,
+   "interval": [
+    -0.0006510416666667407,
+    0.0010416666666666075
+   ],
+   "interval_all_cells": [
+    -0.0011718750000000444,
+    0.0015625000000000222
+   ],
+   "false_alarms_per_s": 5.61875,
+   "false_alarm_interval": [
+    5.408675661738087,
+    5.834893347630626
+   ],
+   "silent_false_alarms_per_s": 2.09375,
+   "silent_interval": [
+    1.8125,
+    2.404073439154849
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0015624999999999112,
+   "interval": [
+    0.00026041666666665186,
+    0.0029947916666666075
+   ],
+   "interval_all_cells": [
+    -0.0006510416666666297,
+    0.0038313802083334795
+   ],
+   "false_alarms_per_s": 1.7833333333333332,
+   "false_alarm_interval": [
+    1.6658528062210212,
+    1.9069131011573297
+   ],
+   "silent_false_alarms_per_s": 2.1666666666666665,
+   "silent_interval": [
+    1.8645833333333333,
+    2.4895833333333335
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": -0.00013020833333332593,
+   "interval": [
+    -0.0011718749999999334,
+    0.0009114583333332815
+   ],
+   "interval_all_cells": [
+    -0.0017480468750000117,
+    0.0014322916666666963
+   ],
+   "false_alarms_per_s": 1.7833333333333332,
+   "false_alarm_interval": [
+    1.6658528062210212,
+    1.9069131011573297
+   ],
+   "silent_false_alarms_per_s": 2.1666666666666665,
+   "silent_interval": [
+    1.8645833333333333,
+    2.4895833333333335
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.030989583333333348,
+   "interval": [
+    0.026822916666666696,
+    0.035286458333333326
+   ],
+   "interval_all_cells": [
+    0.024218750000000018,
+    0.03802083333333333
+   ],
+   "false_alarms_per_s": 5.5875,
+   "false_alarm_interval": [
+    5.378016198188595,
+    5.80305292034974
+   ],
+   "silent_false_alarms_per_s": 2.1666666666666665,
+   "silent_interval": [
+    1.8645833333333333,
+    2.4895833333333335
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": -0.00013020833333332593,
+   "interval": [
+    -0.0011718749999999334,
+    0.0009114583333332815
+   ],
+   "interval_all_cells": [
+    -0.0017480468749999645,
+    0.0014322916666666963
+   ],
+   "false_alarms_per_s": 5.5875,
+   "false_alarm_interval": [
+    5.378016198188595,
+    5.80305292034974
+   ],
+   "silent_false_alarms_per_s": 2.1666666666666665,
+   "silent_interval": [
+    1.8645833333333333,
+    2.4895833333333335
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0004340277777777901
+   ],
+   "false_alarms_per_s": 0.20625,
+   "false_alarm_interval": [
+    0.1625,
+    0.2520833333333333
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0004340277777777901
+   ],
+   "false_alarms_per_s": 0.20625,
+   "false_alarm_interval": [
+    0.1625,
+    0.2520833333333333
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.031770833333333304,
+   "interval": [
+    0.029166666666666674,
+    0.03454861111111107
+   ],
+   "interval_all_cells": [
+    0.027604166666666652,
+    0.03619791666666672
+   ],
+   "false_alarms_per_s": 2.654166666666667,
+   "false_alarm_interval": [
+    2.5104055297448653,
+    2.8040145770121043
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0004340277777777901
+   ],
+   "false_alarms_per_s": 2.654166666666667,
+   "false_alarm_interval": [
+    2.5104055297448653,
+    2.8040145770121043
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0004340277777777901
+   ],
+   "false_alarms_per_s": 0.19791666666666669,
+   "false_alarm_interval": [
+    0.15416666666666667,
+    0.24375
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0004340277777777901
+   ],
+   "false_alarms_per_s": 0.19791666666666669,
+   "false_alarm_interval": [
+    0.15416666666666667,
+    0.24375
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.030555555555555558,
+   "interval": [
+    0.02777777777777768,
+    0.03342013888888884
+   ],
+   "interval_all_cells": [
+    0.026178385416666675,
+    0.03498263888888886
+   ],
+   "false_alarms_per_s": 2.527083333333333,
+   "false_alarm_interval": [
+    2.386854405561868,
+    2.673400443372677
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0004340277777777901
+   ],
+   "false_alarms_per_s": 2.527083333333333,
+   "false_alarm_interval": [
+    2.386854405561868,
+    2.673400443372677
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0004340277777777901
+   ],
+   "false_alarms_per_s": 0.20208333333333334,
+   "false_alarm_interval": [
+    0.15833333333333333,
+    0.24652452902586203
+   ],
+   "silent_false_alarms_per_s": 0.2916666666666667,
+   "silent_interval": [
+    0.17708333333333334,
+    0.42153954107571034
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0004340277777777901
+   ],
+   "false_alarms_per_s": 0.20208333333333334,
+   "false_alarm_interval": [
+    0.15833333333333333,
+    0.24652452902586203
+   ],
+   "silent_false_alarms_per_s": 0.2916666666666667,
+   "silent_interval": [
+    0.17708333333333334,
+    0.42153954107571034
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.03064236111111107,
+   "interval": [
+    0.02734375,
+    0.03411458333333328
+   ],
+   "interval_all_cells": [
+    0.025223524305555516,
+    0.03597439236111125
+   ],
+   "false_alarms_per_s": 2.53125,
+   "false_alarm_interval": [
+    2.39090387206839,
+    2.6776842623365216
+   ],
+   "silent_false_alarms_per_s": 0.2916666666666667,
+   "silent_interval": [
+    0.17708333333333334,
+    0.42153954107571034
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0004340277777777901
+   ],
+   "false_alarms_per_s": 2.53125,
+   "false_alarm_interval": [
+    2.39090387206839,
+    2.6776842623365216
+   ],
+   "silent_false_alarms_per_s": 0.2916666666666667,
+   "silent_interval": [
+    0.17708333333333334,
+    0.42153954107571034
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.23845486111111114,
+   "interval": [
+    0.2314236111111111,
+    0.24548611111111107
+   ],
+   "interval_all_cells": [
+    0.2271223958333333,
+    0.24976345486111137
+   ],
+   "false_alarms_per_s": 0.14375,
+   "false_alarm_interval": [
+    0.1118460803267602,
+    0.18192482519801123
+   ],
+   "silent_false_alarms_per_s": 0.1875,
+   "silent_interval": [
+    0.10416666666666667,
+    0.2963308361200832
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.1660590277777778,
+   "interval": [
+    0.1557291666666667,
+    0.17647569444444444
+   ],
+   "interval_all_cells": [
+    0.15022352430555558,
+    0.18283637152777804
+   ],
+   "false_alarms_per_s": 0.14375,
+   "false_alarm_interval": [
+    0.1118460803267602,
+    0.18192482519801123
+   ],
+   "silent_false_alarms_per_s": 0.1875,
+   "silent_interval": [
+    0.10416666666666667,
+    0.2963308361200832
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 2.0875,
+   "false_alarm_interval": [
+    1.9602313845263941,
+    2.2208626233222777
+   ],
+   "silent_false_alarms_per_s": 9.90625,
+   "silent_interval": [
+    9.286570028809683,
+    10.556408464489337
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.1660590277777778,
+   "interval": [
+    0.1557291666666667,
+    0.17647569444444444
+   ],
+   "interval_all_cells": [
+    0.15022352430555558,
+    0.18283637152777804
+   ],
+   "false_alarms_per_s": 2.0875,
+   "false_alarm_interval": [
+    1.9602313845263941,
+    2.2208626233222777
+   ],
+   "silent_false_alarms_per_s": 9.90625,
+   "silent_interval": [
+    9.286570028809683,
+    10.556408464489337
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.23689236111111112,
+   "interval": [
+    0.2300347222222222,
+    0.24383680555555554
+   ],
+   "interval_all_cells": [
+    0.22588324652777775,
+    0.24825086805555574
+   ],
+   "false_alarms_per_s": 0.1625,
+   "false_alarm_interval": [
+    0.12708333333333333,
+    0.20280735427264512
+   ],
+   "silent_false_alarms_per_s": 0.3645833333333333,
+   "silent_interval": [
+    0.25,
+    0.507047160094615
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.19053819444444442,
+   "interval": [
+    0.1796006944444445,
+    0.20138888888888884
+   ],
+   "interval_all_cells": [
+    0.17361111111111116,
+    0.20828342013888898
+   ],
+   "false_alarms_per_s": 0.1625,
+   "false_alarm_interval": [
+    0.12708333333333333,
+    0.20280735427264512
+   ],
+   "silent_false_alarms_per_s": 0.3645833333333333,
+   "silent_interval": [
+    0.25,
+    0.507047160094615
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.000694444444444442,
+   "interval": [
+    0.00026041666666665186,
+    0.0012152777777778567
+   ],
+   "interval_all_cells": [
+    8.680555555551361e-05,
+    0.001649305555555583
+   ],
+   "false_alarms_per_s": 2.0125,
+   "false_alarm_interval": [
+    1.8875747374621759,
+    2.1435204500710907
+   ],
+   "silent_false_alarms_per_s": 0.3645833333333333,
+   "silent_interval": [
+    0.25,
+    0.507047160094615
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.19053819444444442,
+   "interval": [
+    0.1796006944444445,
+    0.20138888888888884
+   ],
+   "interval_all_cells": [
+    0.17361111111111105,
+    0.20828342013888893
+   ],
+   "false_alarms_per_s": 2.0125,
+   "false_alarm_interval": [
+    1.8875747374621759,
+    2.1435204500710907
+   ],
+   "silent_false_alarms_per_s": 0.3645833333333333,
+   "silent_interval": [
+    0.25,
+    0.507047160094615
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.05555555555555558,
+   "interval": [
+    0.05190972222222223,
+    0.05928819444444444
+   ],
+   "interval_all_cells": [
+    0.04996310763888891,
+    0.06180555555555556
+   ],
+   "false_alarms_per_s": 0.14375,
+   "false_alarm_interval": [
+    0.1118460803267602,
+    0.18192482519801123
+   ],
+   "silent_false_alarms_per_s": 0.2604166666666667,
+   "silent_interval": [
+    0.16666666666666666,
+    0.38442637184927464
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.03880208333333335,
+   "interval": [
+    0.034375000000000044,
+    0.04340277777777779
+   ],
+   "interval_all_cells": [
+    0.031597222222222276,
+    0.04694878472222242
+   ],
+   "false_alarms_per_s": 0.14375,
+   "false_alarm_interval": [
+    0.1118460803267602,
+    0.18192482519801123
+   ],
+   "silent_false_alarms_per_s": 0.2604166666666667,
+   "silent_interval": [
+    0.16666666666666666,
+    0.38442637184927464
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.000694444444444442,
+   "interval": [
+    0.00026041666666665186,
+    0.0012152777777778567
+   ],
+   "interval_all_cells": [
+    8.680555555551361e-05,
+    0.001649305555555583
+   ],
+   "false_alarms_per_s": 1.99375,
+   "false_alarm_interval": [
+    1.8694173686493978,
+    2.124178124122531
+   ],
+   "silent_false_alarms_per_s": 0.2604166666666667,
+   "silent_interval": [
+    0.16666666666666666,
+    0.38442637184927464
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.03880208333333335,
+   "interval": [
+    0.034375000000000044,
+    0.04340277777777779
+   ],
+   "interval_all_cells": [
+    0.03159722222222223,
+    0.04694878472222242
+   ],
+   "false_alarms_per_s": 1.99375,
+   "false_alarm_interval": [
+    1.8694173686493978,
+    2.124178124122531
+   ],
+   "silent_false_alarms_per_s": 0.2604166666666667,
+   "silent_interval": [
+    0.16666666666666666,
+    0.38442637184927464
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.05581597222222223,
+   "interval": [
+    0.05190972222222223,
+    0.05972222222222212
+   ],
+   "interval_all_cells": [
+    0.049578993055555534,
+    0.06175564236111123
+   ],
+   "false_alarms_per_s": 0.25416666666666665,
+   "false_alarm_interval": [
+    0.211070054919764,
+    0.30347535385763946
+   ],
+   "silent_false_alarms_per_s": 0.2708333333333333,
+   "silent_interval": [
+    0.17691732516246325,
+    0.39683358419921894
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.0013020833333332593,
+   "interval": [
+    0.000694444444444442,
+    0.0019965277777778123
+   ],
+   "interval_all_cells": [
+    0.0003472222222221655,
+    0.0026041666666667407
+   ],
+   "false_alarms_per_s": 0.25416666666666665,
+   "false_alarm_interval": [
+    0.211070054919764,
+    0.30347535385763946
+   ],
+   "silent_false_alarms_per_s": 0.2708333333333333,
+   "silent_interval": [
+    0.17691732516246325,
+    0.39683358419921894
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.001388888888888884,
+   "interval": [
+    0.000694444444444442,
+    0.0021701388888888395
+   ],
+   "interval_all_cells": [
+    0.0003472222222222765,
+    0.0026909722222222543
+   ],
+   "false_alarms_per_s": 0.25625,
+   "false_alarm_interval": [
+    0.2129688031056843,
+    0.3057425412773737
+   ],
+   "silent_false_alarms_per_s": 0.28125,
+   "silent_interval": [
+    0.185345522205882,
+    0.4092039838037716
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.0013020833333332593,
+   "interval": [
+    0.000694444444444442,
+    0.0019965277777778123
+   ],
+   "interval_all_cells": [
+    0.0003472222222221655,
+    0.0026041666666667407
+   ],
+   "false_alarms_per_s": 0.25625,
+   "false_alarm_interval": [
+    0.2129688031056843,
+    0.3057425412773737
+   ],
+   "silent_false_alarms_per_s": 0.28125,
+   "silent_interval": [
+    0.185345522205882,
+    0.4092039838037716
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.21345486111111112,
+   "interval": [
+    0.20711805555555562,
+    0.21961805555555558
+   ],
+   "interval_all_cells": [
+    0.2033485243055555,
+    0.22347439236111125
+   ],
+   "false_alarms_per_s": 0.24583333333333335,
+   "false_alarm_interval": [
+    0.20208333333333334,
+    0.29439900984138045
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.0007812499999999556,
+   "interval": [
+    0.00026041666666665186,
+    0.001388888888888884
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0017361111111111605
+   ],
+   "false_alarms_per_s": 0.24583333333333335,
+   "false_alarm_interval": [
+    0.20208333333333334,
+    0.29439900984138045
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.001388888888888884,
+   "interval": [
+    0.000694444444444442,
+    0.0021701388888888395
+   ],
+   "interval_all_cells": [
+    0.0003472222222222765,
+    0.0026909722222222543
+   ],
+   "false_alarms_per_s": 0.24791666666666665,
+   "false_alarm_interval": [
+    0.20416666666666666,
+    0.2966692538962236
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.0007812499999999556,
+   "interval": [
+    0.00026041666666665186,
+    0.001388888888888884
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0017361111111111605
+   ],
+   "false_alarms_per_s": 0.24791666666666665,
+   "false_alarm_interval": [
+    0.20416666666666666,
+    0.2966692538962236
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.2147569444444445,
+   "interval": [
+    0.2085069444444444,
+    0.22100694444444446
+   ],
+   "interval_all_cells": [
+    0.20488715277777783,
+    0.2246397569444446
+   ],
+   "false_alarms_per_s": 0.23958333333333334,
+   "false_alarm_interval": [
+    0.19780061304384844,
+    0.28758350753945916
+   ],
+   "silent_false_alarms_per_s": 0.6041666666666666,
+   "silent_interval": [
+    0.4479166666666667,
+    0.78125
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.0002604166666667629
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0005208333333333037
+   ],
+   "false_alarms_per_s": 0.23958333333333334,
+   "false_alarm_interval": [
+    0.19780061304384844,
+    0.28758350753945916
+   ],
+   "silent_false_alarms_per_s": 0.6041666666666666,
+   "silent_interval": [
+    0.4479166666666667,
+    0.78125
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0005208333333333037
+   ],
+   "false_alarms_per_s": 0.24166666666666664,
+   "false_alarm_interval": [
+    0.19969384271127577,
+    0.2898561468297852
+   ],
+   "silent_false_alarms_per_s": 0.6041666666666666,
+   "silent_interval": [
+    0.4479166666666667,
+    0.78125
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 8.680555555551361e-05,
+   "interval": [
+    0.0,
+    0.00026041666666665186
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0005208333333333037
+   ],
+   "false_alarms_per_s": 0.24166666666666664,
+   "false_alarm_interval": [
+    0.19969384271127577,
+    0.2898561468297852
+   ],
+   "silent_false_alarms_per_s": 0.6041666666666666,
+   "silent_interval": [
+    0.4479166666666667,
+    0.78125
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown"
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.014453124999999956,
+   "interval": [
+    0.011458333333333348,
+    0.017578125
+   ],
+   "interval_all_cells": [
+    0.009635416666666674,
+    0.019791666666666652
+   ],
+   "false_alarms_per_s": 0.9270833333333334,
+   "false_alarm_interval": [
+    0.8429367965366371,
+    1.0173557838304992
+   ],
+   "silent_false_alarms_per_s": 3.71875,
+   "silent_interval": [
+    3.3429544692709907,
+    4.125230604656259
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.014192708333333304,
+   "interval": [
+    0.01106770833333337,
+    0.017447916666666674
+   ],
+   "interval_all_cells": [
+    0.009114583333333324,
+    0.019661458333333326
+   ],
+   "false_alarms_per_s": 0.9270833333333334,
+   "false_alarm_interval": [
+    0.8429367965366371,
+    1.0173557838304992
+   ],
+   "silent_false_alarms_per_s": 3.71875,
+   "silent_interval": [
+    3.3429544692709907,
+    4.125230604656259
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.048046875000000044,
+   "interval": [
+    0.042838541666666674,
+    0.05312499999999998
+   ],
+   "interval_all_cells": [
+    0.04010416666666667,
+    0.05649088541666696
+   ],
+   "false_alarms_per_s": 3.375,
+   "false_alarm_interval": [
+    3.212634071125628,
+    3.543446277256886
+   ],
+   "silent_false_alarms_per_s": 15.958333333333334,
+   "silent_interval": [
+    15.169135403093653,
+    16.777940135491814
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.014192708333333304,
+   "interval": [
+    0.01106770833333337,
+    0.017447916666666674
+   ],
+   "interval_all_cells": [
+    0.009114583333333324,
+    0.019661458333333326
+   ],
+   "false_alarms_per_s": 3.375,
+   "false_alarm_interval": [
+    3.212634071125628,
+    3.543446277256886
+   ],
+   "silent_false_alarms_per_s": 15.958333333333334,
+   "silent_interval": [
+    15.169135403093653,
+    16.777940135491814
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.012239583333333304,
+   "interval": [
+    0.009505208333333348,
+    0.015104166666666585
+   ],
+   "interval_all_cells": [
+    0.008072916666666652,
+    0.016722005208333415
+   ],
+   "false_alarms_per_s": 0.8354166666666666,
+   "false_alarm_interval": [
+    0.75,
+    0.9213240972597491
+   ],
+   "silent_false_alarms_per_s": 0.28125,
+   "silent_interval": [
+    0.185345522205882,
+    0.4092039838037716
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.010677083333333282,
+   "interval": [
+    0.008072916666666652,
+    0.013411458333333348
+   ],
+   "interval_all_cells": [
+    0.006585286458333339,
+    0.014973958333333306
+   ],
+   "false_alarms_per_s": 0.8354166666666666,
+   "false_alarm_interval": [
+    0.75,
+    0.9213240972597491
+   ],
+   "silent_false_alarms_per_s": 0.28125,
+   "silent_interval": [
+    0.185345522205882,
+    0.4092039838037716
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.04726562499999998,
+   "interval": [
+    0.04231770833333326,
+    0.052213541666666696
+   ],
+   "interval_all_cells": [
+    0.03939778645833331,
+    0.05507812499999998
+   ],
+   "false_alarms_per_s": 3.1645833333333333,
+   "false_alarm_interval": [
+    3.007423325660547,
+    3.3278253364629733
+   ],
+   "silent_false_alarms_per_s": 0.28125,
+   "silent_interval": [
+    0.185345522205882,
+    0.4092039838037716
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.010677083333333393,
+   "interval": [
+    0.008072916666666652,
+    0.013411458333333348
+   ],
+   "interval_all_cells": [
+    0.006585286458333339,
+    0.01497395833333337
+   ],
+   "false_alarms_per_s": 3.1645833333333333,
+   "false_alarm_interval": [
+    3.007423325660547,
+    3.3278253364629733
+   ],
+   "silent_false_alarms_per_s": 0.28125,
+   "silent_interval": [
+    0.185345522205882,
+    0.4092039838037716
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.012499999999999956,
+   "interval": [
+    0.009895833333333326,
+    0.015234374999999911
+   ],
+   "interval_all_cells": [
+    0.00827799479166664,
+    0.016982421875000177
+   ],
+   "false_alarms_per_s": 0.8291666666666666,
+   "false_alarm_interval": [
+    0.74375,
+    0.9147679739690528
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.01106770833333326,
+   "interval": [
+    0.008593750000000067,
+    0.013541666666666674
+   ],
+   "interval_all_cells": [
+    0.007236328124999969,
+    0.015104166666666632
+   ],
+   "false_alarms_per_s": 0.8291666666666666,
+   "false_alarm_interval": [
+    0.74375,
+    0.9147679739690528
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.044791666666666674,
+   "interval": [
+    0.03945312499999998,
+    0.050000000000000044
+   ],
+   "interval_all_cells": [
+    0.03653320312500003,
+    0.052789713541666804
+   ],
+   "false_alarms_per_s": 3.158333333333333,
+   "false_alarm_interval": [
+    3.0013305639839905,
+    3.3214181495589603
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.01106770833333337,
+   "interval": [
+    0.008593750000000067,
+    0.013541666666666674
+   ],
+   "interval_all_cells": [
+    0.007236328124999922,
+    0.015104166666666696
+   ],
+   "false_alarms_per_s": 3.158333333333333,
+   "false_alarm_interval": [
+    3.0013305639839905,
+    3.3214181495589603
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.009375000000000022,
+   "interval": [
+    0.007031250000000044,
+    0.011848958333333326
+   ],
+   "interval_all_cells": [
+    0.005729166666666674,
+    0.013336588541666828
+   ],
+   "false_alarms_per_s": 0.775,
+   "false_alarm_interval": [
+    0.6916666666666667,
+    0.8625
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.008723958333333282,
+   "interval": [
+    0.006380208333333304,
+    0.011197916666666696
+   ],
+   "interval_all_cells": [
+    0.004892578124999991,
+    0.012815755208333477
+   ],
+   "false_alarms_per_s": 0.775,
+   "false_alarm_interval": [
+    0.6916666666666667,
+    0.8625
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.04322916666666665,
+   "interval": [
+    0.03841145833333326,
+    0.04817708333333326
+   ],
+   "interval_all_cells": [
+    0.03588216145833329,
+    0.05146809895833372
+   ],
+   "false_alarms_per_s": 3.2229166666666664,
+   "false_alarm_interval": [
+    3.064296525098444,
+    3.3876183309963963
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.008723958333333282,
+   "interval": [
+    0.006380208333333304,
+    0.011197916666666696
+   ],
+   "interval_all_cells": [
+    0.004892578124999991,
+    0.012815755208333477
+   ],
+   "false_alarms_per_s": 3.2229166666666664,
+   "false_alarm_interval": [
+    3.064296525098444,
+    3.3876183309963963
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0078125,
+   "interval": [
+    0.005859375,
+    0.009895833333333326
+   ],
+   "interval_all_cells": [
+    0.004687499999999956,
+    0.011067708333333306
+   ],
+   "false_alarms_per_s": 0.88125,
+   "false_alarm_interval": [
+    0.7895833333333333,
+    0.975
+   ],
+   "silent_false_alarms_per_s": 3.4895833333333335,
+   "silent_interval": [
+    3.1145833333333335,
+    3.8854166666666665
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.00651041666666663,
+   "interval": [
+    0.00455729166666663,
+    0.008593749999999956
+   ],
+   "interval_all_cells": [
+    0.0032552083333333703,
+    0.009895833333333326
+   ],
+   "false_alarms_per_s": 0.88125,
+   "false_alarm_interval": [
+    0.7895833333333333,
+    0.975
+   ],
+   "silent_false_alarms_per_s": 3.4895833333333335,
+   "silent_interval": [
+    3.1145833333333335,
+    3.8854166666666665
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.04062500000000002,
+   "interval": [
+    0.036328125000000044,
+    0.044921875
+   ],
+   "interval_all_cells": [
+    0.033984374999999956,
+    0.047636718750000244
+   ],
+   "false_alarms_per_s": 3.2104166666666663,
+   "false_alarm_interval": [
+    3.052108291159877,
+    3.3748066651445408
+   ],
+   "silent_false_alarms_per_s": 3.4895833333333335,
+   "silent_interval": [
+    3.1145833333333335,
+    3.8854166666666665
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.00651041666666663,
+   "interval": [
+    0.004557291666666741,
+    0.008593749999999956
+   ],
+   "interval_all_cells": [
+    0.0032552083333333703,
+    0.009895833333333326
+   ],
+   "false_alarms_per_s": 3.2104166666666663,
+   "false_alarm_interval": [
+    3.052108291159877,
+    3.3748066651445408
+   ],
+   "silent_false_alarms_per_s": 3.4895833333333335,
+   "silent_interval": [
+    3.1145833333333335,
+    3.8854166666666665
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.006119791666666763,
+   "interval": [
+    0.004427083333333415,
+    0.007815755208333285
+   ],
+   "interval_all_cells": [
+    0.003515624999999911,
+    0.00903971354166685
+   ],
+   "false_alarms_per_s": 0.7708333333333333,
+   "false_alarm_interval": [
+    0.68953125,
+    0.85625
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.00520833333333337,
+   "interval": [
+    0.003515625000000022,
+    0.007031249999999933
+   ],
+   "interval_all_cells": [
+    0.0026041666666666297,
+    0.007942708333333326
+   ],
+   "false_alarms_per_s": 0.7708333333333333,
+   "false_alarm_interval": [
+    0.68953125,
+    0.85625
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.037109375,
+   "interval": [
+    0.033203125,
+    0.041145833333333326
+   ],
+   "interval_all_cells": [
+    0.031194661458333335,
+    0.04361979166666663
+   ],
+   "false_alarms_per_s": 3.1,
+   "false_alarm_interval": [
+    2.94447235788052,
+    3.26161017636323
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.005208333333333259,
+   "interval": [
+    0.003515625000000022,
+    0.007031249999999933
+   ],
+   "interval_all_cells": [
+    0.0026041666666666297,
+    0.007942708333333437
+   ],
+   "false_alarms_per_s": 3.1,
+   "false_alarm_interval": [
+    2.94447235788052,
+    3.26161017636323
+   ],
+   "silent_false_alarms_per_s": 0.3020833333333333,
+   "silent_interval": [
+    0.1875,
+    0.43384205665194386
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0014322916666666963,
+   "interval": [
+    0.0003906249999999778,
+    0.0026041666666666297
+   ],
+   "interval_all_cells": [
+    -0.00018554687499998943,
+    0.0032552083333333703
+   ],
+   "false_alarms_per_s": 0.83125,
+   "false_alarm_interval": [
+    0.7516777848285966,
+    0.9169534759303609
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.0011718750000000444,
+   "interval": [
+    0.00026041666666665186,
+    0.00208658854166672
+   ],
+   "interval_all_cells": [
+    -0.0002604166666667629,
+    0.0027343750000000666
+   ],
+   "false_alarms_per_s": 0.83125,
+   "false_alarm_interval": [
+    0.7516777848285966,
+    0.9169534759303609
+   ],
+   "silent_false_alarms_per_s": 0.34375,
+   "silent_interval": [
+    0.22916666666666666,
+    0.48275280488718014
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.03776041666666674,
+   "interval": [
+    0.03359374999999998,
+    0.041930338541666674
+   ],
+   "interval_all_cells": [
+    0.030729166666666585,
+    0.044641927083333637
+   ],
+   "false_alarms_per_s": 3.2791666666666663,
+   "false_alarm_interval": [
+    3.119151003001425,
+    3.445263409246268
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.0011718750000000444,
+   "interval": [
+    0.00026041666666665186,
+    0.00208658854166672
+   ],
+   "interval_all_cells": [
+    -0.0002604166666667629,
+    0.0027343750000000666
+   ],
+   "false_alarms_per_s": 3.2791666666666663,
+   "false_alarm_interval": [
+    3.119151003001425,
+    3.445263409246268
+   ],
+   "silent_false_alarms_per_s": 12.583333333333334,
+   "silent_interval": [
+    11.883655813825785,
+    13.31345236505099
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0014322916666666963,
+   "interval": [
+    0.0003906249999999778,
+    0.0026041666666666297
+   ],
+   "interval_all_cells": [
+    -0.00018554687499998943,
+    0.0032552083333333703
+   ],
+   "false_alarms_per_s": 0.8229166666666666,
+   "false_alarm_interval": [
+    0.7437544053521409,
+    0.9082106971226614
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.0010416666666667185,
+   "interval": [
+    0.00013020833333332593,
+    0.001953125
+   ],
+   "interval_all_cells": [
+    -0.0003906249999999778,
+    0.0026041666666667407
+   ],
+   "false_alarms_per_s": 0.8229166666666666,
+   "false_alarm_interval": [
+    0.7437544053521409,
+    0.9082106971226614
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "improvement",
+   "why": ""
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.035937499999999956,
+   "interval": [
+    0.03190104166666663,
+    0.04010416666666672
+   ],
+   "interval_all_cells": [
+    0.029632161458333313,
+    0.042447916666666634
+   ],
+   "false_alarms_per_s": 3.152083333333333,
+   "false_alarm_interval": [
+    2.995237957980527,
+    3.315010807133943
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.0010416666666666075,
+   "interval": [
+    0.00013020833333332593,
+    0.001953125
+   ],
+   "interval_all_cells": [
+    -0.0003906249999999778,
+    0.0026041666666666297
+   ],
+   "false_alarms_per_s": 3.152083333333333,
+   "false_alarm_interval": [
+    2.995237957980527,
+    3.315010807133943
+   ],
+   "silent_false_alarms_per_s": 0.16666666666666666,
+   "silent_interval": [
+    0.08333333333333333,
+    0.2706562249745933
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording"
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "against": "fixed",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 0.9333333333333333,
+   "false_alarm_interval": [
+    0.8488968819902866,
+    1.023895378404977
+   ],
+   "silent_false_alarms_per_s": 3.8541666666666665,
+   "silent_interval": [
+    3.4714087890194403,
+    4.267600194448897
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "against": "frozen",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 0.9333333333333333,
+   "false_alarm_interval": [
+    0.8488968819902866,
+    1.023895378404977
+   ],
+   "silent_false_alarms_per_s": 3.8541666666666665,
+   "silent_interval": [
+    3.4714087890194403,
+    4.267600194448897
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "against": "fixed",
+   "recall_gain": 0.033072916666666674,
+   "interval": [
+    0.029296875,
+    0.036979166666666674
+   ],
+   "interval_all_cells": [
+    0.02741861979166666,
+    0.03932291666666665
+   ],
+   "false_alarms_per_s": 3.2625,
+   "false_alarm_interval": [
+    3.102896567808494,
+    3.4281846414225714
+   ],
+   "silent_false_alarms_per_s": 3.8541666666666665,
+   "silent_interval": [
+    3.4714087890194403,
+    4.267600194448897
+   ],
+   "verdict": "no decision",
+   "why": "false alarm budget not met over the recording; false alarm budget not met in silence"
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "against": "frozen",
+   "recall_gain": 0.0,
+   "interval": [
+    0.0,
+    0.0
+   ],
+   "interval_all_cells": [
+    0.0,
+    0.0
+   ],
+   "false_alarms_per_s": 3.2625,
+   "false_alarm_interval": [
+    3.102896567808494,
+    3.4281846414225714
+   ],
+   "silent_false_alarms_per_s": 3.8541666666666665,
+   "silent_interval": [
+    3.4714087890194403,
+    4.267600194448897
+   ],
+   "verdict": "no decision",
+   "why": "recall gain not shown; false alarm budget not met over the recording; false alarm budget not met in silence"
+  }
+ ],
+ "apparent_change": [
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9994850669412977,
+   "interval": [
+    0.992798353909465,
+    1.0067079463364292
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0041279669762642,
+   "interval": [
+    0.9974266598044261,
+    1.011334656003469
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0031039834454216,
+   "interval": [
+    0.9969024264326277,
+    1.0098292809105018
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.999609984399376,
+   "interval": [
+    0.9821399114912317,
+    1.0169305023051596
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0041279669762642,
+   "interval": [
+    0.9974266598044261,
+    1.011334656003469
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0031039834454216,
+   "interval": [
+    0.9969024264326277,
+    1.0098292809105018
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.995895330938943,
+   "interval": [
+    0.9887869520897044,
+    1.0025813113061435
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9989701338825953,
+   "interval": [
+    0.9927872230808862,
+    1.0051903677383063
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9974279835390947,
+   "interval": [
+    0.9907786885245902,
+    1.0041343669250646
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9926413632842758,
+   "interval": [
+    0.9732067685747331,
+    1.0125756876972647
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6350245499181669,
+   "interval": [
+    0.6245160977340066,
+    0.6461180931737135
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6342819757932614,
+   "interval": [
+    0.6239921953985204,
+    0.645
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0020523345305286,
+   "interval": [
+    0.9938252763926329,
+    1.0108080288214103
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0036045314109165,
+   "interval": [
+    0.996401028277635,
+    1.011328527291452
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0025720164609053,
+   "interval": [
+    0.9948926824583498,
+    1.0098243256111803
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0016266460108443,
+   "interval": [
+    0.9845306503254057,
+    1.0192160476196
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6379705400981996,
+   "interval": [
+    0.6277040557144024,
+    0.6486221693868776
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "steady",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6375531566895649,
+   "interval": [
+    0.6271348933586631,
+    0.648209549071618
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.43385416666666665,
+   "interval": [
+    0.41302083333333334,
+    0.4546875
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.5901041666666667,
+   "interval": [
+    0.5651041666666666,
+    0.6151041666666667
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.997421351211965,
+   "interval": [
+    0.991277578245254,
+    1.0036157024793388
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9259962049335864,
+   "interval": [
+    0.913533703505626,
+    0.9383070301291249
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.5901041666666667,
+   "interval": [
+    0.5651041666666666,
+    0.6151041666666667
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.997421351211965,
+   "interval": [
+    0.991277578245254,
+    1.0036157024793388
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.43340270551508847,
+   "interval": [
+    0.4125910509885536,
+    0.4542143600416233
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.532258064516129,
+   "interval": [
+    0.5052029136316337,
+    0.5590223608944358
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0010351966873705,
+   "interval": [
+    0.9953725719383987,
+    1.0062272963155163
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.43090507726269317,
+   "interval": [
+    0.42224128813657985,
+    0.4394389413778878
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.36444602778767365,
+   "interval": [
+    0.3455054686691246,
+    0.3831975403599586
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6865459708910188,
+   "interval": [
+    0.6743375174337517,
+    0.6992753623188406
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.8381893860561914,
+   "interval": [
+    0.8223958333333333,
+    0.8532014575741801
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.8902185223725286,
+   "interval": [
+    0.8766909469302809,
+    0.9036959916710047
+   ],
+   "verdict": "unclear",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0010351966873705,
+   "interval": [
+    0.9958699019101703,
+    1.0062240663900415
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.4324503311258278,
+   "interval": [
+    0.4235675675675676,
+    0.4417041738453341
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6095475596722479,
+   "interval": [
+    0.594794231445656,
+    0.6245931283905968
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "rise",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6865459708910188,
+   "interval": [
+    0.6739963179186108,
+    0.6994575045207957
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.180700676090965,
+   "interval": [
+    1.15792646172393,
+    1.2036340852130325
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.3273930753564156,
+   "interval": [
+    2.267105930055753,
+    2.389340205542149
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.016028955532575,
+   "interval": [
+    1.0082559339525283,
+    1.0243022791434462
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.2978072412034676,
+   "interval": [
+    2.2506354855109305,
+    2.344760556396472
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.3273930753564156,
+   "interval": [
+    2.267105930055753,
+    2.389340205542149
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.016028955532575,
+   "interval": [
+    1.0082559339525283,
+    1.0243022791434462
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.233720930232558,
+   "interval": [
+    2.1260785398230087,
+    2.3541666666666665
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.160288408208541,
+   "interval": [
+    2.1030671550537443,
+    2.2175131368566747
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0892461197339247,
+   "interval": [
+    1.0775577557755776,
+    1.1015058561070832
+   ],
+   "verdict": "unclear",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.317901234567901,
+   "interval": [
+    2.2727717261269604,
+    2.3631698771156526
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.010841507485803,
+   "interval": [
+    1.9574868166971178,
+    2.063699777083027
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0139318885448916,
+   "interval": [
+    1.0056641907653394,
+    1.022715539494063
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.2325581395348837,
+   "interval": [
+    2.1238938053097347,
+    2.3529411764705883
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.1408763172490295,
+   "interval": [
+    1.1237553418641169,
+    1.1581889323644494
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0787139689578713,
+   "interval": [
+    1.0675453047775947,
+    1.0901455767077268
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.1049382716049383,
+   "interval": [
+    1.088854648176682,
+    1.1221649484536083
+   ],
+   "verdict": "unclear",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0619514713474445,
+   "interval": [
+    1.049044282142387,
+    1.0749741468459153
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "fall",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0041279669762642,
+   "interval": [
+    0.997422647182361,
+    1.0113636363636365
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.25025906735751297,
+   "interval": [
+    0.23200414293112376,
+    0.26925064599483206
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.2560912389839295,
+   "interval": [
+    0.2343499388670273,
+    0.2778065183652354
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.001034661148474,
+   "interval": [
+    0.9953559772141337,
+    1.0067463252431292
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.2792831541218638,
+   "interval": [
+    0.2740751200225925,
+    0.28458627992159763
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.2560912389839295,
+   "interval": [
+    0.2343499388670273,
+    0.2778065183652354
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.001034661148474,
+   "interval": [
+    0.9953559772141337,
+    1.0067463252431292
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.24807395993836673,
+   "interval": [
+    0.23005661348430262,
+    0.26704254228600716
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.20545829042224512,
+   "interval": [
+    0.1868581833679816,
+    0.22399588053553038
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9953703703703703,
+   "interval": [
+    0.9897488467452589,
+    1.0010303967027305
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.15141857753595026,
+   "interval": [
+    0.1493600550338474,
+    0.153537743721188
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.13060556464811784,
+   "interval": [
+    0.11855488218846628,
+    0.14276317933850272
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6329735034347399,
+   "interval": [
+    0.6230299131553554,
+    0.643141153081511
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.24807395993836673,
+   "interval": [
+    0.22950819672131148,
+    0.2669769894830761
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.2121524201853759,
+   "interval": [
+    0.19017969677414215,
+    0.23493044822256567
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9958847736625515,
+   "interval": [
+    0.9897435897435898,
+    1.0020650490449148
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.15110765643218033,
+   "interval": [
+    0.1489541247298877,
+    0.15340562453466472
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.13486088379705402,
+   "interval": [
+    0.1204543403347555,
+    0.1498015873015873
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "curve",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6333006215243703,
+   "interval": [
+    0.6230299131553554,
+    0.6436182624113475
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9933054393305439,
+   "interval": [
+    0.9704069050554871,
+    1.0165397912103578
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9985401459854014,
+   "interval": [
+    0.984936282124946,
+    1.012714247588821
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9933680720037896,
+   "interval": [
+    0.9759090209957559,
+    1.0110153256704981
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0016479685618305,
+   "interval": [
+    0.9878128628376998,
+    1.0158366809787192
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9985401459854014,
+   "interval": [
+    0.984936282124946,
+    1.012714247588821
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9933680720037896,
+   "interval": [
+    0.9759090209957559,
+    1.0110153256704981
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9933054393305439,
+   "interval": [
+    0.9688925290060073,
+    1.0172341319882303
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9806763285024155,
+   "interval": [
+    0.9660931957664859,
+    0.9956140884969364
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0229268292682927,
+   "interval": [
+    1.0058393450538214,
+    1.0406663400293974
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9879962488277587,
+   "interval": [
+    0.9770377802645638,
+    0.9988704836995596
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.5218508997429306,
+   "interval": [
+    0.5112073357106469,
+    0.5328318909535479
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.541860465116279,
+   "interval": [
+    0.5302907343698607,
+    0.5541605093411571
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0,
+   "interval": [
+    0.9764902143551887,
+    1.024255319148936
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9898550724637681,
+   "interval": [
+    0.97513032443101,
+    1.0044010318231187
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0151219512195122,
+   "interval": [
+    0.9995147927530702,
+    1.0306500319531826
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9994373241638012,
+   "interval": [
+    0.9878791080785553,
+    1.011210145813182
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.5267352185089974,
+   "interval": [
+    0.5162695085748048,
+    0.5377408207868389
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "swell",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.5377260981912144,
+   "interval": [
+    0.527424873540386,
+    0.5484548896358026
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9897013388259526,
+   "interval": [
+    1.978483606557377,
+    2.000012879958784
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9953560371517027,
+   "interval": [
+    1.9851205746536686,
+    2.004668049792531
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9953440248318675,
+   "interval": [
+    1.9855670103092784,
+    2.004151530877011
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.105616224648986,
+   "interval": [
+    1.0867317053210532,
+    1.1242384837803565
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 12
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9953560371517027,
+   "interval": [
+    1.9851205746536686,
+    2.004668049792531
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9953440248318675,
+   "interval": [
+    1.9855670103092784,
+    2.004151530877011
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.982555156490508,
+   "interval": [
+    1.9709035222052067,
+    1.9938048528652554
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.988671472708548,
+   "interval": [
+    1.9784725781650436,
+    1.9984464209320951
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9840534979423867,
+   "interval": [
+    1.972876151484135,
+    1.9948214031069837
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.0979085979860572,
+   "interval": [
+    1.0777054217418502,
+    1.118325033508297
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 15
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.2641571194762684,
+   "interval": [
+    1.244035913230349,
+    1.2849099045385588
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.2616944717042853,
+   "interval": [
+    1.241556498742159,
+    1.282247340425532
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9856336582863006,
+   "interval": [
+    1.9729453802960695,
+    1.997937080969572
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9912461380020596,
+   "interval": [
+    1.9804928131416837,
+    2.002062919030428
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9871399176954732,
+   "interval": [
+    1.9754350051177072,
+    1.9979338842975207
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.1067389620449264,
+   "interval": [
+    1.0884026308498371,
+    1.1254501500365346
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 11
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.2657937806873978,
+   "interval": [
+    1.2458909405662133,
+    1.2860944777112442
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "double",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.2636571802420673,
+   "interval": [
+    1.2438709677419355,
+    1.2839148908397235
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 0.8979166666666667,
+   "interval": [
+    0.8619791666666666,
+    0.9328125
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 67
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.1859375,
+   "interval": [
+    1.1380208333333333,
+    1.2333333333333334
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 19
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9845281072717895,
+   "interval": [
+    1.9748459958932238,
+    1.9932677369238736
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.8368121442125238,
+   "interval": [
+    1.8127632136272642,
+    1.8606991978935452
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.1859375,
+   "interval": [
+    1.1380208333333333,
+    1.2333333333333334
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 19
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9845281072717895,
+   "interval": [
+    1.9748459958932238,
+    1.9932677369238736
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 0.8969823100936525,
+   "interval": [
+    0.861008080914888,
+    0.9323269130661114
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 67
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.0806451612903225,
+   "interval": [
+    1.03068122724909,
+    1.1306611140031233
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 32
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.9917184265010353,
+   "interval": [
+    1.9834966477565756,
+    1.9989615784008308
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 0.8547461368653422,
+   "interval": [
+    0.8379079317052086,
+    0.8715699505173189
+   ],
+   "verdict": "wrong sign",
+   "recordings_with_wrong_sign": 87
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 0.7399358745992163,
+   "interval": [
+    0.7043745118832825,
+    0.7755777058854898
+   ],
+   "verdict": "wrong sign",
+   "recordings_with_wrong_sign": 83
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.3659921902733405,
+   "interval": [
+    1.3415822174847643,
+    1.3914786440988665
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.6789802289281999,
+   "interval": [
+    1.6571424855061694,
+    1.700312174817898
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.77315296566077,
+   "interval": [
+    1.7464862051015095,
+    1.7987545650474668
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.989648033126294,
+   "interval": [
+    1.9819494584837545,
+    1.9963674104826155
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 0.8558498896247241,
+   "interval": [
+    0.8388213123581215,
+    0.8733977962671464
+   ],
+   "verdict": "wrong sign",
+   "recordings_with_wrong_sign": 87
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.2141075881724261,
+   "interval": [
+    1.1852765058119057,
+    1.2441401316854837
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 3
+  },
+  {
+   "scenario": "rise and double",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 2.0,
+   "apparent_ratio": 1.364572239971601,
+   "interval": [
+    1.3401882188916,
+    1.390016459949375
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.5947368421052631,
+   "interval": [
+    0.58679706601467,
+    0.6029459005957394
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 1.175971186004631,
+   "interval": [
+    1.145612770042545,
+    1.2073697682005256
+   ],
+   "verdict": "wrong sign",
+   "recordings_with_wrong_sign": 83
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.5106548856548857,
+   "interval": [
+    0.5072651790347691,
+    0.5143005720228809
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 1.160741885625966,
+   "interval": [
+    1.1374163664436439,
+    1.183600977611848
+   ],
+   "verdict": "wrong sign",
+   "recordings_with_wrong_sign": 86
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 1.175971186004631,
+   "interval": [
+    1.145612770042545,
+    1.2073697682005256
+   ],
+   "verdict": "wrong sign",
+   "recordings_with_wrong_sign": 83
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.5106548856548857,
+   "interval": [
+    0.5072651790347691,
+    0.5143005720228809
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 1.1227352425482173,
+   "interval": [
+    1.0859242509892595,
+    1.161524500907441
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 68
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.9475896860986547,
+   "interval": [
+    0.9231628946633138,
+    0.9730414697497265
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 25
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.5508830950378469,
+   "interval": [
+    0.5463196193674783,
+    0.5556492411467117
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 1.1667529777317451,
+   "interval": [
+    1.1445970458668049,
+    1.1889723013202174
+   ],
+   "verdict": "wrong sign",
+   "recordings_with_wrong_sign": 88
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.8788666493371459,
+   "interval": [
+    0.8568817260239133,
+    0.9013250596024127
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 9
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.5109204368174727,
+   "interval": [
+    0.5074122236671001,
+    0.5146944083224968
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 0.5,
+   "apparent_ratio": 1.1221507890122735,
+   "interval": [
+    1.08535895986433,
+    1.1608222490931077
+   ],
+   "verdict": "hidden",
+   "recordings_with_wrong_sign": 68
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.5650224215246636,
+   "interval": [
+    0.559250846441422,
+    0.5709469423787896
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.545556490047659,
+   "interval": [
+    0.5418539012339486,
+    0.5494941266156963
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.5561885033661316,
+   "interval": [
+    0.5485625485625486,
+    0.5643285633730463
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.524044710163764,
+   "interval": [
+    0.5190958690568979,
+    0.5292283710054559
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "fall and halve",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 0.5,
+   "apparent_ratio": 0.5059802392095684,
+   "interval": [
+    0.5033783783783784,
+    0.5088403536141446
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9889790295423236,
+   "interval": [
+    0.9628515338201199,
+    1.0156884256468854
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9882871919683602,
+   "interval": [
+    0.9600710821563674,
+    1.0165904947153979
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9974226804123711,
+   "interval": [
+    0.9912461380020597,
+    1.0036213140196586
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0023855446147598,
+   "interval": [
+    0.9970888949323691,
+    1.0075069964771113
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9882871919683602,
+   "interval": [
+    0.9600710821563674,
+    1.0165904947153979
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9974226804123711,
+   "interval": [
+    0.9912461380020597,
+    1.0036213140196586
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.6245914005531807,
+   "interval": [
+    1.5796563998091184,
+    1.6711725670164452
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.6000534330750735,
+   "interval": [
+    1.553550458011596,
+    1.6492629833394081
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.8716216216216216,
+   "interval": [
+    0.8570794496227253,
+    0.8863532633500685
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.5823885261007171,
+   "interval": [
+    1.5725776653374026,
+    1.592299940916227
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.23331960461285,
+   "interval": [
+    1.199712856425683,
+    1.2670467582819942
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.5805580558055805,
+   "interval": [
+    0.5696165191740413,
+    0.5920175550335814
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.6560221272315816,
+   "interval": [
+    1.6062770713658783,
+    1.7084623839074935
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.629174458990115,
+   "interval": [
+    1.5765569099702759,
+    1.6845097702732004
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.8761261261261262,
+   "interval": [
+    0.8615035624889135,
+    0.890776441180413
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.5842314009855374,
+   "interval": [
+    1.5722663028773263,
+    1.596061171567946
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.2557660626029654,
+   "interval": [
+    1.2175061626093253,
+    1.2945101542851363
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.5835583558355836,
+   "interval": [
+    0.573152054873832,
+    0.5940927945512096
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.326982492276004,
+   "interval": [
+    3.2643430745939646,
+    3.3904074265085096
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.3524251805985554,
+   "interval": [
+    3.247946400220157,
+    3.4549689324997983
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.001034661148474,
+   "interval": [
+    0.9948427024239299,
+    1.0072426280393172
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.0809672386895475,
+   "interval": [
+    3.039461924676854,
+    3.1227505447332757
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.3524251805985554,
+   "interval": [
+    3.247946400220157,
+    3.4549689324997983
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.001034661148474,
+   "interval": [
+    0.9948427024239299,
+    1.0072426280393172
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.315033350436121,
+   "interval": [
+    3.256158909655106,
+    3.3744270375808463
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.083934088568486,
+   "interval": [
+    2.992776057791538,
+    3.1751674394641936
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.9953703703703703,
+   "interval": [
+    0.9882172131147541,
+    1.0025733401955739
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.0594887683965917,
+   "interval": [
+    3.0216204614346447,
+    3.0990069973694907
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.960392798690671,
+   "interval": [
+    1.8955951694381956,
+    2.025932892595927
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6329735034347399,
+   "interval": [
+    0.6221506994251577,
+    0.6439901270607027
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.379168804515136,
+   "interval": [
+    3.308875214079497,
+    3.4513162589447837
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.140061791967044,
+   "interval": [
+    3.037132542547705,
+    3.2429236779283013
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.000514403292181,
+   "interval": [
+    0.9933367503844183,
+    1.0077319587628866
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 3.063051897753679,
+   "interval": [
+    3.022448133699089,
+    3.1056193370723966
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.9960720130932896,
+   "interval": [
+    1.9253035822948241,
+    2.0687151542492073
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6362446843310435,
+   "interval": [
+    0.6261288873245269,
+    0.6464550248442765
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.065396498455201,
+   "interval": [
+    2.023195577526729,
+    2.108529939003116
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.0701754385964914,
+   "interval": [
+    2.0144626232522818,
+    2.123070392920829
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.1520951888256596,
+   "interval": [
+    1.1335043079770242,
+    1.1712364200724263
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.9293291731669266,
+   "interval": [
+    1.9023826001994284,
+    1.9564427992699904
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.0701754385964914,
+   "interval": [
+    2.0144626232522818,
+    2.123070392920829
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 1,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.1520951888256596,
+   "interval": [
+    1.1335043079770242,
+    1.1712364200724263
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 2.0579784504874294,
+   "interval": [
+    2.015889084044752,
+    2.100051308363263
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.9557157569515964,
+   "interval": [
+    1.9080162912859082,
+    2.0015487867836863
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.1455761316872428,
+   "interval": [
+    1.1275720164609053,
+    1.1639260020554985
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.9158791634391945,
+   "interval": [
+    1.8883411520340634,
+    1.9442962757806395
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.2432078559738133,
+   "interval": [
+    1.2074672298932836,
+    1.2786348499891054
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 4,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.7284919856068041,
+   "interval": [
+    0.7133108396574561,
+    0.7439424846950577
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0020523345305286,
+   "interval": [
+    0.9938252763926329,
+    1.0108080288214103
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0036045314109165,
+   "interval": [
+    0.996401028277635,
+    1.011328527291452
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "low",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0025720164609053,
+   "interval": [
+    0.9948926824583498,
+    1.0098243256111803
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "fixed",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 1.0016266460108443,
+   "interval": [
+    0.9845306503254057,
+    1.0192160476196
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "frozen",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6379705400981996,
+   "interval": [
+    0.6277040557144024,
+    0.6486221693868776
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "calibration": "high",
+   "detector": "adaptive",
+   "first_s": 0,
+   "last_s": 3,
+   "true_ratio": 1.0,
+   "apparent_ratio": 0.6375531566895649,
+   "interval": [
+    0.6271348933586631,
+    0.648209549071618
+   ],
+   "verdict": "false change",
+   "recordings_with_wrong_sign": null
+  }
+ ],
+ "recovery": [
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "detector": "fixed",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "detector": "frozen",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "first",
+   "detector": "adaptive",
+   "recordings": 96,
+   "settled": 96,
+   "median_s": 0.1499999999999999,
+   "longest_s": 0.1499999999999999
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "detector": "fixed",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "detector": "frozen",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "middle",
+   "detector": "adaptive",
+   "recordings": 96,
+   "settled": 96,
+   "median_s": 0.1499999999999999,
+   "longest_s": 0.1499999999999999
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "detector": "fixed",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "detector": "frozen",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 0.55 s",
+   "silence": "last",
+   "detector": "adaptive",
+   "recordings": 96,
+   "settled": 96,
+   "median_s": 0.1499999999999999,
+   "longest_s": 0.1499999999999999
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "detector": "fixed",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "detector": "frozen",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "first",
+   "detector": "adaptive",
+   "recordings": 96,
+   "settled": 96,
+   "median_s": 0.15000000000000036,
+   "longest_s": 0.15000000000000036
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "detector": "fixed",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "detector": "frozen",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "middle",
+   "detector": "adaptive",
+   "recordings": 96,
+   "settled": 96,
+   "median_s": 0.15000000000000036,
+   "longest_s": 0.15000000000000036
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "detector": "fixed",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "detector": "frozen",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 2.55 s",
+   "silence": "last",
+   "detector": "adaptive",
+   "recordings": 96,
+   "settled": 96,
+   "median_s": 0.15000000000000036,
+   "longest_s": 0.15000000000000036
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "detector": "fixed",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "detector": "frozen",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "first",
+   "detector": "adaptive",
+   "recordings": 96,
+   "settled": 96,
+   "median_s": 0.15000000000000036,
+   "longest_s": 0.15000000000000036
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "detector": "fixed",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "detector": "frozen",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "middle",
+   "detector": "adaptive",
+   "recordings": 96,
+   "settled": 96,
+   "median_s": 0.15000000000000036,
+   "longest_s": 0.15000000000000036
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "detector": "fixed",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "detector": "frozen",
+   "recordings": 96,
+   "settled": 0,
+   "median_s": null,
+   "longest_s": null
+  },
+  {
+   "scenario": "louder at 4.55 s",
+   "silence": "last",
+   "detector": "adaptive",
+   "recordings": 96,
+   "settled": 96,
+   "median_s": 0.15000000000000036,
+   "longest_s": 0.15000000000000036
+  }
+ ],
+ "picks_sha256": "95e61030b3a658c6502ea8d95df8719341f7984387c6d9229bd951b0c6fe1563",
+ "checks": {
+  "stream": {
+   "recordings": 396,
+   "decisions": 43505,
+   "different": 0,
+   "not_one_sample_late": 0
+  },
+  "future": {
+   "cuts": [
+    2498,
+    2499,
+    2500,
+    2501,
+    13750,
+    25000,
+    63750,
+    100001
+   ],
+   "comparisons": 792,
+   "changed": 0,
+   "changed_by_peeking_rule": 44
+  },
+  "exposure": {
+   "recordings": 3168,
+   "silent_s": 3168.0,
+   "expected_s": 3168.0
+  },
+  "matching": {
+   "recordings": 198,
+   "disagreements": 0
+  },
+  "zero_input": {
+   "fixed": 0,
+   "frozen": 0,
+   "adaptive": 0
+  }
+ }
+}

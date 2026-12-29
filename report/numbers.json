@@ -1,0 +1,1123 @@
+{
+  "note": "Numbers for the publication documents. Settings are design inputs and counts.",
+  "settings": [
+    "0.67448975",
+    "13",
+    "14",
+    "24",
+    "17",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "8",
+    "9",
+    "10",
+    "11",
+    "15",
+    "16",
+    "25",
+    "27",
+    "31",
+    "32",
+    "33",
+    "38",
+    "40",
+    "60",
+    "64",
+    "95",
+    "96",
+    "100",
+    "300",
+    "600",
+    "1000",
+    "3000",
+    "6000",
+    "10000",
+    "0.01",
+    "0.05",
+    "0.08",
+    "0.1",
+    "0.2",
+    "0.3",
+    "0.5",
+    "0.6",
+    "0.6745",
+    "1.3",
+    "1.30",
+    "1.35",
+    "1.4",
+    "1.5",
+    "1.66",
+    "1.667",
+    "1.86",
+    "1.7",
+    "1.72",
+    "1.8",
+    "1.80",
+    "1.82",
+    "1.9",
+    "2.22",
+    "2.3",
+    "2.30",
+    "2.36",
+    "2.55",
+    "2.7",
+    "4.25"
+  ],
+  "numbers": {
+    "earlier recording": {
+      "value": 0.88125,
+      "text": "0.88",
+      "what": "earlier adaptive false alarms/s",
+      "file": "silence/summary.csv"
+    },
+    "earlier silent second 3": {
+      "value": 3.4895833333333335,
+      "text": "3.49",
+      "what": "earlier adaptive false alarms/s",
+      "file": "silence/summary.csv"
+    },
+    "c1 given band-limited fixed recording": {
+      "value": 141.51875,
+      "text": "141.52",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed recording count": {
+      "value": 45286,
+      "text": "45286",
+      "what": "false alarms",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed recording recall": {
+      "value": 0.9616608796296297,
+      "text": "0.962",
+      "what": "fraction of spikes found or 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed recording recall_low": {
+      "value": 0.95703125,
+      "text": "0.957",
+      "what": "fraction of spikes found or 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed recording recall_high": {
+      "value": 0.9660011574074074,
+      "text": "0.966",
+      "what": "fraction of spikes found or 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed recording percent": {
+      "value": 96.16608796296296,
+      "text": "96.2",
+      "what": "percent of spikes found",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed recording misses": {
+      "value": 265,
+      "text": "265",
+      "what": "missed spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed recording truth": {
+      "value": 6912,
+      "text": "6912",
+      "what": "true spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed recording hits": {
+      "value": 6647,
+      "text": "6647",
+      "what": "true detections",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed silent": {
+      "value": 131.765625,
+      "text": "131.77",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed silent count": {
+      "value": 8433,
+      "text": "8433",
+      "what": "false alarms",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed step, first 100 ms": {
+      "value": 228.4375,
+      "text": "228.44",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited fixed step, first 100 ms count": {
+      "value": 1462,
+      "text": "1462",
+      "what": "false alarms",
+      "file": "transfer/summary.csv"
+    },
+    "first fixed": {
+      "value": 228.4375,
+      "text": "228",
+      "what": "false alarms/s in first 100 ms",
+      "file": "transfer/summary.csv"
+    },
+    "rough burst": {
+      "value": 18.27500000000003,
+      "text": "18",
+      "what": "approximate alarms before the next update",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen recording": {
+      "value": 125.29375,
+      "text": "125.29",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen recording count": {
+      "value": 40094,
+      "text": "40094",
+      "what": "false alarms",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen recording recall": {
+      "value": 0.9646990740740741,
+      "text": "0.965",
+      "what": "fraction of spikes found or 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen recording recall_low": {
+      "value": 0.9600694444444444,
+      "text": "0.960",
+      "what": "fraction of spikes found or 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen recording recall_high": {
+      "value": 0.9691840277777778,
+      "text": "0.969",
+      "what": "fraction of spikes found or 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen recording percent": {
+      "value": 96.4699074074074,
+      "text": "96.5",
+      "what": "percent of spikes found",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen recording misses": {
+      "value": 244,
+      "text": "244",
+      "what": "missed spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen recording truth": {
+      "value": 6912,
+      "text": "6912",
+      "what": "true spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen recording hits": {
+      "value": 6668,
+      "text": "6668",
+      "what": "true detections",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen silent": {
+      "value": 116.9375,
+      "text": "116.94",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen silent count": {
+      "value": 7484,
+      "text": "7484",
+      "what": "false alarms",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen step, first 100 ms": {
+      "value": 205.3125,
+      "text": "205.31",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited frozen step, first 100 ms count": {
+      "value": 1314,
+      "text": "1314",
+      "what": "false alarms",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording": {
+      "value": 3.840625,
+      "text": "3.84",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording fa_low": {
+      "value": 3.6288792368276495,
+      "text": "3.63",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording fa_high": {
+      "value": 4.0615024671259805,
+      "text": "4.06",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording count": {
+      "value": 1229,
+      "text": "1229",
+      "what": "false alarms",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording recall": {
+      "value": 0.86328125,
+      "text": "0.863",
+      "what": "fraction of spikes found or 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording recall_low": {
+      "value": 0.8550347222222222,
+      "text": "0.855",
+      "what": "fraction of spikes found or 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording recall_high": {
+      "value": 0.8715277777777778,
+      "text": "0.872",
+      "what": "fraction of spikes found or 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording percent": {
+      "value": 86.328125,
+      "text": "86.3",
+      "what": "percent of spikes found",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording misses": {
+      "value": 945,
+      "text": "945",
+      "what": "missed spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording truth": {
+      "value": 6912,
+      "text": "6912",
+      "what": "true spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive recording hits": {
+      "value": 5967,
+      "text": "5967",
+      "what": "true detections",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive silent": {
+      "value": 18.46875,
+      "text": "18.47",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive silent fa_low": {
+      "value": 17.43075140267981,
+      "text": "17.43",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive silent fa_high": {
+      "value": 19.552415643987366,
+      "text": "19.55",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive silent count": {
+      "value": 1182,
+      "text": "1182",
+      "what": "false alarms",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive step, first 100 ms": {
+      "value": 179.21875,
+      "text": "179.22",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive step, first 100 ms fa_low": {
+      "value": 168.9958294637852,
+      "text": "169.00",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive step, first 100 ms fa_high": {
+      "value": 189.89840786704312,
+      "text": "189.90",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given band-limited adaptive step, first 100 ms count": {
+      "value": 1147,
+      "text": "1147",
+      "what": "false alarms",
+      "file": "transfer/summary.csv"
+    },
+    "c1 no step band-limited adaptive recording": {
+      "value": 0.153125,
+      "text": "0.15",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 no step band-limited adaptive recording fa_low": {
+      "value": 0.103125,
+      "text": "0.10",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 no step band-limited adaptive recording fa_high": {
+      "value": 0.20625,
+      "text": "0.21",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 no step band-limited adaptive silent": {
+      "value": 0.296875,
+      "text": "0.30",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 no step band-limited adaptive silent fa_low": {
+      "value": 0.15625,
+      "text": "0.16",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 no step band-limited adaptive silent fa_high": {
+      "value": 0.463607087056025,
+      "text": "0.46",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 silent later band-limited adaptive recording": {
+      "value": 3.190625,
+      "text": "3.19",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 silent later band-limited adaptive recording fa_low": {
+      "value": 2.9978923751698385,
+      "text": "3.00",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 silent later band-limited adaptive recording fa_high": {
+      "value": 3.392497740528286,
+      "text": "3.39",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 silent later band-limited adaptive silent": {
+      "value": 0.25,
+      "text": "0.25",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 silent later band-limited adaptive silent fa_low": {
+      "value": 0.125,
+      "text": "0.12",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 silent later band-limited adaptive silent fa_high": {
+      "value": 0.40598433746188994,
+      "text": "0.41",
+      "what": "false alarms/s, 95% limit",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given held adaptive recording": {
+      "value": 4.4,
+      "text": "4.40",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c1 given held adaptive silent": {
+      "value": 21.203125,
+      "text": "21.20",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c2 given band-limited fixed silent": {
+      "value": 7.546875,
+      "text": "7.55",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c2 given band-limited frozen silent": {
+      "value": 6.4375,
+      "text": "6.44",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c2 given band-limited adaptive recording": {
+      "value": 0.2875,
+      "text": "0.29",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c2 given band-limited adaptive silent": {
+      "value": 0.234375,
+      "text": "0.23",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c3 given band-limited fixed silent": {
+      "value": 0.25,
+      "text": "0.25",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c3 given band-limited frozen silent": {
+      "value": 0.0625,
+      "text": "0.06",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c3 given band-limited adaptive recording": {
+      "value": 4.1,
+      "text": "4.10",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c3 given band-limited adaptive silent": {
+      "value": 0.3125,
+      "text": "0.31",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c4 given band-limited fixed silent": {
+      "value": 0.0,
+      "text": "0.00",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c4 given band-limited frozen silent": {
+      "value": 0.0,
+      "text": "0.00",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c4 given band-limited adaptive recording": {
+      "value": 0.175,
+      "text": "0.17",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c4 given band-limited adaptive silent": {
+      "value": 0.28125,
+      "text": "0.28",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c5 given band-limited fixed silent": {
+      "value": 0.1875,
+      "text": "0.19",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c5 given band-limited frozen silent": {
+      "value": 0.234375,
+      "text": "0.23",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c5 given band-limited adaptive recording": {
+      "value": 0.23125,
+      "text": "0.23",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c5 given band-limited adaptive silent": {
+      "value": 0.234375,
+      "text": "0.23",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited fixed recording": {
+      "value": 0.0,
+      "text": "0.00",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited fixed recording misses": {
+      "value": 1226,
+      "text": "1226",
+      "what": "missed spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited fixed recording truth": {
+      "value": 5440,
+      "text": "5440",
+      "what": "true spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited fixed recording hits": {
+      "value": 4214,
+      "text": "4214",
+      "what": "true detections",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited frozen recording": {
+      "value": 4.1125,
+      "text": "4.11",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited frozen recording misses": {
+      "value": 105,
+      "text": "105",
+      "what": "missed spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited frozen recording truth": {
+      "value": 5440,
+      "text": "5440",
+      "what": "true spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited frozen recording hits": {
+      "value": 5335,
+      "text": "5335",
+      "what": "true detections",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited adaptive recording": {
+      "value": 0.184375,
+      "text": "0.18",
+      "what": "false alarms/s",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited adaptive recording misses": {
+      "value": 102,
+      "text": "102",
+      "what": "missed spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited adaptive recording truth": {
+      "value": 5440,
+      "text": "5440",
+      "what": "true spikes",
+      "file": "transfer/summary.csv"
+    },
+    "c6 given band-limited adaptive recording hits": {
+      "value": 5338,
+      "text": "5338",
+      "what": "true detections",
+      "file": "transfer/summary.csv"
+    },
+    "outside": {
+      "value": 47,
+      "text": "47",
+      "what": "false alarms outside silence",
+      "file": "transfer/summary.csv"
+    },
+    "floor": {
+      "value": 3.69375,
+      "text": "3.69",
+      "what": "minimum possible five-second average from silent counts alone",
+      "file": "transfer/summary.csv"
+    },
+    "exposure": {
+      "value": 320,
+      "text": "320",
+      "what": "total recording seconds",
+      "file": "transfer/summary.csv"
+    },
+    "step exposure": {
+      "value": 6.4,
+      "text": "6.4",
+      "what": "combined first 100 ms in seconds",
+      "file": "transfer/summary.csv"
+    },
+    "paired mean": {
+      "value": 18.171875,
+      "text": "18.17",
+      "what": "c1 minus no step in silence, false alarms/s, paired over seeds",
+      "file": "transfer/results.json"
+    },
+    "paired low": {
+      "value": 17.484375,
+      "text": "17.48",
+      "what": "c1 minus no step in silence, false alarms/s, paired over seeds",
+      "file": "transfer/results.json"
+    },
+    "paired high": {
+      "value": 18.84375,
+      "text": "18.84",
+      "what": "c1 minus no step in silence, false alarms/s, paired over seeds",
+      "file": "transfer/results.json"
+    },
+    "sweep 1.4 silent_per_s": {
+      "value": 1.234375,
+      "text": "1.23",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.4 silent_low": {
+      "value": 0.953125,
+      "text": "0.95",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.4 silent_high": {
+      "value": 1.5383995494480582,
+      "text": "1.54",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.4 recording_per_s": {
+      "value": 0.36875,
+      "text": "0.37",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.4 recording_low": {
+      "value": 0.3,
+      "text": "0.30",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.4 recording_high": {
+      "value": 0.4415985147620707,
+      "text": "0.44",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.5 silent_per_s": {
+      "value": 2.15625,
+      "text": "2.16",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.5 silent_low": {
+      "value": 1.796875,
+      "text": "1.80",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.5 silent_high": {
+      "value": 2.547495809433045,
+      "text": "2.55",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.5 recording_per_s": {
+      "value": 0.55,
+      "text": "0.55",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.5 recording_low": {
+      "value": 0.465625,
+      "text": "0.47",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.5 recording_high": {
+      "value": 0.6375296296369777,
+      "text": "0.64",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.667 silent_per_s": {
+      "value": 4.171875,
+      "text": "4.17",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.667 silent_low": {
+      "value": 3.686427158395589,
+      "text": "3.69",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.667 silent_high": {
+      "value": 4.703474927897891,
+      "text": "4.70",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.667 recording_per_s": {
+      "value": 0.9625,
+      "text": "0.96",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.667 recording_low": {
+      "value": 0.85,
+      "text": "0.85",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "sweep 1.667 recording_high": {
+      "value": 1.0782031249999988,
+      "text": "1.08",
+      "what": "adaptive false alarms/s or 95% limit",
+      "file": "transfer/sweep.csv"
+    },
+    "c1 given|band-limited median_s": {
+      "value": 0.17999999999999994,
+      "text": "0.18",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c1 given|band-limited longest_s": {
+      "value": 0.28,
+      "text": "0.28",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c1 given|band-limited within_limit": {
+      "value": 63,
+      "text": "63",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c1 silent later|band-limited median_s": {
+      "value": 0.17999999999999994,
+      "text": "0.18",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c1 silent later|band-limited longest_s": {
+      "value": 0.28,
+      "text": "0.28",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c1 silent later|band-limited within_limit": {
+      "value": 62,
+      "text": "62",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c1 given|held median_s": {
+      "value": 0.17999999999999994,
+      "text": "0.18",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c1 given|held longest_s": {
+      "value": 0.17999999999999994,
+      "text": "0.18",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c1 given|held within_limit": {
+      "value": 64,
+      "text": "64",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c2 given|band-limited median_s": {
+      "value": 0.1200000000000001,
+      "text": "0.12",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c2 given|band-limited longest_s": {
+      "value": 0.1200000000000001,
+      "text": "0.12",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c2 given|band-limited within_limit": {
+      "value": 64,
+      "text": "64",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c2 given|held median_s": {
+      "value": 0.1200000000000001,
+      "text": "0.12",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c2 given|held longest_s": {
+      "value": 0.1200000000000001,
+      "text": "0.12",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c2 given|held within_limit": {
+      "value": 64,
+      "text": "64",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c3 given|band-limited median_s": {
+      "value": 0.14000000000000012,
+      "text": "0.14",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c3 given|band-limited longest_s": {
+      "value": 0.14000000000000012,
+      "text": "0.14",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c3 given|band-limited within_limit": {
+      "value": 64,
+      "text": "64",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c3 given|held median_s": {
+      "value": 0.14000000000000012,
+      "text": "0.14",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c3 given|held longest_s": {
+      "value": 0.14000000000000012,
+      "text": "0.14",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c3 given|held within_limit": {
+      "value": 64,
+      "text": "64",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c4 given|band-limited median_s": {
+      "value": 0.1599999999999997,
+      "text": "0.16",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c4 given|band-limited longest_s": {
+      "value": 0.1599999999999997,
+      "text": "0.16",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c4 given|band-limited within_limit": {
+      "value": 64,
+      "text": "64",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c4 given|held median_s": {
+      "value": 0.1599999999999997,
+      "text": "0.16",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c4 given|held longest_s": {
+      "value": 0.1599999999999997,
+      "text": "0.16",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "c4 given|held within_limit": {
+      "value": 64,
+      "text": "64",
+      "what": "recovery time in s or recordings within limit",
+      "file": "transfer/results.json"
+    },
+    "rate true": {
+      "value": 0.5806451612903226,
+      "text": "0.581",
+      "what": "r1 after/before rate ratio or 95% limit",
+      "file": "transfer/results.json"
+    },
+    "rate apparent": {
+      "value": 0.5847114781855663,
+      "text": "0.585",
+      "what": "r1 after/before rate ratio or 95% limit",
+      "file": "transfer/results.json"
+    },
+    "rate low": {
+      "value": 0.5817730976073167,
+      "text": "0.582",
+      "what": "r1 after/before rate ratio or 95% limit",
+      "file": "transfer/results.json"
+    },
+    "rate high": {
+      "value": 0.587756698156387,
+      "text": "0.588",
+      "what": "r1 after/before rate ratio or 95% limit",
+      "file": "transfer/results.json"
+    },
+    "checks stream_compared": {
+      "value": 72,
+      "text": "72",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks stream_different": {
+      "value": 0,
+      "text": "0",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks stream_late": {
+      "value": 0,
+      "text": "0",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks causal_comparisons": {
+      "value": 360,
+      "text": "360",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks causal_changed": {
+      "value": 0,
+      "text": "0",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks peeking_comparisons": {
+      "value": 120,
+      "text": "120",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks peeking_changed": {
+      "value": 15,
+      "text": "15",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks nonfinite_samples": {
+      "value": 0,
+      "text": "0",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks conservation_broken": {
+      "value": 0,
+      "text": "0",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks matcher_disagreements": {
+      "value": 0,
+      "text": "0",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks silent_signal_samples": {
+      "value": 0,
+      "text": "0",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks shortest_interval_samples": {
+      "value": 38,
+      "text": "38",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "checks intervals_of_38_samples": {
+      "value": 742,
+      "text": "742",
+      "what": "check count or shortest separation in samples, see transfer.py",
+      "file": "transfer/results.json"
+    },
+    "tones": {
+      "value": 0.061645531889954926,
+      "text": "0.062",
+      "what": "maximum relative complex gain error, percent",
+      "file": "transfer/results.json"
+    },
+    "trial rows": {
+      "value": 10752,
+      "text": "10752",
+      "what": "trial table length",
+      "file": "transfer/trials.csv"
+    },
+    "noise growth": {
+      "value": 1.9689826609703371,
+      "text": "1.97",
+      "what": "post-step reference averaged over blocks / starting scale via transfer.reference",
+      "file": "transfer/results.json"
+    },
+    "new units": {
+      "value": 2.158475076619289,
+      "text": "2.16",
+      "what": "nominal old trigger in units of new noise",
+      "file": "transfer/results.json"
+    },
+    "same": {
+      "value": 62,
+      "text": "62",
+      "what": "records with matching silent counts",
+      "file": "report/data/16-routes.csv"
+    },
+    "route 7 saved": {
+      "value": 16,
+      "text": "16",
+      "what": "silent count for a differing seed",
+      "file": "report/data/16-routes.csv"
+    },
+    "route 7 second": {
+      "value": 15,
+      "text": "15",
+      "what": "silent count for a differing seed",
+      "file": "report/data/16-routes.csv"
+    },
+    "route 61 saved": {
+      "value": 18,
+      "text": "18",
+      "what": "silent count for a differing seed",
+      "file": "report/data/16-routes.csv"
+    },
+    "route 61 second": {
+      "value": 19,
+      "text": "19",
+      "what": "silent count for a differing seed",
+      "file": "report/data/16-routes.csv"
+    },
+    "block 1.7": {
+      "value": 177.96875,
+      "text": "177.97",
+      "what": "adaptive alarms/s by block",
+      "file": "figures/timecourse.csv"
+    },
+    "block 1.8": {
+      "value": 3.90625,
+      "text": "3.91",
+      "what": "adaptive alarms/s by block",
+      "file": "figures/timecourse.csv"
+    },
+    "block 1.9": {
+      "value": 0.15625,
+      "text": "0.16",
+      "what": "adaptive alarms/s by block",
+      "file": "figures/timecourse.csv"
+    },
+    "records over": {
+      "value": 64,
+      "text": "64",
+      "what": "c1 recordings with more than five false alarms in five seconds",
+      "file": "report/data/08-records.csv"
+    },
+    "record fewest": {
+      "value": 12,
+      "text": "12",
+      "what": "fewest false alarms in one c1 recording",
+      "file": "report/data/08-records.csv"
+    },
+    "record most": {
+      "value": 27,
+      "text": "27",
+      "what": "most false alarms in one c1 recording",
+      "file": "report/data/08-records.csv"
+    }
+  }
+}

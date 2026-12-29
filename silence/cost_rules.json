@@ -1,0 +1,499 @@
+{
+ "target_per_s": 1.0,
+ "rules": {
+  "upward": "this study",
+  "strict": "shared between studies"
+ },
+ "examples": [
+  {
+   "name": "one crossing",
+   "threshold": [
+    5,
+    4,
+    3
+   ],
+   "recall": [
+    0.2,
+    0.6,
+    0.9
+   ],
+   "false_alarms_per_s": [
+    0,
+    0.5,
+    1.5
+   ],
+   "upward": 0.75,
+   "strict": 0.75
+  },
+  {
+   "name": "target met only at the most permissive",
+   "threshold": [
+    5,
+    4
+   ],
+   "recall": [
+    0.2,
+    0.6
+   ],
+   "false_alarms_per_s": [
+    0,
+    1
+   ],
+   "upward": null,
+   "strict": 0.6
+  },
+  {
+   "name": "plateau, three points",
+   "threshold": [
+    5,
+    4,
+    3
+   ],
+   "recall": [
+    0.6,
+    0.8,
+    0.9
+   ],
+   "false_alarms_per_s": [
+    1,
+    1,
+    2
+   ],
+   "upward": 0.8,
+   "strict": 0.6
+  },
+  {
+   "name": "plateau, four points",
+   "threshold": [
+    5,
+    4,
+    3,
+    2
+   ],
+   "recall": [
+    0.2,
+    0.6,
+    0.8,
+    0.9
+   ],
+   "false_alarms_per_s": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "upward": 0.8,
+   "strict": 0.6
+  },
+  {
+   "name": "three crossings, four points",
+   "threshold": [
+    5,
+    4,
+    3,
+    2
+   ],
+   "recall": [
+    0.2,
+    0.4,
+    0.6,
+    0.9
+   ],
+   "false_alarms_per_s": [
+    0,
+    2,
+    0.5,
+    3
+   ],
+   "upward": 0.66,
+   "strict": 0.3
+  },
+  {
+   "name": "above at the strictest, then dips",
+   "threshold": [
+    5,
+    4,
+    3,
+    2
+   ],
+   "recall": [
+    0.2,
+    0.4,
+    0.6,
+    0.9
+   ],
+   "false_alarms_per_s": [
+    2,
+    0.5,
+    1.5,
+    3
+   ],
+   "upward": 0.5,
+   "strict": null
+  },
+  {
+   "name": "always above",
+   "threshold": [
+    5,
+    4,
+    3
+   ],
+   "recall": [
+    0.2,
+    0.6,
+    0.9
+   ],
+   "false_alarms_per_s": [
+    2,
+    3,
+    4
+   ],
+   "upward": null,
+   "strict": null
+  },
+  {
+   "name": "never reached",
+   "threshold": [
+    5,
+    4,
+    3
+   ],
+   "recall": [
+    0.2,
+    0.6,
+    0.9
+   ],
+   "false_alarms_per_s": [
+    0,
+    0.2,
+    0.4
+   ],
+   "upward": null,
+   "strict": null
+  }
+ ],
+ "search": {
+  "1": {
+   "curves": 5,
+   "different": 1
+  },
+  "2": {
+   "curves": 25,
+   "different": 5
+  },
+  "3": {
+   "curves": 125,
+   "different": 55
+  }
+ },
+ "published": [
+  {
+   "condition": "steady",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "steady",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "steady",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 0.9993977864583333,
+   "strict": 0.9993977864583333
+  },
+  {
+   "condition": "steady",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 0.9995957341269841,
+   "strict": 0.9995957341269841
+  },
+  {
+   "condition": "high",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "high",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "high",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "high",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 0.9907522264631043,
+   "strict": 0.9907522264631043
+  },
+  {
+   "condition": "rise",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "rise",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "rise",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 0.9997395833333333,
+   "strict": 0.9997395833333333
+  },
+  {
+   "condition": "rise",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "fall",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "fall",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "fall",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "fall",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 0.989942354368932,
+   "strict": 0.989942354368932
+  },
+  {
+   "condition": "curve",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "curve",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "curve",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 0.9369624147173489,
+   "strict": 0.9369624147173489
+  },
+  {
+   "condition": "curve",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 0.9997395833333333,
+   "strict": 0.9997395833333333
+  },
+  {
+   "condition": "double",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 0.9993447580645162,
+   "strict": 0.9993447580645162
+  },
+  {
+   "condition": "double",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 0.9991832386363636,
+   "strict": 0.9991832386363636
+  },
+  {
+   "condition": "double",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 0.9995376461988303,
+   "strict": 0.9995376461988303
+  },
+  {
+   "condition": "double",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 0.9996339070048309,
+   "strict": 0.9996339070048309
+  },
+  {
+   "condition": "rise and double",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "rise and double",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "rise and double",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 0.9998263888888889,
+   "strict": 0.9998263888888889
+  },
+  {
+   "condition": "rise and double",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "fall and halve",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "fall and halve",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "fall and halve",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 0.9999465811965812,
+   "strict": 0.9999465811965812
+  },
+  {
+   "condition": "fall and halve",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 0.9873015873015873,
+   "strict": 0.9873015873015873
+  },
+  {
+   "condition": "louder",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 0.9989583333333333,
+   "strict": 0.9989583333333333
+  },
+  {
+   "condition": "louder",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 0.9982579022988506,
+   "strict": 0.9982579022988506
+  },
+  {
+   "condition": "louder",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 0.9995889809236947,
+   "strict": 0.9995889809236947
+  },
+  {
+   "condition": "louder",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 0.9987668099647266,
+   "strict": 0.9987668099647266
+  },
+  {
+   "condition": "swell",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "swell",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "swell",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 0.9993290441176471,
+   "strict": 0.9993290441176471
+  },
+  {
+   "condition": "swell",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 0.9993718705293276,
+   "strict": 0.9993718705293276
+  },
+  {
+   "condition": "electrode",
+   "scope": "fourth second",
+   "detector": "fixed",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "electrode",
+   "scope": "fourth second",
+   "detector": "adaptive",
+   "upward": 1.0,
+   "strict": 1.0
+  },
+  {
+   "condition": "electrode",
+   "scope": "whole recording",
+   "detector": "fixed",
+   "upward": 0.9991342905405406,
+   "strict": 0.9991342905405406
+  },
+  {
+   "condition": "electrode",
+   "scope": "whole recording",
+   "detector": "adaptive",
+   "upward": 0.9996466431095407,
+   "strict": 0.9996466431095407
+  }
+ ]
+}

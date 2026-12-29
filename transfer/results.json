@@ -1,0 +1,3508 @@
+{
+ "input_class": "simulated",
+ "study_input": "band-limited",
+ "recordings": 64,
+ "threshold": 4.25,
+ "noise_scale_uV": {
+  "low|band-limited": 6.950437141794152,
+  "low|held": 7.306899522095333,
+  "fall|band-limited": 6.950437141794152,
+  "fall|held": 7.306899522095333
+ },
+ "calibration_seeds": [
+  31000,
+  31031
+ ],
+ "resampling_seed": 34000,
+ "resamples": 10000,
+ "budget_per_s": 1.0,
+ "tone_limit": 0.002,
+ "tones": [
+  {
+   "series_ohm": 40000.0,
+   "tone_Hz": 300,
+   "relative_error": 2.4657630770672932e-05
+  },
+  {
+   "series_ohm": 40000.0,
+   "tone_Hz": 1000,
+   "relative_error": 8.277561215485044e-05
+  },
+  {
+   "series_ohm": 40000.0,
+   "tone_Hz": 3000,
+   "relative_error": 0.00026321737981681466
+  },
+  {
+   "series_ohm": 40000.0,
+   "tone_Hz": 6000,
+   "relative_error": 0.0006164553188995493
+  },
+  {
+   "series_ohm": 600000.0,
+   "tone_Hz": 300,
+   "relative_error": 1.965795912722692e-06
+  },
+  {
+   "series_ohm": 600000.0,
+   "tone_Hz": 1000,
+   "relative_error": 1.179500606055172e-05
+  },
+  {
+   "series_ohm": 600000.0,
+   "tone_Hz": 3000,
+   "relative_error": 9.414515321012514e-05
+  },
+  {
+   "series_ohm": 600000.0,
+   "tone_Hz": 6000,
+   "relative_error": 0.00037182839857421486
+  }
+ ],
+ "conditions": {
+  "c1": {
+   "given|band-limited": {
+    "setting": {
+     "id": "c1",
+     "silence_start_s": 1.3,
+     "noise_step_s": 1.72,
+     "noise_multiplier": 2.3,
+     "rate_hz": 27,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6647,
+       "false_alarms": 45286,
+       "misses": 265,
+       "recall": 0.9616608796296297,
+       "recall_interval": [
+        0.95703125,
+        0.9660011574074074
+       ],
+       "false_alarms_per_s": 141.51875,
+       "false_alarm_interval": [
+        140.21830523931175,
+        142.82825384811647
+       ],
+       "detections_per_s": 162.290625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 8433,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 131.765625,
+       "false_alarm_interval": [
+        128.96816945399323,
+        134.60847056256384
+       ],
+       "detections_per_s": 131.765625
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 0,
+       "false_alarms": 1462,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 228.4375,
+       "false_alarm_interval": [
+        216.87659489968453,
+        240.45463004366908
+       ],
+       "detections_per_s": 228.4375
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 0,
+       "false_alarms": 5051,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 225.49107142857144,
+       "false_alarm_interval": [
+        219.3149178040343,
+        231.79704948919556
+       ],
+       "detections_per_s": 225.49107142857144
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6668,
+       "false_alarms": 40094,
+       "misses": 244,
+       "recall": 0.9646990740740741,
+       "recall_interval": [
+        0.9600694444444444,
+        0.9691840277777778
+       ],
+       "false_alarms_per_s": 125.29375,
+       "false_alarm_interval": [
+        122.321796875,
+        128.38132812499998
+       ],
+       "detections_per_s": 146.13125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 7484,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 116.9375,
+       "false_alarm_interval": [
+        113.859375,
+        120.21875
+       ],
+       "detections_per_s": 116.9375
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 0,
+       "false_alarms": 1314,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 205.3125,
+       "false_alarm_interval": [
+        194.36013116713912,
+        216.72131157193735
+       ],
+       "detections_per_s": 205.3125
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 0,
+       "false_alarms": 4479,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 199.95535714285717,
+       "false_alarm_interval": [
+        193.79464285714286,
+        206.38392857142858
+       ],
+       "detections_per_s": 199.95535714285717
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 5967,
+       "false_alarms": 1229,
+       "misses": 945,
+       "recall": 0.86328125,
+       "recall_interval": [
+        0.8550347222222222,
+        0.8715277777777778
+       ],
+       "false_alarms_per_s": 3.840625,
+       "false_alarm_interval": [
+        3.6288792368276495,
+        4.0615024671259805
+       ],
+       "detections_per_s": 22.4875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 1182,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 18.46875,
+       "false_alarm_interval": [
+        17.43075140267981,
+        19.552415643987366
+       ],
+       "detections_per_s": 18.46875
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 0,
+       "false_alarms": 1147,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 179.21875,
+       "false_alarm_interval": [
+        168.9958294637852,
+        189.89840786704312
+       ],
+       "detections_per_s": 179.21875
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 0,
+       "false_alarms": 23,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 1.0267857142857144,
+       "false_alarm_interval": [
+        0.6508940641537797,
+        1.540682718519332
+       ],
+       "detections_per_s": 1.0267857142857144
+      },
+      "recovery": {
+       "recordings": 64,
+       "settled": 64,
+       "median_s": 0.17999999999999994,
+       "longest_s": 0.28,
+       "within_limit": 63
+      }
+     }
+    }
+   },
+   "no step|band-limited": {
+    "setting": {
+     "id": "c1",
+     "silence_start_s": 1.3,
+     "noise_step_s": null,
+     "noise_multiplier": null,
+     "rate_hz": 27,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6912,
+       "false_alarms": 77,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.240625,
+       "false_alarm_interval": [
+        0.184375,
+        0.3007399640628837
+       ],
+       "detections_per_s": 21.840625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 18,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.28125,
+       "false_alarm_interval": [
+        0.15625,
+        0.4444962541801248
+       ],
+       "detections_per_s": 0.28125
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6912,
+       "false_alarms": 39,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.121875,
+       "false_alarm_interval": [
+        0.078125,
+        0.16875
+       ],
+       "detections_per_s": 21.721875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 10,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.15625,
+       "false_alarm_interval": [
+        0.0625,
+        0.28734931315652773
+       ],
+       "detections_per_s": 0.15625
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6912,
+       "false_alarms": 49,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.153125,
+       "false_alarm_interval": [
+        0.103125,
+        0.20625
+       ],
+       "detections_per_s": 21.753125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 19,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.296875,
+       "false_alarm_interval": [
+        0.15625,
+        0.463607087056025
+       ],
+       "detections_per_s": 0.296875
+      }
+     }
+    }
+   },
+   "silent later|band-limited": {
+    "setting": {
+     "id": "c1",
+     "silence_start_s": 2.22,
+     "noise_step_s": 1.72,
+     "noise_multiplier": 2.3,
+     "rate_hz": 27,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6707,
+       "false_alarms": 45614,
+       "misses": 205,
+       "recall": 0.9703414351851852,
+       "recall_interval": [
+        0.9664351851851852,
+        0.9739583333333334
+       ],
+       "false_alarms_per_s": 142.54375,
+       "false_alarm_interval": [
+        141.23859355058204,
+        143.85796548472578
+       ],
+       "detections_per_s": 163.503125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 14515,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 226.796875,
+       "false_alarm_interval": [
+        223.1221189936676,
+        230.51698148308319
+       ],
+       "detections_per_s": 226.796875
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 155,
+       "false_alarms": 1369,
+       "misses": 8,
+       "recall": 0.950920245398773,
+       "recall_interval": [
+        0.9096385542168675,
+        0.9821428571428571
+       ],
+       "false_alarms_per_s": 213.90625,
+       "false_alarm_interval": [
+        202.72391917074106,
+        225.54493852663413
+       ],
+       "detections_per_s": 238.125
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 578,
+       "false_alarms": 4737,
+       "misses": 37,
+       "recall": 0.9398373983739837,
+       "recall_interval": [
+        0.9199346405228758,
+        0.9591503267973857
+       ],
+       "false_alarms_per_s": 211.4732142857143,
+       "false_alarm_interval": [
+        205.4934560709559,
+        217.5828169296751
+       ],
+       "detections_per_s": 237.27678571428572
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6717,
+       "false_alarms": 40377,
+       "misses": 195,
+       "recall": 0.9717881944444444,
+       "recall_interval": [
+        0.9673032407407407,
+        0.9759837962962963
+       ],
+       "false_alarms_per_s": 126.178125,
+       "false_alarm_interval": [
+        123.20929687499999,
+        129.25632812499998
+       ],
+       "detections_per_s": 147.16875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 12843,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 200.671875,
+       "false_alarm_interval": [
+        195.890625,
+        205.875
+       ],
+       "detections_per_s": 200.671875
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 155,
+       "false_alarms": 1231,
+       "misses": 8,
+       "recall": 0.950920245398773,
+       "recall_interval": [
+        0.9096385542168675,
+        0.9820359281437125
+       ],
+       "false_alarms_per_s": 192.34375,
+       "false_alarm_interval": [
+        181.74772919527373,
+        203.3963524823091
+       ],
+       "detections_per_s": 216.5625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 581,
+       "false_alarms": 4191,
+       "misses": 34,
+       "recall": 0.9447154471544715,
+       "recall_interval": [
+        0.9247978396072013,
+        0.9639344262295082
+       ],
+       "false_alarms_per_s": 187.0982142857143,
+       "false_alarm_interval": [
+        181.25,
+        193.21428571428572
+       ],
+       "detections_per_s": 213.0357142857143
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6172,
+       "false_alarms": 1021,
+       "misses": 740,
+       "recall": 0.8929398148148148,
+       "recall_interval": [
+        0.8855613425925926,
+        0.8998842592592593
+       ],
+       "false_alarms_per_s": 3.190625,
+       "false_alarm_interval": [
+        2.9978923751698385,
+        3.392497740528286
+       ],
+       "detections_per_s": 22.478125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 16,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.25,
+       "false_alarm_interval": [
+        0.125,
+        0.40598433746188994
+       ],
+       "detections_per_s": 0.25
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 155,
+       "false_alarms": 950,
+       "misses": 8,
+       "recall": 0.950920245398773,
+       "recall_interval": [
+        0.9166541916167664,
+        0.9814814814814815
+       ],
+       "false_alarms_per_s": 148.4375,
+       "false_alarm_interval": [
+        139.14726751158545,
+        158.18491247565353
+       ],
+       "detections_per_s": 172.65625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 507,
+       "false_alarms": 15,
+       "misses": 108,
+       "recall": 0.824390243902439,
+       "recall_interval": [
+        0.7880258899676376,
+        0.8587662337662337
+       ],
+       "false_alarms_per_s": 0.6696428571428572,
+       "false_alarm_interval": [
+        0.35714285714285715,
+        1.1044740567627611
+       ],
+       "detections_per_s": 23.30357142857143
+      },
+      "recovery": {
+       "recordings": 64,
+       "settled": 64,
+       "median_s": 0.17999999999999994,
+       "longest_s": 0.28,
+       "within_limit": 62
+      }
+     }
+    }
+   },
+   "given|held": {
+    "setting": {
+     "id": "c1",
+     "silence_start_s": 1.3,
+     "noise_step_s": 1.72,
+     "noise_multiplier": 2.3,
+     "rate_hz": 27,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6642,
+       "false_alarms": 48728,
+       "misses": 270,
+       "recall": 0.9609375,
+       "recall_interval": [
+        0.9554398148148148,
+        0.9661458333333334
+       ],
+       "false_alarms_per_s": 152.275,
+       "false_alarm_interval": [
+        150.9259289277664,
+        153.6331296425697
+       ],
+       "detections_per_s": 173.03125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 9113,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 142.390625,
+       "false_alarm_interval": [
+        139.4819812124957,
+        145.34465248168144
+       ],
+       "detections_per_s": 142.390625
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 0,
+       "false_alarms": 1608,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 251.25,
+       "false_alarm_interval": [
+        239.11829484214323,
+        263.83774535323636
+       ],
+       "detections_per_s": 251.25
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 0,
+       "false_alarms": 5444,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 243.0357142857143,
+       "false_alarm_interval": [
+        236.62216665331843,
+        249.5790638079869
+       ],
+       "detections_per_s": 243.0357142857143
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6659,
+       "false_alarms": 43463,
+       "misses": 253,
+       "recall": 0.9633969907407407,
+       "recall_interval": [
+        0.9577546296296297,
+        0.96875
+       ],
+       "false_alarms_per_s": 135.821875,
+       "false_alarm_interval": [
+        133.025,
+        138.556328125
+       ],
+       "detections_per_s": 156.63125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 8122,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 126.90625,
+       "false_alarm_interval": [
+        123.71875,
+        130.140625
+       ],
+       "detections_per_s": 126.90625
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 0,
+       "false_alarms": 1415,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 221.09375,
+       "false_alarm_interval": [
+        209.72261223641686,
+        232.9211781663026
+       ],
+       "detections_per_s": 221.09375
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 0,
+       "false_alarms": 4875,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 217.63392857142858,
+       "false_alarm_interval": [
+        211.56707874872075,
+        223.83061379901505
+       ],
+       "detections_per_s": 217.63392857142858
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 5597,
+       "false_alarms": 1408,
+       "misses": 1315,
+       "recall": 0.8097511574074074,
+       "recall_interval": [
+        0.8000578703703703,
+        0.8191550925925926
+       ],
+       "false_alarms_per_s": 4.4,
+       "false_alarm_interval": [
+        4.173147871920852,
+        4.635978136692469
+       ],
+       "detections_per_s": 21.890625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 1357,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 21.203125,
+       "false_alarm_interval": [
+        20.08986928602714,
+        22.362018295106438
+       ],
+       "detections_per_s": 21.203125
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 0,
+       "false_alarms": 1319,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 206.09375,
+       "false_alarm_interval": [
+        195.12027904238926,
+        217.52365574709194
+       ],
+       "detections_per_s": 206.09375
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 0,
+       "false_alarms": 23,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 1.0267857142857144,
+       "false_alarm_interval": [
+        0.6508940641537797,
+        1.540682718519332
+       ],
+       "detections_per_s": 1.0267857142857144
+      },
+      "recovery": {
+       "recordings": 64,
+       "settled": 64,
+       "median_s": 0.17999999999999994,
+       "longest_s": 0.17999999999999994,
+       "within_limit": 64
+      }
+     }
+    }
+   }
+  },
+  "c2": {
+   "given|band-limited": {
+    "setting": {
+     "id": "c2",
+     "silence_start_s": 2.7,
+     "noise_step_s": 1.18,
+     "noise_multiplier": 1.35,
+     "rate_hz": 13,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3321,
+       "false_alarms": 1976,
+       "misses": 7,
+       "recall": 0.9978966346153846,
+       "recall_interval": [
+        0.99609375,
+        0.9993990384615384
+       ],
+       "false_alarms_per_s": 6.175,
+       "false_alarm_interval": [
+        5.8875,
+        6.465625
+       ],
+       "detections_per_s": 16.553125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 483,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 7.546875,
+       "false_alarm_interval": [
+        6.875,
+        8.250912602870716
+       ],
+       "detections_per_s": 7.546875
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 98,
+       "false_alarms": 45,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 7.03125,
+       "false_alarm_interval": [
+        5.12864199816169,
+        9.408365702649812
+       ],
+       "detections_per_s": 22.34375
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 269,
+       "false_alarms": 199,
+       "misses": 1,
+       "recall": 0.9962962962962963,
+       "recall_interval": [
+        0.9888059701492538,
+        1.0
+       ],
+       "false_alarms_per_s": 8.883928571428571,
+       "false_alarm_interval": [
+        7.633928571428572,
+        10.207711651028216
+       ],
+       "detections_per_s": 20.892857142857146
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3323,
+       "false_alarms": 1670,
+       "misses": 5,
+       "recall": 0.9984975961538461,
+       "recall_interval": [
+        0.9972956730769231,
+        0.9996995192307693
+       ],
+       "false_alarms_per_s": 5.21875,
+       "false_alarm_interval": [
+        4.75,
+        5.71875
+       ],
+       "detections_per_s": 15.603125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 412,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 6.4375,
+       "false_alarm_interval": [
+        5.640625,
+        7.28125
+       ],
+       "detections_per_s": 6.4375
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 98,
+       "false_alarms": 40,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 6.25,
+       "false_alarm_interval": [
+        4.465091631529533,
+        8.510726088122512
+       ],
+       "detections_per_s": 21.5625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 269,
+       "false_alarms": 160,
+       "misses": 1,
+       "recall": 0.9962962962962963,
+       "recall_interval": [
+        0.9888059701492538,
+        1.0
+       ],
+       "false_alarms_per_s": 7.142857142857143,
+       "false_alarm_interval": [
+        5.8482142857142865,
+        8.482142857142858
+       ],
+       "detections_per_s": 19.151785714285715
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3327,
+       "false_alarms": 92,
+       "misses": 1,
+       "recall": 0.9996995192307693,
+       "recall_interval": [
+        0.9990985576923077,
+        1.0
+       ],
+       "false_alarms_per_s": 0.2875,
+       "false_alarm_interval": [
+        0.23176557739456655,
+        0.35259322813023736
+       ],
+       "detections_per_s": 10.684375
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 15,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.234375,
+       "false_alarm_interval": [
+        0.125,
+        0.38656591986696637
+       ],
+       "detections_per_s": 0.234375
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 98,
+       "false_alarms": 22,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 3.4375,
+       "false_alarm_interval": [
+        2.154262948785846,
+        5.204416310488319
+       ],
+       "detections_per_s": 18.75
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 269,
+       "false_alarms": 12,
+       "misses": 1,
+       "recall": 0.9962962962962963,
+       "recall_interval": [
+        0.9888059701492538,
+        1.0
+       ],
+       "false_alarms_per_s": 0.5357142857142857,
+       "false_alarm_interval": [
+        0.22321428571428573,
+        0.9357850467936141
+       ],
+       "detections_per_s": 12.544642857142858
+      },
+      "recovery": {
+       "recordings": 64,
+       "settled": 64,
+       "median_s": 0.1200000000000001,
+       "longest_s": 0.1200000000000001,
+       "within_limit": 64
+      }
+     }
+    }
+   },
+   "no step|band-limited": {
+    "setting": {
+     "id": "c2",
+     "silence_start_s": 2.7,
+     "noise_step_s": null,
+     "noise_multiplier": null,
+     "rate_hz": 13,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3327,
+       "false_alarms": 79,
+       "misses": 1,
+       "recall": 0.9996995192307693,
+       "recall_interval": [
+        0.9990985576923077,
+        1.0
+       ],
+       "false_alarms_per_s": 0.246875,
+       "false_alarm_interval": [
+        0.190625,
+        0.30767990988961164
+       ],
+       "detections_per_s": 10.64375
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 13,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.203125,
+       "false_alarm_interval": [
+        0.108155507671935,
+        0.3473499362212324
+       ],
+       "detections_per_s": 0.203125
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3327,
+       "false_alarms": 63,
+       "misses": 1,
+       "recall": 0.9996995192307693,
+       "recall_interval": [
+        0.9990985576923077,
+        1.0
+       ],
+       "false_alarms_per_s": 0.196875,
+       "false_alarm_interval": [
+        0.14375,
+        0.25625
+       ],
+       "detections_per_s": 10.59375
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 12,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.1875,
+       "false_alarm_interval": [
+        0.09375,
+        0.3275247663777649
+       ],
+       "detections_per_s": 0.1875
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3327,
+       "false_alarms": 68,
+       "misses": 1,
+       "recall": 0.9996995192307693,
+       "recall_interval": [
+        0.9990985576923077,
+        1.0
+       ],
+       "false_alarms_per_s": 0.2125,
+       "false_alarm_interval": [
+        0.15625,
+        0.275
+       ],
+       "detections_per_s": 10.609375
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 17,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.265625,
+       "false_alarm_interval": [
+        0.15473635108761316,
+        0.42529135649854066
+       ],
+       "detections_per_s": 0.265625
+      }
+     }
+    }
+   },
+   "given|held": {
+    "setting": {
+     "id": "c2",
+     "silence_start_s": 2.7,
+     "noise_step_s": 1.18,
+     "noise_multiplier": 1.35,
+     "rate_hz": 13,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3323,
+       "false_alarms": 2055,
+       "misses": 5,
+       "recall": 0.9984975961538461,
+       "recall_interval": [
+        0.9969951923076923,
+        0.9996995192307693
+       ],
+       "false_alarms_per_s": 6.421875,
+       "false_alarm_interval": [
+        6.147192544129846,
+        6.705669505042865
+       ],
+       "detections_per_s": 16.80625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 523,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 8.171875,
+       "false_alarm_interval": [
+        7.486433499955562,
+        8.903205310336363
+       ],
+       "detections_per_s": 8.171875
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 98,
+       "false_alarms": 46,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 7.1875,
+       "false_alarm_interval": [
+        5.262153345151926,
+        9.58711776727907
+       ],
+       "detections_per_s": 22.5
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 269,
+       "false_alarms": 197,
+       "misses": 1,
+       "recall": 0.9962962962962963,
+       "recall_interval": [
+        0.9888059701492538,
+        1.0
+       ],
+       "false_alarms_per_s": 8.794642857142858,
+       "false_alarm_interval": [
+        7.500000000000001,
+        10.133928571428573
+       ],
+       "detections_per_s": 20.80357142857143
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3323,
+       "false_alarms": 1768,
+       "misses": 5,
+       "recall": 0.9984975961538461,
+       "recall_interval": [
+        0.9966947115384616,
+        0.9996995192307693
+       ],
+       "false_alarms_per_s": 5.525,
+       "false_alarm_interval": [
+        5.0625,
+        6.0
+       ],
+       "detections_per_s": 15.909375
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 462,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 7.21875,
+       "false_alarm_interval": [
+        6.40625,
+        8.046875
+       ],
+       "detections_per_s": 7.21875
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 98,
+       "false_alarms": 39,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 6.09375,
+       "false_alarm_interval": [
+        4.333251951474493,
+        8.330356854036385
+       ],
+       "detections_per_s": 21.40625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 269,
+       "false_alarms": 170,
+       "misses": 1,
+       "recall": 0.9962962962962963,
+       "recall_interval": [
+        0.9888059701492538,
+        1.0
+       ],
+       "false_alarms_per_s": 7.589285714285714,
+       "false_alarm_interval": [
+        6.383928571428572,
+        8.839285714285715
+       ],
+       "detections_per_s": 19.59821428571429
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3327,
+       "false_alarms": 97,
+       "misses": 1,
+       "recall": 0.9996995192307693,
+       "recall_interval": [
+        0.9990985576923077,
+        1.0
+       ],
+       "false_alarms_per_s": 0.303125,
+       "false_alarm_interval": [
+        0.24581395491946897,
+        0.369786793538793
+       ],
+       "detections_per_s": 10.7
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 14,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.21875,
+       "false_alarm_interval": [
+        0.11959266056719672,
+        0.3670253300286808
+       ],
+       "detections_per_s": 0.21875
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 98,
+       "false_alarms": 26,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 4.0625,
+       "false_alarm_interval": [
+        2.5,
+        5.952503762988283
+       ],
+       "detections_per_s": 19.375
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 269,
+       "false_alarms": 8,
+       "misses": 1,
+       "recall": 0.9962962962962963,
+       "recall_interval": [
+        0.9888059701492538,
+        1.0
+       ],
+       "false_alarms_per_s": 0.35714285714285715,
+       "false_alarm_interval": [
+        0.13392857142857142,
+        0.7037138044729159
+       ],
+       "detections_per_s": 12.366071428571429
+      },
+      "recovery": {
+       "recordings": 64,
+       "settled": 64,
+       "median_s": 0.1200000000000001,
+       "longest_s": 0.1200000000000001,
+       "within_limit": 64
+      }
+     }
+    }
+   }
+  },
+  "c3": {
+   "given|band-limited": {
+    "setting": {
+     "id": "c3",
+     "silence_start_s": 0.4,
+     "noise_step_s": 3.26,
+     "noise_multiplier": 2.7,
+     "rate_hz": 33,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 8178,
+       "false_alarms": 34752,
+       "misses": 269,
+       "recall": 0.9681543743340831,
+       "recall_interval": [
+        0.9642518939393939,
+        0.9719393795879706
+       ],
+       "false_alarms_per_s": 108.6,
+       "false_alarm_interval": [
+        107.46116805097873,
+        109.74789307009678
+       ],
+       "detections_per_s": 134.15625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 16,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.25,
+       "false_alarm_interval": [
+        0.140625,
+        0.40598433746188994
+       ],
+       "detections_per_s": 0.25
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 205,
+       "false_alarms": 1971,
+       "misses": 13,
+       "recall": 0.9403669724770642,
+       "recall_interval": [
+        0.9069767441860465,
+        0.9684684684684685
+       ],
+       "false_alarms_per_s": 307.96875,
+       "false_alarm_interval": [
+        294.52133384482136,
+        321.8718393815014
+       ],
+       "detections_per_s": 340.0
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 679,
+       "false_alarms": 7036,
+       "misses": 54,
+       "recall": 0.9263301500682128,
+       "recall_interval": [
+        0.9094594594594595,
+        0.9423868312757202
+       ],
+       "false_alarms_per_s": 314.1071428571429,
+       "false_alarm_interval": [
+        306.81007648178644,
+        321.5339400035894
+       ],
+       "detections_per_s": 344.4196428571429
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 8193,
+       "false_alarms": 31859,
+       "misses": 254,
+       "recall": 0.9699301527169409,
+       "recall_interval": [
+        0.9663785959512253,
+        0.9733633242571327
+       ],
+       "false_alarms_per_s": 99.559375,
+       "false_alarm_interval": [
+        98.003125,
+        101.084375
+       ],
+       "detections_per_s": 125.1625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 4,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.0625,
+       "false_alarm_interval": [
+        0.015625,
+        0.16002482305318275
+       ],
+       "detections_per_s": 0.0625
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 206,
+       "false_alarms": 1783,
+       "misses": 12,
+       "recall": 0.944954128440367,
+       "recall_interval": [
+        0.9128440366972477,
+        0.9727272727272728
+       ],
+       "false_alarms_per_s": 278.59375,
+       "false_alarm_interval": [
+        265.81102524615244,
+        291.8323240723903
+       ],
+       "detections_per_s": 310.78125
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 683,
+       "false_alarms": 6443,
+       "misses": 50,
+       "recall": 0.931787175989086,
+       "recall_interval": [
+        0.9152086137281292,
+        0.9471544715447154
+       ],
+       "false_alarms_per_s": 287.6339285714286,
+       "false_alarm_interval": [
+        280.6529601501683,
+        294.74465115655755
+       ],
+       "detections_per_s": 318.125
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6848,
+       "false_alarms": 1312,
+       "misses": 1599,
+       "recall": 0.8107020243873565,
+       "recall_interval": [
+        0.8041676533270187,
+        0.8169547714894625
+       ],
+       "false_alarms_per_s": 4.1,
+       "false_alarm_interval": [
+        3.8811216651591147,
+        4.328007253472252
+       ],
+       "detections_per_s": 25.5
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 20,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.3125,
+       "false_alarm_interval": [
+        0.1875,
+        0.48263090472929077
+       ],
+       "detections_per_s": 0.3125
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 207,
+       "false_alarms": 1049,
+       "misses": 11,
+       "recall": 0.9495412844036697,
+       "recall_interval": [
+        0.9209302325581395,
+        0.9766355140186916
+       ],
+       "false_alarms_per_s": 163.90625,
+       "false_alarm_interval": [
+        154.13633666676978,
+        174.1331053165621
+       ],
+       "detections_per_s": 196.25
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 420,
+       "false_alarms": 212,
+       "misses": 313,
+       "recall": 0.572987721691678,
+       "recall_interval": [
+        0.5407608695652174,
+        0.6046195652173914
+       ],
+       "false_alarms_per_s": 9.464285714285715,
+       "false_alarm_interval": [
+        8.233085893219192,
+        10.827669365408017
+       ],
+       "detections_per_s": 28.214285714285715
+      },
+      "recovery": {
+       "recordings": 64,
+       "settled": 64,
+       "median_s": 0.14000000000000012,
+       "longest_s": 0.14000000000000012,
+       "within_limit": 64
+      }
+     }
+    }
+   },
+   "no step|band-limited": {
+    "setting": {
+     "id": "c3",
+     "silence_start_s": 0.4,
+     "noise_step_s": null,
+     "noise_multiplier": null,
+     "rate_hz": 33,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 8446,
+       "false_alarms": 71,
+       "misses": 1,
+       "recall": 0.9998816147744761,
+       "recall_interval": [
+        0.9996447602131439,
+        1.0
+       ],
+       "false_alarms_per_s": 0.221875,
+       "false_alarm_interval": [
+        0.16875,
+        0.2798651222096894
+       ],
+       "detections_per_s": 26.615625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 16,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.25,
+       "false_alarm_interval": [
+        0.140625,
+        0.40598433746188994
+       ],
+       "detections_per_s": 0.25
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 8446,
+       "false_alarms": 30,
+       "misses": 1,
+       "recall": 0.9998816147744761,
+       "recall_interval": [
+        0.9996447602131439,
+        1.0
+       ],
+       "false_alarms_per_s": 0.09375,
+       "false_alarm_interval": [
+        0.059375,
+        0.13383395435877393
+       ],
+       "detections_per_s": 26.4875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 5,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.078125,
+       "false_alarm_interval": [
+        0.015625,
+        0.1823176887394167
+       ],
+       "detections_per_s": 0.078125
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 8446,
+       "false_alarms": 47,
+       "misses": 1,
+       "recall": 0.9998816147744761,
+       "recall_interval": [
+        0.9996447602131439,
+        1.0
+       ],
+       "false_alarms_per_s": 0.146875,
+       "false_alarm_interval": [
+        0.103125,
+        0.19531261356452181
+       ],
+       "detections_per_s": 26.540625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 20,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.3125,
+       "false_alarm_interval": [
+        0.1875,
+        0.48263090472929077
+       ],
+       "detections_per_s": 0.3125
+      }
+     }
+    }
+   },
+   "given|held": {
+    "setting": {
+     "id": "c3",
+     "silence_start_s": 0.4,
+     "noise_step_s": 3.26,
+     "noise_multiplier": 2.7,
+     "rate_hz": 33,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 8160,
+       "false_alarms": 36922,
+       "misses": 287,
+       "recall": 0.9660234402746537,
+       "recall_interval": [
+        0.9618754439971584,
+        0.970044991712053
+       ],
+       "false_alarms_per_s": 115.38125,
+       "false_alarm_interval": [
+        114.20730950361674,
+        116.56425112849256
+       ],
+       "detections_per_s": 140.88125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 20,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.3125,
+       "false_alarm_interval": [
+        0.1875,
+        0.48263090472929077
+       ],
+       "detections_per_s": 0.3125
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 204,
+       "false_alarms": 2125,
+       "misses": 14,
+       "recall": 0.9357798165137615,
+       "recall_interval": [
+        0.9052073727777659,
+        0.9638009049773756
+       ],
+       "false_alarms_per_s": 332.03125,
+       "false_alarm_interval": [
+        318.06265241589625,
+        346.4553942968716
+       ],
+       "detections_per_s": 363.90625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 683,
+       "false_alarms": 7427,
+       "misses": 50,
+       "recall": 0.931787175989086,
+       "recall_interval": [
+        0.9114441416893733,
+        0.9506172839506173
+       ],
+       "false_alarms_per_s": 331.5625,
+       "false_alarm_interval": [
+        324.0642569857669,
+        339.1904599170037
+       ],
+       "detections_per_s": 362.05357142857144
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 8169,
+       "false_alarms": 34061,
+       "misses": 278,
+       "recall": 0.9670889073043684,
+       "recall_interval": [
+        0.962590268734462,
+        0.971469160648751
+       ],
+       "false_alarms_per_s": 106.440625,
+       "false_alarm_interval": [
+        104.928125,
+        107.86882812500001
+       ],
+       "detections_per_s": 131.96875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 11,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.171875,
+       "false_alarm_interval": [
+        0.078125,
+        0.30753185177034303
+       ],
+       "detections_per_s": 0.171875
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 208,
+       "false_alarms": 1955,
+       "misses": 10,
+       "recall": 0.9541284403669725,
+       "recall_interval": [
+        0.9223744292237442,
+        0.9815668202764977
+       ],
+       "false_alarms_per_s": 305.46875,
+       "false_alarm_interval": [
+        292.0766329257999,
+        319.31655429355385
+       ],
+       "detections_per_s": 337.96875
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 685,
+       "false_alarms": 6879,
+       "misses": 48,
+       "recall": 0.9345156889495225,
+       "recall_interval": [
+        0.914748870643812,
+        0.9524456521739131
+       ],
+       "false_alarms_per_s": 307.0982142857143,
+       "false_alarm_interval": [
+        299.88349636568194,
+        314.44266887490534
+       ],
+       "detections_per_s": 337.67857142857144
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6566,
+       "false_alarms": 1430,
+       "misses": 1881,
+       "recall": 0.7773173907896295,
+       "recall_interval": [
+        0.7700047348484849,
+        0.7848011363636364
+       ],
+       "false_alarms_per_s": 4.46875,
+       "false_alarm_interval": [
+        4.240109206385083,
+        4.706516176856476
+       ],
+       "detections_per_s": 24.9875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 17,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.265625,
+       "false_alarm_interval": [
+        0.15473635108761316,
+        0.42529135649854066
+       ],
+       "detections_per_s": 0.265625
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 210,
+       "false_alarms": 1141,
+       "misses": 8,
+       "recall": 0.963302752293578,
+       "recall_interval": [
+        0.9383259911894273,
+        0.9861111111111112
+       ],
+       "false_alarms_per_s": 178.28125,
+       "false_alarm_interval": [
+        168.08549443451233,
+        188.9337546656809
+       ],
+       "detections_per_s": 211.09375
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 362,
+       "false_alarms": 233,
+       "misses": 371,
+       "recall": 0.49386084583901774,
+       "recall_interval": [
+        0.4597544338335607,
+        0.5281980742778541
+       ],
+       "false_alarms_per_s": 10.401785714285715,
+       "false_alarm_interval": [
+        9.10895376428449,
+        11.826665777744514
+       ],
+       "detections_per_s": 26.5625
+      },
+      "recovery": {
+       "recordings": 64,
+       "settled": 64,
+       "median_s": 0.14000000000000012,
+       "longest_s": 0.14000000000000012,
+       "within_limit": 64
+      }
+     }
+    }
+   }
+  },
+  "c4": {
+   "given|band-limited": {
+    "setting": {
+     "id": "c4",
+     "silence_start_s": 3.4,
+     "noise_step_s": 2.14,
+     "noise_multiplier": 0.6,
+     "rate_hz": 24,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6139,
+       "false_alarms": 32,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.1,
+       "false_alarm_interval": [
+        0.0625,
+        0.14375
+       ],
+       "detections_per_s": 19.284375
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.05763874147053025
+       ],
+       "detections_per_s": 0.0
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 170,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.5763874147053024
+       ],
+       "detections_per_s": 26.5625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 517,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.1646821184872293
+       ],
+       "detections_per_s": 23.080357142857146
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6139,
+       "false_alarms": 23,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.071875,
+       "false_alarm_interval": [
+        0.04375,
+        0.10784779029635323
+       ],
+       "detections_per_s": 19.25625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.05763874147053025
+       ],
+       "detections_per_s": 0.0
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 170,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.5763874147053024
+       ],
+       "detections_per_s": 26.5625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 517,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.1646821184872293
+       ],
+       "detections_per_s": 23.080357142857146
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6139,
+       "false_alarms": 56,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.175,
+       "false_alarm_interval": [
+        0.125,
+        0.228125
+       ],
+       "detections_per_s": 19.359375
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 18,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.28125,
+       "false_alarm_interval": [
+        0.15625,
+        0.4444962541801248
+       ],
+       "detections_per_s": 0.28125
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 170,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.5763874147053024
+       ],
+       "detections_per_s": 26.5625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 517,
+       "false_alarms": 1,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.044642857142857144,
+       "false_alarm_interval": [
+        0.0,
+        0.2487340799526294
+       ],
+       "detections_per_s": 23.125
+      },
+      "recovery": {
+       "recordings": 64,
+       "settled": 64,
+       "median_s": 0.1599999999999997,
+       "longest_s": 0.1599999999999997,
+       "within_limit": 64
+      }
+     }
+    }
+   },
+   "no step|band-limited": {
+    "setting": {
+     "id": "c4",
+     "silence_start_s": 3.4,
+     "noise_step_s": null,
+     "noise_multiplier": null,
+     "rate_hz": 24,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6138,
+       "false_alarms": 76,
+       "misses": 1,
+       "recall": 0.9998371070206874,
+       "recall_interval": [
+        0.9995107632093934,
+        1.0
+       ],
+       "false_alarms_per_s": 0.2375,
+       "false_alarm_interval": [
+        0.178125,
+        0.29726666551041125
+       ],
+       "detections_per_s": 19.41875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 14,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.21875,
+       "false_alarm_interval": [
+        0.11959266056719672,
+        0.3670253300286808
+       ],
+       "detections_per_s": 0.21875
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6138,
+       "false_alarms": 51,
+       "misses": 1,
+       "recall": 0.9998371070206874,
+       "recall_interval": [
+        0.9995107632093934,
+        1.0
+       ],
+       "false_alarms_per_s": 0.159375,
+       "false_alarm_interval": [
+        0.1125,
+        0.20954869180188695
+       ],
+       "detections_per_s": 19.340625
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 7,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.109375,
+       "false_alarm_interval": [
+        0.04397442267999789,
+        0.22535430252659963
+       ],
+       "detections_per_s": 0.109375
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6138,
+       "false_alarms": 53,
+       "misses": 1,
+       "recall": 0.9998371070206874,
+       "recall_interval": [
+        0.9995107632093934,
+        1.0
+       ],
+       "false_alarms_per_s": 0.165625,
+       "false_alarm_interval": [
+        0.11875,
+        0.2166415779037633
+       ],
+       "detections_per_s": 19.346875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 16,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.25,
+       "false_alarm_interval": [
+        0.14289660083814995,
+        0.40598433746188994
+       ],
+       "detections_per_s": 0.25
+      }
+     }
+    }
+   },
+   "given|held": {
+    "setting": {
+     "id": "c4",
+     "silence_start_s": 3.4,
+     "noise_step_s": 2.14,
+     "noise_multiplier": 0.6,
+     "rate_hz": 24,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6139,
+       "false_alarms": 38,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.11875,
+       "false_alarm_interval": [
+        0.0840345676412391,
+        0.16299365287268633
+       ],
+       "detections_per_s": 19.303125
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.05763874147053025
+       ],
+       "detections_per_s": 0.0
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 170,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.5763874147053024
+       ],
+       "detections_per_s": 26.5625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 517,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.1646821184872293
+       ],
+       "detections_per_s": 23.080357142857146
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6139,
+       "false_alarms": 27,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.084375,
+       "false_alarm_interval": [
+        0.053125,
+        0.12276119514113149
+       ],
+       "detections_per_s": 19.26875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.05763874147053025
+       ],
+       "detections_per_s": 0.0
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 170,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.5763874147053024
+       ],
+       "detections_per_s": 26.5625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 517,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.1646821184872293
+       ],
+       "detections_per_s": 23.080357142857146
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 6139,
+       "false_alarms": 53,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.165625,
+       "false_alarm_interval": [
+        0.12406449041361738,
+        0.2166415779037633
+       ],
+       "detections_per_s": 19.35
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 15,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.234375,
+       "false_alarm_interval": [
+        0.1311779083247399,
+        0.38656591986696637
+       ],
+       "detections_per_s": 0.234375
+      },
+      "step, first 100 ms": {
+       "seconds": 0.1,
+       "true_detections": 170,
+       "false_alarms": 0,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.5763874147053024
+       ],
+       "detections_per_s": 26.5625
+      },
+      "step, 100-450 ms": {
+       "seconds": 0.35,
+       "true_detections": 517,
+       "false_alarms": 2,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.08928571428571429,
+       "false_alarm_interval": [
+        0.0,
+        0.32253069945196255
+       ],
+       "detections_per_s": 23.169642857142858
+      },
+      "recovery": {
+       "recordings": 64,
+       "settled": 64,
+       "median_s": 0.1599999999999997,
+       "longest_s": 0.1599999999999997,
+       "within_limit": 64
+      }
+     }
+    }
+   }
+  },
+  "c5": {
+   "given|band-limited": {
+    "setting": {
+     "id": "c5",
+     "silence_start_s": 1.6,
+     "noise_step_s": null,
+     "noise_multiplier": null,
+     "rate_hz": 8,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 2044,
+       "false_alarms": 79,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.246875,
+       "false_alarm_interval": [
+        0.190625,
+        0.30767990988961164
+       ],
+       "detections_per_s": 6.634375
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 12,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.1875,
+       "false_alarm_interval": [
+        0.09375,
+        0.3275247663777649
+       ],
+       "detections_per_s": 0.1875
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 2044,
+       "false_alarms": 64,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.2,
+       "false_alarm_interval": [
+        0.15,
+        0.2553955350277655
+       ],
+       "detections_per_s": 6.5875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 15,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.234375,
+       "false_alarm_interval": [
+        0.125,
+        0.38656591986696637
+       ],
+       "detections_per_s": 0.234375
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 2044,
+       "false_alarms": 74,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.23125,
+       "false_alarm_interval": [
+        0.171875,
+        0.296875
+       ],
+       "detections_per_s": 6.61875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 15,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.234375,
+       "false_alarm_interval": [
+        0.109375,
+        0.38656591986696637
+       ],
+       "detections_per_s": 0.234375
+      }
+     }
+    }
+   },
+   "given|held": {
+    "setting": {
+     "id": "c5",
+     "silence_start_s": 1.6,
+     "noise_step_s": null,
+     "noise_multiplier": null,
+     "rate_hz": 8,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 2044,
+       "false_alarms": 84,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.2625,
+       "false_alarm_interval": [
+        0.20938028043682172,
+        0.3249928617808991
+       ],
+       "detections_per_s": 6.65
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 16,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.25,
+       "false_alarm_interval": [
+        0.140625,
+        0.40598433746188994
+       ],
+       "detections_per_s": 0.25
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 2044,
+       "false_alarms": 74,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.23125,
+       "false_alarm_interval": [
+        0.17804687500000008,
+        0.29031319844342685
+       ],
+       "detections_per_s": 6.61875
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 15,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.234375,
+       "false_alarm_interval": [
+        0.125,
+        0.38656591986696637
+       ],
+       "detections_per_s": 0.234375
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 2044,
+       "false_alarms": 82,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.25625,
+       "false_alarm_interval": [
+        0.20380322958719957,
+        0.31807381605021295
+       ],
+       "detections_per_s": 6.64375
+      },
+      "silent": {
+       "seconds": 1.0,
+       "true_detections": 0,
+       "false_alarms": 16,
+       "misses": 0,
+       "recall": null,
+       "recall_interval": [
+        null,
+        null
+       ],
+       "false_alarms_per_s": 0.25,
+       "false_alarm_interval": [
+        0.140625,
+        0.40598433746188994
+       ],
+       "detections_per_s": 0.25
+      }
+     }
+    }
+   }
+  },
+  "c6": {
+   "given|band-limited": {
+    "setting": {
+     "id": "c6",
+     "silence_start_s": null,
+     "noise_step_s": null,
+     "noise_multiplier": null,
+     "rate_hz": 17,
+     "resistance": "fall"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 4214,
+       "false_alarms": 0,
+       "misses": 1226,
+       "recall": 0.7746323529411765,
+       "recall_interval": [
+        0.7663602941176471,
+        0.7830882352941176
+       ],
+       "false_alarms_per_s": 0.0,
+       "false_alarm_interval": [
+        0.0,
+        0.01152774829410605
+       ],
+       "detections_per_s": 13.16875
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 5335,
+       "false_alarms": 1316,
+       "misses": 105,
+       "recall": 0.9806985294117647,
+       "recall_interval": [
+        0.9790441176470588,
+        0.9823529411764705
+       ],
+       "false_alarms_per_s": 4.1125,
+       "false_alarm_interval": [
+        3.83125,
+        4.403125
+       ],
+       "detections_per_s": 20.784375
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 5338,
+       "false_alarms": 59,
+       "misses": 102,
+       "recall": 0.98125,
+       "recall_interval": [
+        0.9795955882352941,
+        0.9829044117647059
+       ],
+       "false_alarms_per_s": 0.184375,
+       "false_alarm_interval": [
+        0.14035479258967032,
+        0.23783031675804928
+       ],
+       "detections_per_s": 16.865625
+      }
+     }
+    }
+   },
+   "given|held": {
+    "setting": {
+     "id": "c6",
+     "silence_start_s": null,
+     "noise_step_s": null,
+     "noise_multiplier": null,
+     "rate_hz": 17,
+     "resistance": "fall"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 3841,
+       "false_alarms": 2,
+       "misses": 1599,
+       "recall": 0.7060661764705882,
+       "recall_interval": [
+        0.6985294117647058,
+        0.7137867647058823
+       ],
+       "false_alarms_per_s": 0.00625,
+       "false_alarm_interval": [
+        0.0,
+        0.02257714896163738
+       ],
+       "detections_per_s": 12.009375
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 5321,
+       "false_alarms": 1646,
+       "misses": 119,
+       "recall": 0.978125,
+       "recall_interval": [
+        0.9762867647058824,
+        0.9799632352941177
+       ],
+       "false_alarms_per_s": 5.14375,
+       "false_alarm_interval": [
+        4.8375,
+        5.45
+       ],
+       "detections_per_s": 21.771875
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 5331,
+       "false_alarms": 70,
+       "misses": 109,
+       "recall": 0.9799632352941177,
+       "recall_interval": [
+        0.9786764705882353,
+        0.9814338235294118
+       ],
+       "false_alarms_per_s": 0.21875,
+       "false_alarm_interval": [
+        0.17052635658732557,
+        0.2763774651001218
+       ],
+       "detections_per_s": 16.878125
+      }
+     }
+    }
+   }
+  },
+  "r1": {
+   "given|band-limited": {
+    "setting": {
+     "id": "r1",
+     "rate_before_hz": 31,
+     "rate_after_hz": 18,
+     "change_time_s": 2.36,
+     "noise_step_s": null,
+     "silence_start_s": null,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 7712,
+       "false_alarms": 77,
+       "misses": 1,
+       "recall": 0.9998703487618307,
+       "recall_interval": [
+        0.9996108444675055,
+        1.0
+       ],
+       "false_alarms_per_s": 0.240625,
+       "false_alarm_interval": [
+        0.184375,
+        0.3007399640628837
+       ],
+       "detections_per_s": 24.340625
+      },
+      "before change": {
+       "seconds": 2.36,
+       "true_detections": 4671,
+       "false_alarms": 36,
+       "misses": 1,
+       "recall": 0.9997859589041096,
+       "recall_interval": [
+        0.9993578767123288,
+        1.0
+       ],
+       "false_alarms_per_s": 0.23834745762711865,
+       "false_alarm_interval": [
+        0.15227754237288135,
+        0.3310381355932204
+       ],
+       "detections_per_s": 31.163930084745765
+      },
+      "after change": {
+       "seconds": 2.64,
+       "true_detections": 3041,
+       "false_alarms": 41,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.24266098484848483,
+       "false_alarm_interval": [
+        0.17413771228962618,
+        0.3291970263123514
+       ],
+       "detections_per_s": 18.241003787878785
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 7712,
+       "false_alarms": 38,
+       "misses": 1,
+       "recall": 0.9998703487618307,
+       "recall_interval": [
+        0.9996108444675055,
+        1.0
+       ],
+       "false_alarms_per_s": 0.11875,
+       "false_alarm_interval": [
+        0.078125,
+        0.16299365287268633
+       ],
+       "detections_per_s": 24.21875
+      },
+      "before change": {
+       "seconds": 2.36,
+       "true_detections": 4671,
+       "false_alarms": 20,
+       "misses": 1,
+       "recall": 0.9997859589041096,
+       "recall_interval": [
+        0.9993578767123288,
+        1.0
+       ],
+       "false_alarms_per_s": 0.13241525423728814,
+       "false_alarm_interval": [
+        0.07282838983050847,
+        0.20450462064800456
+       ],
+       "detections_per_s": 31.057997881355934
+      },
+      "after change": {
+       "seconds": 2.64,
+       "true_detections": 3041,
+       "false_alarms": 18,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.1065340909090909,
+       "false_alarm_interval": [
+        0.05918560606060606,
+        0.16836979325004725
+       ],
+       "detections_per_s": 18.104876893939394
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 7712,
+       "false_alarms": 44,
+       "misses": 1,
+       "recall": 0.9998703487618307,
+       "recall_interval": [
+        0.9996108444675055,
+        1.0
+       ],
+       "false_alarms_per_s": 0.1375,
+       "false_alarm_interval": [
+        0.09375,
+        0.18458733212596165
+       ],
+       "detections_per_s": 24.2375
+      },
+      "before change": {
+       "seconds": 2.36,
+       "true_detections": 4671,
+       "false_alarms": 18,
+       "misses": 1,
+       "recall": 0.9997859589041096,
+       "recall_interval": [
+        0.9993578767123288,
+        1.0
+       ],
+       "false_alarms_per_s": 0.11917372881355932,
+       "false_alarm_interval": [
+        0.05958686440677966,
+        0.18834587041530712
+       ],
+       "detections_per_s": 31.044756355932204
+      },
+      "after change": {
+       "seconds": 2.64,
+       "true_detections": 3041,
+       "false_alarms": 26,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.15388257575757575,
+       "false_alarm_interval": [
+        0.0946969696969697,
+        0.22547362738591983
+       ],
+       "detections_per_s": 18.15222537878788
+      }
+     }
+    }
+   },
+   "given|held": {
+    "setting": {
+     "id": "r1",
+     "rate_before_hz": 31,
+     "rate_after_hz": 18,
+     "change_time_s": 2.36,
+     "noise_step_s": null,
+     "silence_start_s": null,
+     "resistance": "low"
+    },
+    "detectors": {
+     "fixed": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 7712,
+       "false_alarms": 78,
+       "misses": 1,
+       "recall": 0.9998703487618307,
+       "recall_interval": [
+        0.9996108444675055,
+        1.0
+       ],
+       "false_alarms_per_s": 0.24375,
+       "false_alarm_interval": [
+        0.19267426001569474,
+        0.3042110314089677
+       ],
+       "detections_per_s": 24.34375
+      },
+      "before change": {
+       "seconds": 2.36,
+       "true_detections": 4672,
+       "false_alarms": 37,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.24496822033898305,
+       "false_alarm_interval": [
+        0.1721398305084746,
+        0.33765642307952076
+       ],
+       "detections_per_s": 31.177171610169495
+      },
+      "after change": {
+       "seconds": 2.64,
+       "true_detections": 3040,
+       "false_alarms": 41,
+       "misses": 1,
+       "recall": 0.9996711608023676,
+       "recall_interval": [
+        0.9990121830754034,
+        1.0
+       ],
+       "false_alarms_per_s": 0.24266098484848483,
+       "false_alarm_interval": [
+        0.16571969696969696,
+        0.3291970263123514
+       ],
+       "detections_per_s": 18.235085227272727
+      }
+     },
+     "frozen": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 7713,
+       "false_alarms": 51,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.159375,
+       "false_alarm_interval": [
+        0.11866515574466016,
+        0.20954869180188695
+       ],
+       "detections_per_s": 24.2625
+      },
+      "before change": {
+       "seconds": 2.36,
+       "true_detections": 4672,
+       "false_alarms": 25,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.1655190677966102,
+       "false_alarm_interval": [
+        0.10593220338983052,
+        0.24433879566691186
+       ],
+       "detections_per_s": 31.09772245762712
+      },
+      "after change": {
+       "seconds": 2.64,
+       "true_detections": 3041,
+       "false_alarms": 26,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.15388257575757575,
+       "false_alarm_interval": [
+        0.0946969696969697,
+        0.22547362738591983
+       ],
+       "detections_per_s": 18.15222537878788
+      }
+     },
+     "adaptive": {
+      "recording": {
+       "seconds": 5.0,
+       "true_detections": 7713,
+       "false_alarms": 54,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.16875,
+       "false_alarm_interval": [
+        0.125,
+        0.2201821449803462
+       ],
+       "detections_per_s": 24.271875
+      },
+      "before change": {
+       "seconds": 2.36,
+       "true_detections": 4672,
+       "false_alarms": 20,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.13241525423728814,
+       "false_alarm_interval": [
+        0.07944915254237289,
+        0.20450462064800456
+       ],
+       "detections_per_s": 31.0646186440678
+      },
+      "after change": {
+       "seconds": 2.64,
+       "true_detections": 3041,
+       "false_alarms": 34,
+       "misses": 0,
+       "recall": 1.0,
+       "recall_interval": [
+        1.0,
+        1.0
+       ],
+       "false_alarms_per_s": 0.2012310606060606,
+       "false_alarm_interval": [
+        0.13020833333333331,
+        0.28120023730588944
+       ],
+       "detections_per_s": 18.199573863636363
+      }
+     }
+    }
+   }
+  }
+ },
+ "rate_change": {
+  "fixed": {
+   "true_ratio": 0.5806451612903226,
+   "apparent_ratio": 0.5853242430680288,
+   "interval": [
+    0.5819806988205224,
+    0.5887289239779661
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  "frozen": {
+   "true_ratio": 0.5806451612903226,
+   "apparent_ratio": 0.5829376691666182,
+   "interval": [
+    0.5801460900565759,
+    0.5857369777037367
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  },
+  "adaptive": {
+   "true_ratio": 0.5806451612903226,
+   "apparent_ratio": 0.5847114781855663,
+   "interval": [
+    0.5817730976073167,
+    0.587756698156387
+   ],
+   "verdict": "right",
+   "recordings_with_wrong_sign": 0
+  }
+ },
+ "predictions": [
+  {
+   "condition": "c1",
+   "prediction": "step raises silent false alarms",
+   "value": 18.171875,
+   "interval": [
+    17.484375,
+    18.84375
+   ],
+   "holds": true
+  },
+  {
+   "condition": "c1",
+   "prediction": "silent false alarms exceed the budget",
+   "value": 18.46875,
+   "interval": [
+    17.43075140267981,
+    19.552415643987366
+   ],
+   "holds": true
+  },
+  {
+   "condition": "c1",
+   "prediction": "five-second average stays within the budget",
+   "value": 3.840625,
+   "interval": [
+    3.6288792368276495,
+    4.0615024671259805
+   ],
+   "holds": false
+  },
+  {
+   "condition": "c1",
+   "prediction": "control no step: silent false alarms within the budget",
+   "value": 0.296875,
+   "interval": [
+    0.15625,
+    0.463607087056025
+   ],
+   "holds": true
+  },
+  {
+   "condition": "c1",
+   "prediction": "control silent later: silent false alarms within the budget",
+   "value": 0.25,
+   "interval": [
+    0.125,
+    0.40598433746188994
+   ],
+   "holds": true
+  },
+  {
+   "condition": "c1",
+   "prediction": "adaptive scale settles within 0.2 s in every recording",
+   "value": 0.28,
+   "interval": null,
+   "holds": false
+  },
+  {
+   "condition": "c2",
+   "prediction": "control no step: silent false alarms within the budget",
+   "value": 0.265625,
+   "interval": [
+    0.15473635108761316,
+    0.42529135649854066
+   ],
+   "holds": true
+  },
+  {
+   "condition": "c2",
+   "prediction": "adaptive scale settles within 0.2 s in every recording",
+   "value": 0.1200000000000001,
+   "interval": null,
+   "holds": true
+  },
+  {
+   "condition": "c3",
+   "prediction": "control no step: silent false alarms within the budget",
+   "value": 0.3125,
+   "interval": [
+    0.1875,
+    0.48263090472929077
+   ],
+   "holds": true
+  },
+  {
+   "condition": "c3",
+   "prediction": "adaptive scale settles within 0.2 s in every recording",
+   "value": 0.14000000000000012,
+   "interval": null,
+   "holds": true
+  },
+  {
+   "condition": "c4",
+   "prediction": "control no step: silent false alarms within the budget",
+   "value": 0.25,
+   "interval": [
+    0.14289660083814995,
+    0.40598433746188994
+   ],
+   "holds": true
+  },
+  {
+   "condition": "c4",
+   "prediction": "adaptive scale settles within 0.2 s in every recording",
+   "value": 0.1599999999999997,
+   "interval": null,
+   "holds": true
+  },
+  {
+   "condition": "r1",
+   "prediction": "adaptive reads the direction of the rate change",
+   "value": 0.5847114781855663,
+   "interval": [
+    0.5817730976073167,
+    0.587756698156387
+   ],
+   "holds": true
+  }
+ ],
+ "checks": {
+  "stream_compared": 72,
+  "stream_different": 0,
+  "stream_late": 0,
+  "causal_comparisons": 360,
+  "causal_changed": 0,
+  "peeking_comparisons": 120,
+  "peeking_changed": 15,
+  "nonfinite_samples": 0,
+  "conservation_broken": 0,
+  "matcher_disagreements": 0,
+  "silent_signal_samples": 0,
+  "shortest_interval_samples": 38,
+  "intervals_of_38_samples": 742
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "note": "Added after an independent check. Fourth second, 48 recordings, k = 4.25, calibrated at 40 kΩ.",
+ "cases": [
+  {
+   "kind": "rise",
+   "capacitance_pF": 1000,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 143,
+    "false_alarms": 0
+   },
+   "adaptive": {
+    "misses": 0,
+    "false_alarms": 4
+   }
+  },
+  {
+   "kind": "rise",
+   "capacitance_pF": 500,
+   "start_uV": 8.799936883624255,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 9,
+    "false_alarms": 0
+   },
+   "adaptive": {
+    "misses": 0,
+    "false_alarms": 5
+   }
+  },
+  {
+   "kind": "rise",
+   "capacitance_pF": 200,
+   "start_uV": 9.76076081638407,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 0,
+    "false_alarms": 0
+   },
+   "adaptive": {
+    "misses": 0,
+    "false_alarms": 9
+   }
+  },
+  {
+   "kind": "rise",
+   "capacitance_pF": 100,
+   "start_uV": 9.814562742133806,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 0,
+    "false_alarms": 0
+   },
+   "adaptive": {
+    "misses": 0,
+    "false_alarms": 10
+   }
+  },
+  {
+   "kind": "rise",
+   "pulse_sd_ms": 0.08,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 942,
+    "false_alarms": 0
+   },
+   "adaptive": {
+    "misses": 69,
+    "false_alarms": 8
+   }
+  },
+  {
+   "kind": "rise",
+   "pulse_sd_ms": 0.12,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 633,
+    "false_alarms": 0
+   },
+   "adaptive": {
+    "misses": 0,
+    "false_alarms": 4
+   }
+  },
+  {
+   "kind": "rise",
+   "pulse_sd_ms": 0.16,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 143,
+    "false_alarms": 0
+   },
+   "adaptive": {
+    "misses": 0,
+    "false_alarms": 4
+   }
+  },
+  {
+   "kind": "rise",
+   "pulse_sd_ms": 0.24,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 0,
+    "false_alarms": 0
+   },
+   "adaptive": {
+    "misses": 0,
+    "false_alarms": 3
+   }
+  },
+  {
+   "kind": "low",
+   "wave_uV": 0,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 0,
+    "false_alarms": 14
+   },
+   "adaptive": {
+    "misses": 0,
+    "false_alarms": 10
+   }
+  },
+  {
+   "kind": "low",
+   "wave_uV": 10,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 3,
+    "false_alarms": 401
+   },
+   "adaptive": {
+    "misses": 7,
+    "false_alarms": 0
+   }
+  },
+  {
+   "kind": "low",
+   "wave_uV": 15,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 6,
+    "false_alarms": 1944
+   },
+   "adaptive": {
+    "misses": 461,
+    "false_alarms": 0
+   }
+  },
+  {
+   "kind": "low",
+   "wave_uV": 20,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 10,
+    "false_alarms": 4706
+   },
+   "adaptive": {
+    "misses": 725,
+    "false_alarms": 0
+   }
+  },
+  {
+   "kind": "low",
+   "wave_uV": 30,
+   "start_uV": 7.301618139448024,
+   "true_spikes": 960,
+   "seconds": 48,
+   "fixed": {
+    "misses": 49,
+    "false_alarms": 8725
+   },
+   "adaptive": {
+    "misses": 936,
+    "false_alarms": 0
+   }
+  }
+ ],
+ "recall_at_one_false_alarm_per_s": {
+  "rise": {
+   "whole": {
+    "fixed": 0.9997395833333333,
+    "adaptive_from_low": 1.0,
+    "adaptive_from_high": 0.9997395833333333
+   },
+   "2-4 s": {
+    "fixed": 0.9998123123123123,
+    "adaptive_from_low": 1.0,
+    "adaptive_from_high": 1.0
+   }
+  },
+  "curve": {
+   "whole": {
+    "fixed": 0.9369624147173489,
+    "adaptive_from_low": 0.9997395833333333,
+    "adaptive_from_high": 0.9996975806451613
+   },
+   "2-4 s": {
+    "fixed": 1.0,
+    "adaptive_from_low": 1.0,
+    "adaptive_from_high": 1.0
+   }
+  },
+  "fall": {
+   "whole": {
+    "fixed": 1.0,
+    "adaptive_from_low": 0.989942354368932,
+    "adaptive_from_high": 1.0
+   },
+   "2-4 s": {
+    "fixed": 1.0,
+    "adaptive_from_low": 1.0,
+    "adaptive_from_high": 1.0
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "project": "P083",
+  "revision": "development",
+  "scenario_id": "reference-rc",
+  "input_class": "simulated",
+  "provenance": "analytic series Rs + parallel Rp,C",
+  "seed": null,
+  "units": {
+    "frequency_hz": "Hz",
+    "z_real_ohm": "ohm",
+    "z_imag_ohm": "ohm"
+  },
+  "parameters": {
+    "support_hz": [
+      300,
+      6000
+    ],
+    "rs_ohm": 10000.0,
+    "rp_ohm": 1000000.0,
+    "c_f": 1e-09,
+    "load_r_ohm": 10000000.0,
+    "load_c_f": 1e-10
+  },
+  "filter": "exp(+i\u03c9t), unloaded electrode, no filter",
+  "sha256": {
+    "impedance.csv": "c964bdd39a68f5170f0f51511c1cba10b906a81a52fb0658a6005a6f012d01df"
+  }
+}

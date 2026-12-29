@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "project": "P086",
+  "revision": "development",
+  "scenario_id": "sealed",
+  "input_class": "simulated",
+  "provenance": "source waveform, unchanged",
+  "seed": null,
+  "units": {
+    "time_s": "s",
+    "duration_s": "s",
+    "recall": "1",
+    "fp_per_s": "Hz",
+    "tp": "1",
+    "fp": "1",
+    "fn": "1"
+  },
+  "parameters": {
+    "threshold_v": -1e-06,
+    "refractory_s": 0.0015,
+    "match_s": 0.001,
+    "sampling_rate_hz": 25000,
+    "matcher": "chronological one-to-one inclusive"
+  },
+  "filter": "no added filtering",
+  "sha256": {
+    "detections.csv": "8e9fe5cec4370f7d048be32785e405d1381ec6046710728ff94d2822b2edebda",
+    "metrics.csv": "137c64b066f0472f9a9cdedf2d5c73fddba2e3ca8384cdd2c8d2c60094d05316"
+  }
+}

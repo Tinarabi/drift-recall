@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Missed or false?</title>
+<style>
+:root{--bg:#fff;--ink:#17283f;--soft:#5b6775;--line:#d5dce3;--a:#145e8d;--b:#b04318;--wave:#a9b3bd;--quiet:#f6eeda}
+@media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#e6ebf1;--soft:#a3afbc;--line:#33404e;--a:#7fb8e6;--b:#f09a76;--wave:#54616e;--quiet:#2b2719}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui;color:var(--ink);background:var(--bg);margin:0 auto;max-width:1080px;padding:20px 16px 40px}
+h1{line-height:1.2;margin:.3em 0}h2{font-size:1.15rem;margin:1.5em 0 .3em}p{max-width:72ch}.soft{color:var(--soft);font-size:.92rem}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}label{font-size:.92rem}.wide{flex:1 1 240px}
+select,button{display:block;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;padding:.35em .5em;max-width:100%}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}input{width:100%;display:block;accent-color:var(--a);margin:.5em 0}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--soft);font-size:13px}svg .ink{fill:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:.25em .4em;text-align:right;border-bottom:1px solid var(--line);font-size:.95rem}td:first-child,th:first-child{text-align:left;padding-left:0}caption{text-align:left;font-weight:600}
+.a{color:var(--a);font-weight:600}.b{color:var(--b);font-weight:600}a{color:var(--a)}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}table+table{margin-top:1.2em}}
+</style></head><body>
+<h1>Missed or false?</h1>
+<p>A detector reports how many spikes it found. It cannot say how many it missed or invented. Here the true spikes are known, because the recording is simulated.</p>
+<form id="form">
+<label>What changes<select id="name">
+<option value="rise">Resistance rises steadily</option><option value="curve">Resistance jumps near 2 s</option><option value="fall">Resistance falls steadily</option>
+<option value="high">High resistance throughout</option><option value="steady">Nothing</option><option value="double">Firing doubles at 2 s</option>
+<option value="rise and double">Resistance rises, firing doubles</option><option value="fall and halve">Resistance falls, firing halves</option>
+<option value="louder">Background jumps at 2.55 s</option><option value="swell">Background swells and fades</option><option value="electrode">Electrode circuit, series part rises</option></select></label>
+<label>Time window<select id="win"><option value="0">0–0.1 s, warm-up</option><option value="1">0.1–1 s</option><option value="2">1–2 s</option><option value="3">2–3 s</option><option value="4">3–4 s</option><option value="5">4–5 s, silent</option></select></label>
+<label>Calibrated at<select id="cal"><option value="0">low resistance</option><option value="1">high resistance</option></select></label>
+<label class="wide" for="k">Threshold, <output id="ko"></output> × noise<input id="k" type="range" min="0" max="16" step="1"></label>
+<button type="reset">Reset</button><button type="button" id="save">Save values</button>
+</form>
+<h2 id="t1"></h2>
+<div id="wave"></div>
+<p class="soft"><span class="a">Fixed, solid line</span> · <span class="b">Adaptive, dashed line</span> · ● true detection · ▲ false alarm · × missed spike. The grey band spans the lowest and highest voltage in each millisecond. The adaptive line uses only the 100 ms before each step.</p>
+<div id="over"></div>
+<p id="say" aria-live="polite"></p>
+<p class="soft" id="picked" hidden>This recording was picked because its count from 3 to 4 s is misleading. It is the only such second for the adaptive detector in 144 with this background.</p>
+<div class="two"><table><caption id="c1"></caption><thead><tr><th></th><th class="a">Fixed</th><th class="b">Adaptive</th></tr></thead><tbody id="one"></tbody></table>
+<table><caption id="c2"></caption><thead><tr><th></th><th class="a">Fixed</th><th class="b">Adaptive</th></tr></thead><tbody id="all"></tbody></table></div>
+<div class="two"><section><h2>Errors in every window</h2><div id="bars"></div></section><section><h2 id="t2"></h2><div id="curve"></div></section></div>
+<p class="soft">The single recording is detected and scored in this page. Totals over all recordings are precomputed at 17 thresholds. Except for the electrode circuit, the input is 1 nF. With 200 pF or less the fixed detector misses nothing while resistance rises. A slow wave under the spikes defeats the adaptive detector and is not shown here. Everything is simulated. No tissue recording was used. Each input sample is held for 40 µs. With a band-limited input and new calibration, the fixed detector misses 915 instead of 1224 of 1920 after the jump and 60 instead of 143 of 960 from 3 to 4 s of the rise, mostly because its noise scale is 4.4% lower. <a href="../README.md">About this experiment</a> · <a href="../DESIGN.md">Protocol</a> · <a href="../index.html">First replay</a></p>
+<script>
+const D=/*DATA*/null,$=i=>document.getElementById(i),FS=25000,RULE=['fixed','adaptive'],COL=['var(--a)','var(--b)'],DASH=['','stroke-dasharray="7 4"'];
+for(const c of Object.values(D.conditions)){let s=0;c.at=c.at.map(d=>s+=d)}
+const level=(c,r,cal,k,b)=>k*(r?c.scale[cal][b]:c.start[cal]);
+function detect(c,r,cal,k){let last=-FS,out=[];c.at.forEach((j,i)=>{if(c.depth[i]>=level(c,r,cal,k,Math.floor(j/2500))&&j-last>=37.5){out.push(j);last=j}});return out}
+function score(pred,truth){let j=0;const hit=[],extra=[],found=new Set();for(const p of pred){while(j<truth.length&&p-truth[j]>25)j++;if(j<truth.length&&truth[j]-p<=25){hit.push([p,truth[j]]);found.add(j++)}else extra.push(p)}return{hit,extra,missed:truth.filter((_,i)=>!found.has(i))}}
+const sum=(tp,fa,fn,s)=>({true_spikes:tp+fn,true_detections:tp,misses:fn,false_alarms:fa,seconds:s,recall:tp+fn?tp/(tp+fn):null,false_alarms_per_s:fa/s,detections_per_s:(tp+fa)/s});
+const f=(v,d=2)=>v.toFixed(d),W=w=>D.windows[w],name=w=>W(w)[0]+'–'+W(w)[1]+' s';
+function frame(w,h,X,Y,xt,yt,xl,yl,L,R,B,T){let s='';for(const[v,t]of yt)s+=`<path d="M${L} ${Y(v)}H${w-R}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${t}</text>`;
+ for(const[v,t]of xt)s+=`<text x="${X(v)}" y="${h-B+17}" text-anchor="middle">${t}</text>`;return s+`<text x="${w-R}" y="${h-3}" text-anchor="end">${xl}</text><text x="0" y="12">${yl}</text>`}
+const open=(w,h,l)=>`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${l}">`;
+const mark=(x,y,t,c)=>t==='hit'?`<circle cx="${x}" cy="${y}" r="4.5" fill="${c}"/>`:t==='extra'?`<path d="M${x} ${y-8}l7 13h-14z" fill="${c}" stroke="var(--ink)"/>`:`<path d="M${x-5} ${y-5}l10 10m0-10l-10 10" stroke="var(--ink)" stroke-width="2"/>`;
+let state;
+function update(){
+ const c=D.conditions[$('name').value],w=+$('win').value,cal=+$('cal').value,ki=+$('k').value,k=D.k[ki],[t0,t1]=W(w),sec=t1-t0,inside=j=>j>=t0*FS&&j<t1*FS;
+ $('ko').textContent=f(k);$('k').setAttribute('aria-valuetext',f(k)+' times the noise scale');
+ const S=[0,1].map(r=>score(detect(c,r,cal,k),c.truth)),one=S.map(s=>sum(s.hit.filter(h=>inside(h[1])).length,s.extra.filter(inside).length,s.missed.filter(inside).length,sec));
+ const pool=(r,v,i=ki)=>{const z=c.pooled[cal][r][i][v];return sum(...z,D.trials*(W(v)[1]-W(v)[0]))},all=[0,1].map(r=>pool(r,w));
+ state={input_class:'simulated',condition:$('name').value,window_s:W(w),calibration:cal?'high':'low',k,seed:c.seed,this_recording:{fixed:one[0],adaptive:one[1]},all_recordings:{recordings:D.trials,fixed:all[0],adaptive:all[1]}};
+ const line=(t,q,g)=>`<tr><td>${t}</td><td>${g(q[0])}</td><td>${g(q[1])}</td></tr>`,rec=q=>q.recall===null?'undefined':f(q.recall,3);
+ const body=q=>line('True spikes',q,v=>v.true_spikes)+line('● True detections',q,v=>v.true_detections)+line('× Missed',q,v=>v.misses)+line('▲ False alarms',q,v=>v.false_alarms)+line('Recall',q,rec)+line('False alarms per s',q,v=>f(v.false_alarms_per_s))+line('Detections per s',q,v=>f(v.detections_per_s));
+ $('one').innerHTML=body(one);$('all').innerHTML=body(all);$('c1').textContent='This recording, '+name(w);$('c2').textContent='All '+D.trials+' recordings, '+name(w);
+ $('t1').textContent='One recording, '+name(w)+(w===5?', silent':'');
+ const total=q=>q.true_detections+q.false_alarms,lie=[0,1].filter(r=>one[r].misses&&one[r].misses===one[r].false_alarms);
+ $('say').textContent=w===5?`No true spike occurs in this second, so recall is undefined and every detection is false. Fixed reports ${total(one[0])}, adaptive ${total(one[1])}.`:
+  lie.length?`${lie.map(r=>r?'Adaptive':'Fixed').join(' and ')} reports ${total(one[lie[0]])} detections for ${one[0].true_spikes} true spikes. The count looks perfect, yet ${one[lie[0]].misses} ${one[lie[0]].misses>1?'were':'was'} missed and as many invented.`:
+  `${one[0].true_spikes} true spikes. Fixed reports ${total(one[0])} detections, ${one[0].true_detections} of them true. Adaptive reports ${total(one[1])}, ${one[1].true_detections} true.`;
+ $('picked').hidden=$('name').value!=='louder';
+ trace(c,w,cal,k,S,inside);overview(c,w);bars(pool,w);tradeoff(pool,w,ki)}
+function trace(c,w,cal,k,S,inside){const[t0,t1]=W(w),n=Math.max(280,$('wave').clientWidth),h=330,L=68,R=10,X=t=>L+(t-t0)/(t1-t0)*(n-L-R),i0=Math.round(t0*1000),i1=Math.round(t1*1000),lo=c.low.slice(i0,i1),hi=c.high.slice(i0,i1);
+ const b0=Math.round(t0*10),b1=Math.round(t1*10),lv=r=>Array.from({length:b1-b0},(_,i)=>-level(c,r,cal,k,b0+i)),bottom=Math.min(-60,...lo,...lv(0),...lv(1))-4,top=Math.max(25,...hi)+3,Y=v=>22+(top-v)/(top-bottom)*(h-22-94);
+ let s=open(n,h,'Voltage, both thresholds and the outcome of every detection')+(w===5?`<rect x="${L}" y="18" width="${n-L-R}" height="${h-52}" fill="var(--quiet)"/>`:'');
+ const xt=Array.from({length:n<500?3:6},(_,i,m)=>{const v=t0+(t1-t0)*i/(n<500?2:5);return[v,+v.toFixed(2)]}),yt=[];for(let v=Math.ceil(bottom/20)*20;v<=top;v+=20)yt.push([v,(v<0?'−':'')+Math.abs(v)]);
+ s+=frame(n,h,X,Y,xt,yt,'time (s)','voltage (µV)',L,R,34,22);
+ s+=`<path fill="var(--wave)" d="M${lo.map((v,i)=>X((i0+i+.5)/1000).toFixed(1)+' '+Y(v).toFixed(1)).join('L')}L${hi.map((v,i)=>X((i0+i+.5)/1000).toFixed(1)+' '+Y(v).toFixed(1)).reverse().join('L')}Z"/>`;
+ for(const r of[0,1]){s+=`<path fill="none" stroke="${COL[r]}" stroke-width="2.2" ${DASH[r]} d="M${lv(r).map((v,i)=>X((b0+i)/10)+' '+Y(v)+'H'+X((b0+i+1)/10)).join('L')}"/>`;
+  const y=h-72+r*24;s+=`<text x="${L-8}" y="${y+4}" text-anchor="end" style="fill:${COL[r]}">${RULE[r]}</text>`;
+  for(const q of S[r].hit)if(inside(q[1]))s+=mark(X(q[0]/FS),y,'hit',COL[r]);for(const p of S[r].missed)if(inside(p))s+=mark(X(p/FS),y,'miss');for(const p of S[r].extra)if(inside(p))s+=mark(X(p/FS),y,'extra',COL[r])}
+ $('wave').innerHTML=s+'</svg>'}
+function overview(c,w){const n=Math.max(280,$('over').clientWidth),h=118,L=68,R=10,X=t=>L+t/5*(n-L-R),loud=new Set(c.rms).size>1,v=loud?c.rms:c.ohm,m=loud?20:Math.max(700,...v),Y=q=>h-34-q/m*(h-56);
+ let s=open(n,h,'What changes over five seconds, with the chosen window outlined')+`<rect x="${X(4)}" y="18" width="${X(5)-X(4)}" height="${h-52}" fill="var(--quiet)"/>`+frame(n,h,X,Y,[0,1,2,3,4,5].map(q=>[q,q]),loud?[[0,'0'],[10,'10'],[20,'20']]:m>700?[[0,'0'],[500,'500']]:[[0,'0'],[300,'300'],[600,'600']],'time (s)',loud?'background before the circuit (µV RMS)':'resistance (kΩ)',L,R,34,22);
+ s+=`<text x="${(X(4)+X(5))/2}" y="${h-40}" text-anchor="middle">silent</text><path fill="none" stroke="var(--ink)" stroke-width="2" d="M${v.map((q,i)=>X(i*5/v.length)+' '+Y(q)).join('L')}${loud?'':'L'+X(5)+' '+Y(2*v.at(-1)-v.at(-2))}"/><rect x="${X(W(w)[0])}" y="18" width="${X(W(w)[1])-X(W(w)[0])}" height="${h-52}" fill="none" stroke="var(--b)" stroke-width="2"/>`;
+ $('over').innerHTML=s+'</svg>'}
+const step=m=>{const p=10**Math.floor(Math.log10(m));return m/p>5?5*p:m/p>2?2*p:p};
+function bars(pool,w){const n=Math.max(280,$('bars').clientWidth),h=270,L=44,R=6,q=[0,1].map(r=>D.windows.map((_,v)=>pool(r,v))),up=Math.max(1,...q.flat().map(z=>z.misses/z.seconds)),dn=Math.max(1,...q.flat().map(z=>z.false_alarms_per_s)),X=v=>L+(v+.5)/6*(n-L-R),mid=132,Y=v=>v>=0?mid-v/up*100:mid+3-v/dn*88,bw=(n-L-R)/6*.36;
+ const a=step(up),b=step(dn);let s=open(n,h,'Missed spikes above and false alarms below, per second, in each window')+`<rect x="${X(4.5)}" y="22" width="${X(5.5)-X(4.5)}" height="${h-56}" fill="var(--quiet)"/>`;
+ s+=frame(n,h,X,Y,D.windows.map((z,i)=>[i,z.join('–')]),[[a,a],[0,0],[-b,b]],'window (s)','missed per s, up · false per s, down',L,R,34,22);
+ for(const r of[0,1])q[r].forEach((z,v)=>{const x=X(v)-bw+r*bw+(r?1:-1),m=z.misses/z.seconds,e=z.false_alarms_per_s;s+=`<rect x="${x}" width="${bw}" y="${Y(m)}" height="${mid-Y(m)}" fill="${COL[r]}"/><rect x="${x+1}" width="${bw-2}" y="${mid}" height="${e?Y(-e)-mid:0}" fill="none" stroke="${COL[r]}" stroke-width="2"/>`});
+ $('bars').innerHTML=s+`<rect x="${X(w)-bw-4}" y="22" width="${2*bw+8}" height="${h-56}" fill="none" stroke="var(--ink)" stroke-dasharray="3 3"/></svg><p class="soft">Filled bars are missed spikes, open bars false alarms. The two halves have their own scales.</p>`}
+function tradeoff(pool,w,ki){const n=Math.max(280,$('curve').clientWidth),h=270,L=44,R=12,quiet=w===5,sx=v=>v<=.1?v/.1*.5:.5+Math.log10(v/.1),top=sx(600);$('t2').textContent=quiet?'False alarms in silence, '+name(w):'The tradeoff, '+name(w);
+ const X=quiet?v=>L+(v-3)/4*(n-L-R):v=>L+6+sx(v)/top*(n-L-R-6),Y=quiet?v=>h-34-sx(v)/top*(h-60):v=>h-34-v*(h-60);
+ const ticks=[[0,'0'],[.1,'0.1'],[1,'1'],[10,'10'],[100,'100']];
+ let s=open(n,h,quiet?'False alarms per second against threshold':'Recall against false alarms per second')+frame(n,h,X,Y,quiet?[3,4,5,6,7].map(v=>[v,v]):ticks,quiet?ticks:[[0,'0'],[.5,'0.5'],[1,'1']],quiet?'threshold (× noise)':'false alarms per s',quiet?'false alarms per s':'recall',L,R,34,22);
+ for(const r of[0,1]){const p=D.k.map((k,i)=>{const z=pool(r,w,i);return quiet?[X(k),Y(z.false_alarms_per_s)]:[X(z.false_alarms_per_s),Y(z.recall)]});
+  s+=`<path fill="none" stroke="${COL[r]}" stroke-width="2" ${DASH[r]} d="M${p.map(q=>q.map(v=>v.toFixed(1)).join(' ')).join('L')}"/>`;const[x,y]=p[ki];s+=r?`<rect x="${x-5}" y="${y-5}" width="10" height="10" fill="${COL[r]}"/>`:`<circle cx="${x}" cy="${y}" r="8" fill="var(--bg)" stroke="${COL[r]}" stroke-width="3"/>`}
+ $('curve').innerHTML=s+'</svg><p class="soft">'+(quiet?'Recall does not exist here. ':'')+'Lines run over all 17 thresholds of the chosen calibration, all recordings. Markers show the chosen threshold. Circle fixed, square adaptive.</p>'}
+const reset=()=>{$('name').value='rise';$('win').value=4;$('cal').value=0;$('k').value=5;update()};
+$('form').addEventListener('input',update);$('form').addEventListener('submit',e=>e.preventDefault());$('form').addEventListener('reset',()=>setTimeout(reset));
+$('save').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(state,null,1)+'\n'],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='errors.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1e3)};
+let wide=0;new ResizeObserver(()=>{if(innerWidth!==wide){wide=innerWidth;update()}}).observe(document.body);reset();
+</script></body></html>
