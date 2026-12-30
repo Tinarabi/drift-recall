@@ -1,8 +1,16 @@
-# Can an average hide false spikes?
+**Neural signal processing** · [Article](article.md) · [PDF](report/article.pdf) · [Figure data](report/data/) · [Download ZIP](https://github.com/Tinarabi/drift-recall/archive/refs/heads/main.zip)
 
-A simulated neuron stops firing for a second. The background gets louder. A detector reports a burst of spikes during the silence. Would its average error rate over five seconds give that burst away?
+# False alarms during a silent second
+
+A detector keeps reporting spikes after the simulated neuron stops firing. The noise has changed faster than the threshold can follow. Can a five-second average hide the burst?
 
 ![Simulated voltage of a silent neuron. The noise rises, the threshold follows late, and orange dots mark false alarms](report/figures/a04-trace.svg)
+
+> **Try it yourself** · Extract the [ZIP](https://github.com/Tinarabi/drift-recall/archive/refs/heads/main.zip) and open `report/experiment.html` in a browser. Find the noise increase at 1.72 s. Count the false alarms before the next threshold update at 1.8 s.
+
+[Check the results](#check-the-results) · [Full report](report/report.pdf)
+
+## What the experiment shows
 
 In this simulated recording the neuron fires nothing. The noise rises at 1.72 s, and the detector moves its threshold at 1.8 s. Every orange dot is a false alarm.
 
@@ -36,15 +44,43 @@ Only after reading the verdicts did the study repeat the test at other step size
 
 Open the experiment locally and compare the planned rise with the smaller one. When testing a detector, report the worst second alongside the average. Specify how the window was chosen. Here the silent second was fixed in advance.
 
+## Check the results
+
+Use Python 3.13 from the repository root. Create a separate environment for the [pinned packages](requirements.txt). The interactive experiment runs without Python.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+export OPENBLAS_NUM_THREADS=1
+python report/quoted.py --check
+python -m unittest -q
+```
+
+<details>
+<summary>Windows Command Prompt</summary>
+
+```bat
+python -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install -r requirements.txt
+set OPENBLAS_NUM_THREADS=1
+set PYTHONUTF8=1
+python report/quoted.py --check
+python -m unittest -q
+```
+
+</details>
+
+On Windows with Python 3.13, the reported values matched the saved results. **85 of 85 tests passed.**
+
 ## Reproduce
 
 From the repository root, with the versions in [requirements.txt](requirements.txt), run
 
 ```sh
-python3 independent.py
-python3 report/figures.py
-python3 report/quoted.py --check
-python3 -m unittest -q
+python independent.py
+python report/figures.py
 ```
 
 The [design](transfer-design.md) records the predictions and a repair to the trace checks. [Methods](methods.md) describe the circuit. [Trial counts](transfer/trials.csv) feed the [summary](transfer/summary.csv). The [earlier study](SILENCE.md) and [original notes](NOTES.md) explain the change of input and include full simulation commands. Everything here uses artificial noise. No recording from tissue enters the test.

@@ -73,7 +73,7 @@ def static(folder='source'):
            parameters=dict(threshold_v=-1e-6,refractory_s=.0015,match_s=.001,
                            sampling_rate_hz=FS,matcher='chronological one-to-one inclusive'),
            filter='no added filtering',sha256={p.name:digest(p) for p in sorted(out.glob('*.csv'))})
-    (out/'manifest.json').write_text(json.dumps(m,indent=2)+'\n')
+    (out/'manifest.json').write_text(json.dumps(m,indent=2)+'\n', encoding='utf-8', newline='\n')
     return result
 
 

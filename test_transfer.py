@@ -62,7 +62,7 @@ class Inputs(unittest.TestCase):
         for key, value in [('noise_multiplier', None), ('silence_start_s', 4.5), ('noise_step_s', 5.), ('resistance', 'x')]:
             bad = json.loads(json.dumps(SETTINGS))
             bad['conditions'][0][key] = value
-            with tempfile.NamedTemporaryFile('w', suffix='.json') as f:
+            with tempfile.NamedTemporaryFile('w', suffix='.json', delete_on_close=False) as f:
                 json.dump(bad, f)
                 f.flush()
                 with self.assertRaises(ValueError):
